@@ -1,0 +1,85 @@
+﻿{
+    "title":  "Halo_Cub - Tập 1 Rau_cau - Storyboard v2 (bếp thật + nhân vật 3D, theo 1.2 v5)",
+    "panels":  [
+                   {
+                       "id":  "S01",
+                       "frames":  "f1–51 (2.13s)",
+                       "framing":  "Trung cảnh, chính diện hai nhân vật",
+                       "action":  "Bò đi vòng ra sau lưng Vịt đang làm rau câu",
+                       "dialogue":  "L01 Bò: \"Duma…\" → L02 \"Biết làm rau câu luôn.\"",
+                       "image":  "flow_v2_bep_that/SB_S01.jpg"
+                   },
+                   {
+                       "id":  "S02",
+                       "frames":  "f52–86 (1.46s)",
+                       "framing":  "Hai nhân vật, ngang vai",
+                       "action":  "Vịt nhấc khuôn, rau câu ra đĩa",
+                       "dialogue":  "L03 Vịt: \"Khi dễ tao mạy.\"",
+                       "image":  "flow_v2_bep_that/SB_S02.jpg"
+                   },
+                   {
+                       "id":  "S03",
+                       "frames":  "f87–109 (0.96s)",
+                       "framing":  "Cận Bò",
+                       "action":  "Bò hỏi, nửa trêu",
+                       "dialogue":  "L04 Bò: \"Làm nhiều dữ he.\"",
+                       "image":  "flow_v2_bep_that/SB_S03.jpg"
+                   },
+                   {
+                       "id":  "S04",
+                       "frames":  "f110–169 (2.50s)",
+                       "framing":  "Cận Vịt",
+                       "action":  "Vịt cười, giải thích tự tin",
+                       "dialogue":  "L05 Vịt: \"Ừ.\" → L06 \"Bác sĩ kêu tao…\" → L07 \"…phải ăn rau nhiều vô.\"",
+                       "image":  "flow_v2_bep_that/SB_S04.jpg"
+                   },
+                   {
+                       "id":  "S05",
+                       "frames":  "f170–206 (1.54s)",
+                       "framing":  "Cận Bò",
+                       "action":  "Bò nghe, nheo mắt nghi ngờ",
+                       "dialogue":  "L08 Vịt (ngoài khung): \"Rau gì cũng được.\"",
+                       "image":  "flow_v2_bep_that/SB_S05.jpg"
+                   },
+                   {
+                       "id":  "S06",
+                       "frames":  "f207–230 (1.00s)",
+                       "framing":  "Cận Vịt",
+                       "action":  "Vịt nói tiếp, thản nhiên",
+                       "dialogue":  "L09 Vịt: \"Phải ăn nhiều vô.\"",
+                       "image":  "flow_v2_bep_that/SB_S06.jpg"
+                   },
+                   {
+                       "id":  "S07",
+                       "frames":  "f231–260 (1.25s)",
+                       "framing":  "Cận Bò",
+                       "action":  "Bò bóc mẽ, mắt tròn mở to, sững sờ",
+                       "dialogue":  "L10 Bò: \"Cái mày chọn rau câu?\"",
+                       "image":  "flow_v2_bep_that/SB_S07.jpg"
+                   },
+                   {
+                       "id":  "S08",
+                       "frames":  "f261–286 (1.08s)",
+                       "framing":  "Cận Vịt, cúi",
+                       "action":  "Vịt lấy cánh che mỏ vì đang nhai",
+                       "dialogue":  "L11 Vịt: \"Uhuh.\"",
+                       "image":  "flow_v2_bep_that/SB_S08.jpg"
+                   },
+                   {
+                       "id":  "S09",
+                       "frames":  "f287–331 (1.88s)",
+                       "framing":  "Qua vai Vịt",
+                       "action":  "Bò mắt lờ đờ, gật gù",
+                       "dialogue":  "(im lặng)",
+                       "image":  "flow_v2_bep_that/SB_S09.jpg"
+                   },
+                   {
+                       "id":  "S10",
+                       "frames":  "f332–395 (2.67s)",
+                       "framing":  "Cận Bò, cúi",
+                       "action":  "Bò im lặng, rồi mỉm cười",
+                       "dialogue":  "L12 Bò: \"Lát cho miếng nha.\" → L13 Vịt (ngoài khung): \"Ok.\"",
+                       "image":  "flow_v2_bep_that/SB_S10.jpg"
+                   }
+               ]
+}

@@ -1,0 +1,11 @@
+2026-11-24 cai boi phien halo-club-mv:
+character-consistency  <- github.com/nigo-studio/ai-film-skills @d975e61 (MIT)
+cutting-rhythm         <- github.com/agamm/video-agent @cc00d28 (MIT)
+audio-cleanup          <- github.com/nemock/audio-cleanup-skill @189b73c (MIT)
+2026-11-24 (dot 2, da soi tung file; chi chep SKILL.md + tai lieu, bo EVAL.md/tests):
+character-design-continuity, cinematic-shot-direction, storyboard-previsualization, editing-montage, color-grading-finishing, vfx-compositing, dialogue-editing-adr, sound-design-foley, music-supervision-scoring, audio-mixing-mastering(+scripts, can Python)  <- github.com/calesthio/generative-media-skills @8c85352 (MIT)
+long-form-continuity-bible <- github.com/nolanx-ai/nolanx.ai @595d863 (MIT)
+shot-list, cut-list        <- github.com/Benitoow/cinema-skills @b3d96ca (MIT)
+cinematography(+references)<- github.com/fal-ai-community/skills @ca79376 (MIT; quy trinh genmedia/fal KHONG dung)
+remotion-elements          <- github.com/remotion-dev/remotion packages/skills @604fe37 (chinh thuc)
+KHONG cai: ffmpeg-skill (github.com/kajisho5/ffmpeg-skill) - can 42 script Python khong di kem, may khong co Python

@@ -1,0 +1,18 @@
+{
+    "model":  "bytedance/seedance-2-5-flash",
+    "input":  {
+                  "prompt":  "@Image 1 is the first frame. @Image 2 is the character design sheet of the duckling: use it only for his appearance (tiny black bead eyes with no whites, no blush). @Audio 1 is the duckling\u0027s own voice: one short muffled hum.\n\nOne continuous shot, 4 seconds, no cuts. Locked-off static camera: close-up of the seated duckling seen from slightly above; framing and angle exactly as in the first frame. No zoom, pan, tilt, dolly, shake or focus change. His eyes look toward the camera at eye level; he never looks down.\n\n0-1 seconds: his mouth is full. One wing stays raised over his bill, covering it, as in the first frame. He chews with small closed-bill chews and hums once through the closed bill, in Vietnamese: {Uhuh.}\n1-4 seconds: silent. Same pose, wing still over his bill, the same quiet chewing. Nothing new happens.\n\nUnderstated acting, calm neutral face, not embarrassed. No nod, no head turn, no other gesture. The green jelly on its plate, the tray and the metal mould never move.\n\nThe background is alive with gentle natural motion: the soft sunlight and leaf shadows on the wall shift a little, as if leaves outside sway in a light breeze. Slow and subtle. Nothing new appears and nothing enters the frame.\n\nNo other character. No music, no narration, no subtitles, no on-screen text.",
+                  "resolution":  "480p",
+                  "duration":  4,
+                  "generate_audio":  true,
+                  "aspect_ratio":  "16:9",
+                  "reference_image_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S08_khung_dau_16x9.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/vit_lon_sheet_v1a_raw.jpg"
+                                           ],
+                  "reference_audio_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S08_giong_Vit_f261-286_4s.wav"
+                                           ],
+                  "omni_reference_task_type":  "reference"
+              }
+}

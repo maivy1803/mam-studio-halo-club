@@ -1,0 +1,22 @@
+# OpenMontage install (done 2026-11-09)
+
+- Location: `C:\Users\PC\tools\OpenMontage`. Cloned from github.com/OpenMontageInc/OpenMontage (same repo as calesthio/OpenMontage, renamed), commit fecb9a1. License: AGPL-3.0.
+- What it is: an agent-first video production system, not an app or MCP server. You open the folder in Claude Code; CLAUDE.md points to AGENT_GUIDE.md. The agent runs Python tools from `tools/`, pipeline YAML from `pipeline_defs/` and skills from `skills/`. Rendering uses Remotion, HyperFrames or FFmpeg.
+- Installed system-wide via winget, with user approval: Git 2.56.0.4 and Gyan.FFmpeg 9.0.2 (both on PATH; open a new shell to pick them up).
+- Python: `.venv` with uv-managed CPython 3.11.17. Installed requirements.txt and piper-tts.
+- Node: v24.22.1 (OK). Ran `npm install` in remotion-composer. npm blocked esbuild's postinstall, but the binary is present and rendering works. Cached `npx hyperframes` 0.9.26.
+- `.env` was copied from .env.example. It holds no keys; the user fills in keys themselves.
+- Smoke test:
+  - Registry finds 164 tools: 36 available, 2 degraded, 126 unavailable (they need keys or optional deps).
+  - Rendered `render_demo.py animated-reel-20s` to `projects/demos/renders/animated-reel-20s.mp4`: 1920x1080 h264+aac, 21s.
+- Run:
+  - Activate first: `cd C:\Users\PC\tools\OpenMontage; .\.venv\Scripts\Activate.ps1`. Activation also puts `piper` on PATH.
+  - Then `python -m backlot open` or `python render_demo.py --list`.
+  - Or open the folder in Claude Code and describe the video.
+- Missing (optional):
+  - API keys in `.env`: FAL_KEY, GOOGLE_API_KEY, ELEVENLABS_API_KEY, PEXELS_API_KEY, etc.
+  - `faster-whisper` for the transcriber.
+  - `make install-gpu` torch (RTX 4070 SUPER present).
+  - A Piper voice model.
+- Audit: no binaries in the repo, no npm install hooks of its own, no registry or PATH edits, no MCP server.
+  - Oddities, harmless: the README has a section addressed to AI agents. It also links to an unusual domain about an "eMudhra CA compromise", which is the reason for the certifi>=2026.10.19 pin.

@@ -1,0 +1,20 @@
+{
+    "model":  "bytedance/seedance-2-5-flash",
+    "input":  {
+                  "prompt":  "@Image 1 is the first frame. @Image 2 is the character design sheet of the cow and @Image 3 the design sheet of the duckling: use them only for the characters\u0027 appearance. @Image 4 shows where the cow stands at the end of his walk, behind the table at the duckling\u0027s side: use it only for the cow\u0027s final position. @Audio 1 is the cow\u0027s own voice: he says exactly the words of this recording as he walks.\n\nOne continuous shot, 4 seconds, no cuts. Locked-off static camera: frontal medium shot of the table; framing and angle exactly as in the first frame. The camera does not follow the cow. No zoom, pan, tilt, dolly, shake or focus change.\n\n0-2 seconds: the cow, upright on his two hind legs, walks in from the doorway at a normal pace along the far side of the table, passes close behind the duckling\u0027s back, then steps back to stand behind the table at the duckling\u0027s side, as in @Image 4, facing the camera. As he walks he says in Vietnamese, in a flat deadpan voice: {Biết làm rau câu luôn.}\n2-4 seconds: he stands still, muzzle closed. Nothing new happens.\n\nThe duckling stays on his stool behind the table with both wings on the jelly mould, busy; his bill stays closed and he does not react. The mould stays upside down on its plate and nothing on the table moves. The cow keeps his heavy half-lidded eyes at eye level on the duckling. Understated acting, no gestures.\n\nThe background is alive with gentle natural motion: the plants and curtains seen through the doorway stir softly and the daylight shifts a little. Slow and subtle. Nothing new appears and nothing enters the frame.\n\nNo other character. No music, no narration, no subtitles, no on-screen text.",
+                  "resolution":  "480p",
+                  "duration":  4,
+                  "generate_audio":  true,
+                  "aspect_ratio":  "16:9",
+                  "reference_image_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S01_khung_dau_Bo_o_cua_v1a_16x9.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/bo_bia_sheet_v1a_raw.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/vit_lon_sheet_v1a_raw.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S01_vi_tri_cuoi_cua_Bo_16x9.jpg"
+                                           ],
+                  "reference_audio_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S01_giong_Bo_f1-51_4s.wav"
+                                           ],
+                  "omni_reference_task_type":  "reference"
+              }
+}

@@ -1,0 +1,234 @@
+{
+    "shot":  "S09",
+    "frame_start":  287,
+    "frame_end":  331,
+    "duration_frames":  45,
+    "duration_s":  1.875,
+    "camera":  {
+                   "framing":  "Over the duck\u0027s shoulder (1.2 v5 \u0027Qua vai Vịt\u0027): Vịt Lộn\u0027s back in the lower-left foreground, Bò Bía facing the camera across the table in a medium shot (in the previs he is visible from the table top up).",
+                   "lens_mm":  32,
+                   "height_m":  1.18,
+                   "angle":  "Pitch +4.0° (tilted slightly up), yaw -172.2° (looking toward -X, aimed straight at the cow), horizontal FOV 58.7°. Camera at (1.35, 4.18, 1.18) m: 0.51 m from the duck, behind its right shoulder; 1.68 m from the cow, who is seen almost frontally (about 8° off his facing axis; shoulder side and 8° are derived from the previs coordinates). These are the values of CAM_PV_S09 in the locked previs, a copy of the storyboard camera and \u0027chưa phải camera chính thức 3.3\u0027 (5.1 section 2), so provisional until 3.3. This Seedance pass inherits the camera implied by the start frame {FRAME}, which is higher and looks slightly down (see start_frame_deviations); the prompt enforces only \u0027static, over the duck\u0027s shoulder\u0027.",
+                   "movement":  "None. Locked-off static camera for all 45 frames (the previs camera has no keyframes): no pan, tilt, dolly, zoom, handheld shake or focus pull.",
+                   "composition":  "Locked previs (pv_0287): Vịt in the lower-left foreground, filling x 0-0.40 from y 0.39 down to the bottom edge. Bò centred, head at screen (0.50, 0.41) per the previs readout (head measures x 0.40-0.60, y 0.19-0.51), fully inside the central 9:16 crop band (x 0.342-0.658). Table top along the bottom edge with the unmoulded jelly block bottom-centre, one small jelly plate and the lifted mould bottom-right. Brick wall with two rows of plant shelves behind, glass-roof beams along the top. 16:9. The generation holds the composition of the start frame {FRAME} unchanged for the whole shot; that panel places the cow right of centre (see start_frame_deviations and conflicts).",
+                   "focus":  "Fixed on the cow\u0027s face for the whole shot, no rack focus. The previs has DOF off; the storyboard panel shows the foreground duck soft and the cow sharp, and the start frame carries that look (see assumptions).",
+                   "sources":  [
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md (v5, S09 row: Khung \u0027Qua vai Vịt\u0027)",
+                                   "05_blender/5.1_bang_dung_blender.md (CAM_PV_S09, 32 mm, static; section 2: copy of the storyboard camera, not the official 3.3 camera; 9:16 crop band = middle 31.6% of width)",
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md (S09 row: lens, FOV, height, pitch, yaw, position, distances, screen positions; all 10 cameras static, DOF off; header: not the official 3.3 camera)",
+                                   "05_blender/5.1_previs_render/frames/pv_0287.png, pv_0296.png, pv_0331.png (pv_0287 and pv_0331 identical, pv_0296 shows the dip)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S09.jpg and 03_moi_truong/storyboard/storyboard.md",
+                                   "03_moi_truong/storyboard/bang_v2/storyboard_trang_02.png (panel with the 9:16 crop band drawn)",
+                                   "06_render/seedance_v001/ke_hoach_1000_credit.md (proposal: S09 runs in first-frame mode, so the start frame fixes the camera)"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Bò Bía",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Seated on a stool on the far side of the table, facing the duck (previs: (-0.33, 3.95, 0.69), facing 0° = +X), 1.68 m from the camera. Body upright. In the start frame both front hooves rest on the table edge, the brass cowbell hangs from the collar below the muzzle, and the head is turned slightly toward screen-left, toward the duck. The shot starts with the head up (previs f287 = 0°).",
+                           "expression":  "Drowsy half-lidded eyes (\u0027mắt lờ đờ\u0027, 1.2 v5; as drawn in panel SB_S09), muzzle closed, no smile, unchanged for the whole shot. Restrained like the reference clip. Not the wide round eyes of S07 / B05 (see conflicts).",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  287,
+                                                    "to_frame":  296,
+                                                    "from_s":  0,
+                                                    "to_s":  0.375,
+                                                    "action":  "Nod 1, down: starting on the first frame, the head tips forward about 10° from its starting position; lowest point on f296 (f296 starts at 0.375 s).",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (S09: two head dips of about 10°, nod 1 f287-305); keys in 05_blender/scripts/5.1_dung_previs.py lines 279-282 (f287 0°, f296 -10°); pv_0296.png; 1.2 v5 \u0027gật gù\u0027; 5.1 lock \u0027Bò gật gù 2 lần\u0027"
+                                                },
+                                                {
+                                                    "from_frame":  297,
+                                                    "to_frame":  305,
+                                                    "from_s":  0.417,
+                                                    "to_s":  0.75,
+                                                    "action":  "Nod 1, up: the head returns; back in the starting position on f305 (f305 starts at 0.750 s).",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (nod 1 f287-305); previs keys f296 -10°, f305 0°"
+                                                },
+                                                {
+                                                    "from_frame":  306,
+                                                    "to_frame":  314,
+                                                    "from_s":  0.792,
+                                                    "to_s":  1.125,
+                                                    "action":  "Nod 2, down: same dip of about 10°; lowest point on f314 (f314 starts at 1.125 s).",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (nod 2 f305-323); previs keys f305 0°, f314 -10°"
+                                                },
+                                                {
+                                                    "from_frame":  315,
+                                                    "to_frame":  323,
+                                                    "from_s":  1.167,
+                                                    "to_s":  1.5,
+                                                    "action":  "Nod 2, up: the head returns; back in the starting position on f323 (f323 starts at 1.500 s).",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (nod 2 f305-323); previs keys f314 -10°, f323 0°"
+                                                },
+                                                {
+                                                    "from_frame":  324,
+                                                    "to_frame":  331,
+                                                    "from_s":  1.542,
+                                                    "to_s":  1.833,
+                                                    "action":  "Hold completely still, head in the starting position (reached on f323), until the cut (f331 starts at 1.833 s and ends at 1.875 s).",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (\u0027Đứng yên f323-331\u0027); previs keys f323 0°, f331 0°; pv_0331.png identical to pv_0287.png"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "No line in this shot: 1.3 locks silence for f281-364 and 4.1 measured no speech there. The muzzle stays closed on every frame f287-331 and in the trimmed tail: no lip-sync, no mouth movement, no vocal sound (the earlier nod test had the model add muzzle movement and a sound after the nod: 02_nhan_vat/2.1_Bo_bia/flow_test/bo_bia_phan_ung_tron_mat_gat_gu_4s.md). The locked voice file holds only the ambience bed, a non-speech noise at f307-318 (0.833-1.333 s) and short clicks at f293 (0.250 s) and f303 (0.667 s); the cow does not react to them. In first-frame mode no audio is fed to the generation (see assumptions)."
+                       },
+                       {
+                           "name":  "Vịt Lộn",
+                           "presence":  "partly_on_screen",
+                           "position_and_pose":  "Seated opposite the cow (previs: (0.95, 3.97, 0.69), facing 180° = toward the cow), 0.51 m in front of the camera, back to the camera in the lower-left foreground. Only the back of the head (bowl-cut hair), neck and upper back are in frame; face and bill are not visible. No wing is visible in the panel. S08 ends on f286 with one wing raised to the bill (the duck\u0027s left wing, on the far side from this camera); no source says when it comes down, so by default it stays there out of sight and does not enter the frame (see assumptions).",
+                           "expression":  "Not visible (seen from behind). If any of the face shows, the #2 locks apply: bead eyes with no whites, no blush.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  287,
+                                                    "to_frame":  331,
+                                                    "from_s":  0,
+                                                    "to_s":  1.833,
+                                                    "action":  "Holds still with its back to the camera for the whole shot (to the end of f331 = 1.875 s): no head turn, no wing movement, no wing entering the frame.",
+                                                    "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (\u0027Vịt ... không di chuyển trong cả tập\u0027); 1.2 v5 lists no duck action in S09; neutral default, see assumptions"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "No line in this shot: L11 \u0027Uhuh.\u0027 ended at f280 (voice measured f267-276) and the duck\u0027s next line, L13, is off screen in S10 (f384-395). The bill is hidden and stays still; no head or jaw movement that reads as speech or chewing."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Unmoulded jelly block on its plate, on the tray",
+                      "state_or_motion":  "Static on the table between the two characters; no wobble (neutral default, see assumptions).",
+                      "source":  "5.1 lock (S09: \u0027khối + khuôn đã nhấc\u0027); 1.2 v5; panel SB_S09",
+                      "from_frame":  287,
+                      "to_frame":  331
+                  },
+                  {
+                      "name":  "Lifted jelly mould",
+                      "state_or_motion":  "Static on the table, already set down (since f77).",
+                      "source":  "5.1 lock (lifted mould at (0.55, 4.45) from f77); panel SB_S09",
+                      "from_frame":  287,
+                      "to_frame":  331
+                  },
+                  {
+                      "name":  "Small jelly plate beside the tray",
+                      "state_or_motion":  "Static.",
+                      "source":  "1.2 v5 (\u0027vài đĩa rau câu nhỏ quanh khay\u0027); storyboard.md; one plate visible in pv_0287 and in the panel",
+                      "from_frame":  287,
+                      "to_frame":  331
+                  },
+                  {
+                      "name":  "Tray, table with red-white checkered cloth, stools",
+                      "state_or_motion":  "Static.",
+                      "source":  "Set 3.1 as used in the 5.1 previs; panel SB_S09",
+                      "from_frame":  287,
+                      "to_frame":  331
+                  },
+                  {
+                      "name":  "Background set: brick wall, shelves with potted plants, glass roof",
+                      "state_or_motion":  "Static; no moving leaves, no light change (neutral default, see assumptions: the only keyframed motion in the previs for S09 is the cow\u0027s nod).",
+                      "source":  "06_render/seedance_v001/previs_camera_chuyen_dong.md (S09 keyframed motion = the cow\u0027s nod only); panel SB_S09",
+                      "from_frame":  287,
+                      "to_frame":  331
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "Hard cut from S08 (f261-286): close on the duck, camera pitched down, the duck covers its bill with a wing because it is chewing and says L11 \u0027Uhuh.\u0027 (1.3 f268-280; voice measured f267-276). The silence that starts at f281 runs across the cut. S09 is the reverse angle from behind that same duck. Both stay seated opposite each other as since S03, positions unchanged (5.1 lock); jelly block out of the mould and lifted mould on the table as since f77. The wing at the bill in S08 is on the duck\u0027s far side from this camera and is not visible in the panel. The cow was last on screen in S07 (f231-260) with wide round stunned eyes speaking L10; here his eyes are half-lidded again (1.2 v5). In panel SB_S07 he already sits on a stool with his hooves on the table, as in SB_S09; the wall behind him differs between the panels (see conflicts). The S09 camera sits on the other side of the cow-duck axis (y 4.18) from the other seated cameras (y 3.70-3.75), so the duck is at screen-left here; this is the locked previs, keep it.",
+                       "to_next":  "Hard cut to S10 (f332-395): close on the cow, camera pitched down (42 mm, 1.50 m, pitch -7.4°). The cow stays silent f332-364, then smiles and says L12 \u0027Lát cho miếng nha.\u0027 (f365-383); the duck answers \u0027Ok.\u0027 off screen (f384-395). S09 must therefore end with the cow\u0027s head back up and still (previs f323-331), eyes half-lidded, muzzle closed, no smile yet. The nod does not continue into S10 (5.1: S10 is static). The cut is on the same character and 1.2 v5 says \u0027Cắt thẳng toàn bộ. Một set\u0027, but the two start panels do not match: (a) forelegs: both hooves on the table edge in SB_S09, forelegs hanging at his sides with no table in view in SB_S10; (b) seat: stool in SB_S09, chair with a backrest in SB_S10; (c) wall behind him: plank shelves with potted plants in SB_S09, a wooden slat screen, teal box shelves and a blue towel in SB_S10; (d) SB_S10 already shows a faint smile while S09 ends without one. These are panel-level mismatches that need the user\u0027s call on which panel to redo (see conflicts); S09 adds no hoof or body movement to bridge them."
+                   },
+    "tail_rule":  "Only 0.000-1.875 s of the 4 s clip is used (clip frames 1-45 at 24 fps = f287-331). From 1.875 s to 4.0 s the cow holds the final pose (head in the starting position, half-lidded eyes, muzzle closed), the duck stays still and the camera stays locked: no third nod, no smile, no speech or vocal sound, no new action, no cut or fade. Trim from the head of the clip: keep the first 45 frames (the plan records 24 fps output; conform to 24 fps first only if the delivered file differs).",
+    "assumptions":  [
+                        {
+                            "item":  "Seedance input mode for S09",
+                            "why_needed":  "06_render/seedance_v001/ke_hoach_1000_credit.md (a proposal awaiting approval, not a lock) says the three modes exclude each other, a first-frame image cannot go with an audio file, reference audio must be 2-30 s (the S09 slice is 1.875 s), and \u0027S09 không có thoại nên dùng luôn chế độ ảnh khung đầu\u0027. The only run on record (G7_S10_t1.request.json) used reference mode.",
+                            "proposed_default":  "First-frame mode: the prepared SB_S09 panel ({FRAME}) is the only input; no audio reference and no character sheets; generated audio switched off, or discarded if it cannot be. prompt_en is written for this mode and so contains only {FRAME}; the designs come from the frame. If the user switches S09 to reference mode: add the sentence \u0027The cow is the character of {BO_SHEET}, the duckling the character of {VIT_SHEET}; use them only for appearance\u0027, accept that {FRAME} is then a reference image designated as first frame and no longer an exact first frame, and pad any {AUDIO} slice with silence to at least 2 s."
+                        },
+                        {
+                            "item":  "How the sub-second beats are written in the prompt",
+                            "why_needed":  "The plan records that the model\u0027s documentation takes time marks in whole seconds (\u0027giây nguyên\u0027). The nods sit at 0-0.75 s and 0.75-1.5 s (previs keys), which whole-second marks cannot express; fractional marks are untested.",
+                            "proposed_default":  "The prompt uses the whole-second blocks 0-2 s (two nods back to back, starting at once, each under one second, both finished by 1.5 s, then still) and 2-4 s (still). The frame-accurate beats in motion_beats remain the reference for checking the take and for the later animator."
+                        },
+                        {
+                            "item":  "Acceptance check of the generated take, and retiming",
+                            "why_needed":  "The trim keeps clip frames 1-45. If the model spreads the two nods over the 4 s clip, the trim cuts mid-nod or keeps only one nod. No source defines a check.",
+                            "proposed_default":  "Accept the take when both nods are complete and the head is back up by clip frame 37 (= f323, 1.5 s) and the cow is still on clip frames 37-45 (f323-331). Otherwise the take fails; retakes follow the plan\u0027s budget rule (stop and report to the user when a take fails twice). No speed change or retime is applied unless the user approves it; the only edit tool the plan mentions is sliding the picture inside the generated clip (\u0027dịch hình\u0027, section 3)."
+                        },
+                        {
+                            "item":  "Which part of the cow bends in the nod",
+                            "why_needed":  "The previs dummy has no neck: the whole figure tips 10° about its seat (pv_0296), while the previs readout calls it lowering the head. A real character needs one or the other.",
+                            "proposed_default":  "Nod with head and neck only, about 10°; torso, seat and the hooves on the table stay as in the start frame."
+                        },
+                        {
+                            "item":  "Cow\u0027s eyelids and gaze during the nods",
+                            "why_needed":  "Sources say only \u0027mắt lờ đờ\u0027; nothing on blinks or where he looks.",
+                            "proposed_default":  "Lids stay half-lowered at the start-frame level, gaze stays toward the duck as in the panel; no added blink, eye-roll or widening."
+                        },
+                        {
+                            "item":  "Cow\u0027s hooves, ears, tail, body and collar bell",
+                            "why_needed":  "No action is listed for them; the previs dummy has no limbs. The locked sheet gives him a brass cowbell on the collar, visible below the muzzle in SB_S09, and no source says whether it swings during the nods.",
+                            "proposed_default":  "Hooves, ears, tail and body hold exactly as in the start frame for all 45 frames. The bell stays hanging from the collar and does not swing on its own; no bell sound is added (generated audio is not used)."
+                        },
+                        {
+                            "item":  "Duck\u0027s behaviour in f287-331, including the wing",
+                            "why_needed":  "1.2 v5 lists only the cow\u0027s action. S08 ends on f286 with the duck chewing behind a wing raised to its bill, and no source says whether the chewing continues or when the wing comes down. The panel shows no wing.",
+                            "proposed_default":  "Duck motionless with its back to the camera: no chewing motion, head turn or wing movement. The wing stays where S08 left it (at the bill, on the far side, hidden by the head from this camera) and does not come into view; nothing changes in the generated clip because it is out of sight. The later animator needs the user\u0027s approval of this wing state."
+                        },
+                        {
+                            "item":  "Props and set in f287-331",
+                            "why_needed":  "Sources list no prop or set action for S09; the previs keys only the cow\u0027s nod. Nothing is said about jelly wobble, foliage or light.",
+                            "proposed_default":  "Everything static: no jelly wobble, no leaf movement, no light change."
+                        },
+                        {
+                            "item":  "Which composition this pass follows",
+                            "why_needed":  "The panel puts the cow right of centre with his face on the right edge of the 9:16 crop band; the locked previs centres him. The start frame fixes the composition and the camera is static.",
+                            "proposed_default":  "Generate from the panel as it is, camera locked off, no reframing move. If the previs composition is wanted, redo the panel from 03_moi_truong/storyboard/blockout/SB_S09_blockout.png before generating."
+                        },
+                        {
+                            "item":  "Depth of field",
+                            "why_needed":  "The previs has DOF off; the panel shows a soft foreground duck and a sharp cow.",
+                            "proposed_default":  "Keep the start frame\u0027s look, focus fixed on the cow, no focus pull."
+                        },
+                        {
+                            "item":  "Audio for a silent shot",
+                            "why_needed":  "The locked slice f287-331 has no speech, only the ambience bed, a non-speech noise at f307-318 and clicks at f293 and f303 (4.1). In first-frame mode no audio file can be attached, and the earlier nod test showed the model adding a voiced sound by itself.",
+                            "proposed_default":  "No audio input. Nobody moves a mouth, makes a vocal sound or reacts to the track\u0027s noises; the nods are not timed to them. Generated audio is off or discarded; the locked 4.1 file is laid over in the edit (plan section 6)."
+                        },
+                        {
+                            "item":  "Trim point and frame rate",
+                            "why_needed":  "The shot is 45 frames inside a 4 s clip. The plan records \u0027Video ra 24 fps, khớp dự án\u0027; no S09 output exists yet to confirm it.",
+                            "proposed_default":  "Keep the clip\u0027s first 45 frames (0.000-1.875 s), starting on the clip\u0027s first frame. Check the delivered file\u0027s frame rate and conform to 24 fps only as a safeguard."
+                        },
+                        {
+                            "item":  "Start-frame preparation",
+                            "why_needed":  "SB_S09.jpg is 1376x768 (slightly wider than 16:9) and carries the Flow mark in the lower-right corner, which would stay in the video.",
+                            "proposed_default":  "Crop to 16:9 (about 5-6 px off each side) and remove the mark before using the panel as {FRAME}."
+                        },
+                        {
+                            "item":  "Reference sheet files (only if the run is switched to reference mode)",
+                            "why_needed":  "The locked v1a sheets carry text labels that could leak into the video. Their unlabelled twins exist, but the cow sheet note records a small Gemini star mark at lower right.",
+                            "proposed_default":  "Not used in first-frame mode. In reference mode feed bo_bia_character_sheet_v1a_raw.jpg and vit_lon_character_sheet_v1a_raw.jpg, and remove the star mark from the cow sheet first."
+                        }
+                    ],
+    "conflicts":  [
+                      "OPEN, user has not decided (PROJECT_INDEX section 3, #6 question 2): the #2 lock B05 (2026-11-17, bo_bia_B05_S09_im_lang.png) sets the cow\u0027s S09 face as eyes wide open and round, small pupils, muzzle shut, frozen. 1.2 v5 (locked, updated later from the user\u0027s storyboard-v2 edits) and panel SB_S09 say half-lidded drowsy eyes and nodding, with the wide round eyes now in S07. This spec follows 1.2 v5. If B05 wins, the eyes change and \u0027frozen\u0027 also contradicts the two nods.",
+                      "Nod span: the #2 draft row B06 has \u0027Gật đầu\u0027 running through S09-S10 up to f364, and #2 still has an open question on it (PROJECT_INDEX section 3, #2 item 16: \u0027cuối S09 có giữ động tác \"cúi xuống\" (B06) không\u0027). 5.1 locks two nods in S09 (table: f287-331) and S10 static; the keyframes read from the previs file (previs_camera_chuyen_dong.md, 5.1_dung_previs.py lines 279-282) put the two nods at f287-323 with a hold f323-331. This spec follows 5.1 and the previs keys.",
+                      "Reference clip S09 (lowest priority; 1.1 row S09): camera over A\u0027s shoulder with condiment bottles; A is silent, looks into the distance, then lowers his head (the user confirmed it as a nod, #2 B06). 1.2 v5 changed it to over the duck\u0027s shoulder with the cow drowsy-eyed and nodding; the previs keys two dips of about 10°. This spec follows 1.2 v5 and 5.1.",
+                      "Composition: the 5.1 previs centres the cow (head at (0.50, 0.41)) with the table edge and props along the bottom; the storyboard v2 panel has him at about (0.66, 0.33) in a wider view with the whole seated cow and stool, props mid-frame. By priority the previs wins, but the panel is the start frame and the camera is static, so the generated shot carries the panel\u0027s composition unless the panel is redone. Needs the user\u0027s call.",
+                      "Panel-level continuity across the cow\u0027s shots (1.2 v5: \u0027Cắt thẳng toàn bộ. Một set\u0027); needs the user\u0027s call on which panel to redo, and S09 adds no movement to bridge any of it: (a) forelegs: hooves on the table in SB_S07 and SB_S09, hanging at his sides in SB_S10; (b) seat: stool in SB_S07 and SB_S09, chair with a backrest in SB_S10; (c) wall behind the cow: plank shelves with potted plants in SB_S09 (as in pv_0287), a wooden slat screen and a blue towel in SB_S07 and SB_S10, plus teal box shelves in SB_S10. The S09 camera looks from the other side of the axis, and the previs frames of S07/S10 (pv_0245, pv_0340) show shelf boards and a towel-coloured block at the right edge but no slat screen; (d) SB_S10 starts with a faint smile, while 1.2 v5 has the cow silent first and smiling later, and S09 ends without a smile."
+                  ],
+    "start_frame_deviations":  [
+                                   "Cow off-centre: his head sits at about (0.66, 0.33) in the panel against (0.50, 0.41) in the previs. The right edge of the 9:16 crop band (x 0.658) runs through his face, so the vertical crop would cut it; in the previs the head is fully inside the band.",
+                                   "Wider view of the cow: the panel shows the whole seated cow with stool, hanging legs and tail beside the table, face about 14% of frame width. In the previs he sits directly behind the table, visible from the table top up, head about 18% of frame width.",
+                                   "Table layout: in the panel the table runs diagonally from the left foreground and the cow sits at its far corner. In the previs the two sit across the table\u0027s width and the table top runs along the bottom edge of frame.",
+                                   "Camera height and pitch: the panel looks slightly down onto the table top, which fills the lower third. The previs camera is low (1.18 m, table 0.95 m) and tilted up 4°, so the table top is seen almost edge-on.",
+                                   "Duck: in the panel its head is larger and higher (top at about y 0.17, filling x 0-0.31) and strongly out of focus. In the previs it fills x 0-0.40 from y 0.39 down, with no depth of field.",
+                                   "Props: in the panel the jelly block, mould and one small jelly plate sit mid-frame between the characters. In the previs the jelly block is large in the near foreground bottom-centre, with the small plate and lifted mould bottom-right.",
+                                   "Tray colour: natural wood in this panel, teal in the blockout/previs and in panel SB_S08 (continuity mismatch across the cut).",
+                                   "Cow\u0027s pose: the panel has both front hooves resting on the table edge; the previs dummy has no limbs, so no source defines the arm pose. The panel pose is what the shot holds; panel SB_S10 after the cut shows the forelegs hanging at his sides (see conflicts).",
+                                   "The panel is a still: it shows only the drowsy eyes with the head up. The two nods are not drawn (noted in storyboard.md).",
+                                   "Flow mark (four-point star) in the lower-right corner at about (0.93, 0.875); it will carry into the video if not removed.",
+                                   "Panel size is 1376x768, slightly wider than 16:9; it needs about 5-6 px cropped from each side."
+                               ],
+    "prompt_en":  "{FRAME} is the first frame; keep its composition, set, lighting and both character designs exactly. One continuous shot, locked-off static camera over the duckling\u0027s shoulder: no pan, tilt, zoom, dolly, shake or focus change; focus stays on the cow. The cow sits across the table facing the duckling: drowsy half-closed eyelids, muzzle shut, hooves on the table. Silent shot: nobody speaks, no lip movement, no vocal sound. 0-2 seconds: starting at once, the cow gives two small nods back to back, each dipping his head about 10 degrees and coming back up in under one second; both are finished by 1.5 seconds, then he is still. 2-4 seconds: he stays completely still, head up as in the first frame. Throughout: he keeps looking toward the duckling; no blink, no eye roll, eyes never widening; muzzle closed, no smile; body and hooves do not move; bell, ears and tail do not move on their own. The duckling in the left foreground, seen from behind, stays motionless: no head turn, no wing movement. Jelly, mould, plates, background plants and light do not change. Understated acting. No music, no subtitles, no on-screen text, no extra characters, no cuts, no new action."
+}

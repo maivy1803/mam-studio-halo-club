@@ -1,0 +1,2 @@
+Vùng ngoài khung 1:1
+(bị cắt khi xuất 1:1)

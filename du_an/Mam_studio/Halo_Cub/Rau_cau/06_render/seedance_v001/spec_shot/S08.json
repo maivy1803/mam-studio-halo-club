@@ -1,0 +1,236 @@
+{
+    "shot":  "S08",
+    "frame_start":  261,
+    "frame_end":  286,
+    "duration_frames":  26,
+    "duration_s":  1.083,
+    "camera":  {
+                   "framing":  "Close-up single of Vịt Lộn (1.2 v5: \"Cận Vịt, cúi\"): head and upper chest, seen across the table from the cow\u0027s side. The \"cúi\" is carried by the camera pitched down, not by the duckling bowing (5.1 lock).",
+                   "lens_mm":  45,
+                   "height_m":  1.3,
+                   "angle":  "High angle: pitch -12.9 deg (camera tilted down), yaw 11.8 deg (0 deg = looking toward +X). Camera at (-0.10, 3.75, 1.30), 1.10 m from the duckling, horizontal FOV 43.6 deg. Almost the same position as the S04/S06 duck close-up (camera at (-0.12, 3.75, 1.20), yaw 11.6 deg, pitch -3.4 deg, 1.09 m from the duckling): 2 cm apart in x and 0.2 deg in yaw, but the camera is 10 cm higher (1.30 m vs 1.20 m camera height) and 9.5 deg steeper.",
+                   "movement":  "None. Locked-off static camera for all 26 frames (CAM_PV_S08 has no keyframes). pv_0261, pv_0273 and pv_0286 show the same picture content (camera, dummy, props); the files differ only in the burned-in shot/dialogue/frame label. No push-in, pan, tilt, zoom, handheld shake or rack focus.",
+                   "composition":  "Duckling centred horizontally (x 0.50). Head centre about (0.50, 0.33), hair top at y 0.12, chin about y 0.54 (read from pv_0261; the panel matches: hair x 0.39-0.63, top y 0.12). In the panel the bill sits at about x 0.44-0.54, y 0.43-0.58, with the raised wing\u0027s tip on its screen-right corner. Head and raised wing stay inside the central 9:16 crop strip (x 0.34-0.66, 31.6% of frame width). Low foreground: green jelly block on a plate on the teal tray at bottom-left (jelly about x 0.13-0.48, y 0.65-1.0, cut by the bottom edge); aluminium mould cut by the bottom-right corner (x 0.87-1.0, y 0.78-1.0). Background: plain grey wall, wooden door post near the right edge (x 0.87-0.95 in previs). Cow not in frame. No stool visible (body below the chest is hidden by tray and jelly).",
+                   "focus":  "On the duckling\u0027s face. Previs has depth of field switched off; keep the focus exactly as in the start frame, no focus change during the shot.",
+                   "sources":  [
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md (v5, S08 row: \u0027Cận Vịt, cúi\u0027)",
+                                   "05_blender/5.1_bang_dung_blender.md (S08: CAM_PV_S08 45 mm chúc xuống, đứng yên; lock: \u0027cúi\u0027 = góc máy chúc xuống, nhân vật không cúi thêm)",
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md (S08 row: 45 mm, FOV 43.6, 1.30 m, pitch -12.9, yaw 11.8, pos (-0.10, 3.75, 1.30), 1.10 m, x 0.50; S04/S06 row for the comparison; all cameras static, DOF off)",
+                                   "05_blender/5.1_previs_render/frames/pv_0261.png, pv_0273.png, pv_0286.png (screen positions; same picture content, only the burned-in label differs)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S08.jpg (start frame)",
+                                   "05_blender/5.1_bang_dung_blender.md section 1 (9:16 crop strip = middle 31.6% of width); PROJECT_INDEX.md Project Brief (16:9 with vertical-crop safe zone)",
+                                   "03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md section 7 (prop coordinates used to identify the objects in frame)"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Vịt Lộn",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Design per the locked sheet (vit_lon_character_sheet_v1a.jpg; wording of the #2 sheet prompt): small round fluffy duckling, pale cream-yellow down, glossy navy-black bowl-cut hair with straight bangs just above the eyes, small flat orange bill, short stubby wings. Seated on the stool at (0.95, 3.97, 0.69), body facing 180 deg (toward the cow across the table; the cow sits behind and slightly left of the camera). Stays on the seat, no travel. On screen: centred (x 0.50), head centre about (0.50, 0.33). Head upright, NOT bowed further (5.1 lock). Pose as in the start frame SB_S08, used unchanged (default, see assumptions): the wing on screen-right (his own left wing) is raised and its tip rests at the screen-right side of the bill; it covers only that corner, most of the bill stays visible. The wing stays exactly where the start frame has it for the whole shot: it does not slide further over the bill and is not lowered. The other wing stays down and still; head turned slightly to screen-left (toward the cow\u0027s side). Only the bill changes: open in the start frame (green morsel visible), closed from f264 to f286.",
+                           "expression":  "The face of the start frame held unchanged, neutral (assumption: 1.2 v5 names no emotion for S08). Not embarrassed (PROJECT_INDEX #3 item 5: \u0027S08 Vịt che mỏ vì đang nhai, không ngượng\u0027). Bead eyes open as in the start frame: small, round, glossy black, one highlight, no eye whites, no coloured iris, no human eyelids; no blush (2.2 locks). No smile arcs, no frown furrow, no eye widening.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  261,
+                                                    "to_frame":  263,
+                                                    "from_s":  0,
+                                                    "to_s":  0.125,
+                                                    "action":  "The bill closes from its start-frame opening (slightly open, green morsel visible) to closed; the morsel is no longer visible. Wing, head, body, eyes and the other wing do not move. No voice.",
+                                                    "source":  "SB_S08.jpg (bill open with a green morsel in the start frame); 1.2 v5 S08 (\u0027đang nhai\u0027); the 3-frame length is an assumption, no source times it"
+                                                },
+                                                {
+                                                    "from_frame":  264,
+                                                    "to_frame":  267,
+                                                    "from_s":  0.125,
+                                                    "to_s":  0.292,
+                                                    "action":  "Bill closed. Small closed-bill chewing starts (rate per assumption: one chew cycle about 12 frames = 0.5 s; this beat is the first third of a cycle). Wing held where the start frame has it; head, body, eyes and the other wing do not move. No line per 1.3 (L11 window opens at f268). No voice f261-266 (0.000-0.250 s); in the locked track the hum is already audible from f267 (0.250 s). No visual change at f267, since the hum is closed-bill.",
+                                                    "source":  "1.2 v5 S08 (\u0027Vịt lấy cánh che mỏ vì đang nhai\u0027); 1.3 (L11 starts f268); 4.1 (L11 voice measured f267-276, \u0027khớp, sớm 1 frame\u0027); 5.1 (S08 \u0027đứng yên\u0027)"
+                                                },
+                                                {
+                                                    "from_frame":  268,
+                                                    "to_frame":  280,
+                                                    "from_s":  0.292,
+                                                    "to_s":  0.833,
+                                                    "action":  "L11 \"Uhuh.\" as one muffled mouth-full hum with the bill closed; no open-bill lip-sync. Chewing continues at the same rate across the beat border (about one cycle in this beat). Wing held, no nod, no head turn, no shrug. Voice in the locked track: f267-276 (0.250-0.667 s); f277-280 lie inside the 1.3 window but carry no voice.",
+                                                    "source":  "1.3 L11 (f268-280); 4.1 (voice measured f267-276); keyframes_S01-S10.jpg cell S08 (single still: head bowed, fingertips at the lips, mouth appears closed, subtitle \u0027uhuh\u0027); the closed-bill hum delivery itself is an assumption"
+                                                },
+                                                {
+                                                    "from_frame":  281,
+                                                    "to_frame":  286,
+                                                    "from_s":  0.833,
+                                                    "to_s":  1.083,
+                                                    "action":  "Silent. Same pose held: wing still where the start frame has it, bill closed, same quiet chewing at the same rate (about half a cycle), nothing new. The wing is not lowered.",
+                                                    "source":  "1.3 lock (silence f281-364); 1.2 v5 S08; 5.1 (S08 \u0027đứng yên\u0027)"
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L11",
+                                              "text":  "Uhuh.",
+                                              "from_frame":  268,
+                                              "to_frame":  280,
+                                              "from_s":  0.292,
+                                              "to_s":  0.833
+                                          }
+                                      ],
+                           "mouth_rule":  "On screen and the only speaker. The bill is open only in f261-263, inherited from the start frame, while it closes; it is closed from f264 to f286 and never re-opens. Speech only inside L11\u0027s window f268-280 (0.292-0.833 s; real voice at f267-276 = 0.250-0.667 s), and there \"Uhuh.\" is a mouth-full hum with the bill closed, no open-bill lip-sync (assumption). Outside the window no speech movement at all. The only bill movement after f263 is the chewing that 1.2 v5 prescribes (\u0027vì đang nhai\u0027): small and closed-bill. With the panel used unchanged the wing covers only the screen-right corner of the bill, so the chewing and the hum are visible, not hidden behind the wing."
+                       },
+                       {
+                           "name":  "Bò Bía",
+                           "presence":  "off_screen",
+                           "position_and_pose":  "Seated at (-0.33, 3.95, 0.69), facing 0 deg (toward the duckling). That is about 0.23 m behind and 0.20 m to the left of the camera, so fully out of frame (\u0027Bò ngoài khung\u0027). No shoulder, horn, ear or hoof may enter the frame.",
+                           "expression":  "Not visible in this shot.",
+                           "motion_beats":  [
+
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "Off screen and silent in this shot (L10 ends at f260, L12 starts at f365). Must not appear and must not be heard."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Jelly block (SM_RC_Khoi_RauCau), green, out of the mould",
+                      "state_or_motion":  "Static on its plate on the tray at (0.55, 4.0). Low foreground, bottom-left (about x 0.13-0.48, y 0.65-1.0, cut by the bottom edge). Does not move or wobble.",
+                      "source":  "5.1 S08 row (\u0027khối + khuôn đã nhấc\u0027, \u0027đứng yên\u0027); pv_0261.png; SB_S08.jpg; 3.1 draft section 7",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  },
+                  {
+                      "name":  "Plate under the jelly block",
+                      "state_or_motion":  "Static under the jelly (white in the panel; lavender is only the previs colour code).",
+                      "source":  "pv_0261.png; SB_S08.jpg",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  },
+                  {
+                      "name":  "Work tray (SM_RC_Khay_LamViec), teal wood",
+                      "state_or_motion":  "Static, fills the lower foreground from the left edge to about x 0.75.",
+                      "source":  "pv_0261.png; SB_S08.jpg; 3.1 draft section 7",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  },
+                  {
+                      "name":  "Aluminium mould at the bottom-right corner",
+                      "state_or_motion":  "Static, cut by the frame corner (x 0.87-1.0, y 0.78-1.0). By set coordinates this is the spare mould SM_RC_Khuon_Cho at (0.6, 3.58); the mould lifted in S02 (SM_RC_Khuon_Da_Nhac at (0.55, 4.45)) falls outside the left edge of this framing. In the panel the Flow sparkle mark sits on this mould.",
+                      "source":  "pv_0261.png; SB_S08.jpg; projection of 3.1 draft coordinates through the CAM_PV_S08 numbers in previs_camera_chuyen_dong.md",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  },
+                  {
+                      "name":  "Small jelly plates around the tray and small jelly pieces by the pot",
+                      "state_or_motion":  "Not visible in this framing in the previs frames. Do not add any.",
+                      "source":  "pv_0261.png; 1.2 v5 \u0027Khác clip\u0027; 3.1 draft section 7",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  },
+                  {
+                      "name":  "Background: grey wall and wooden door post",
+                      "state_or_motion":  "Static. Plain grey wall behind the duckling, wooden door post near the right edge. Nothing moves in the background.",
+                      "source":  "pv_0261.png; SB_S08.jpg",
+                      "from_frame":  261,
+                      "to_frame":  286
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "Hard cut at f260|f261 from S07 (f231-260, CAM_PV_S07 40 mm, reverse-angle close-up of the cow: wide round eyes, stunned, saying L10 \"Cái mày chọn rau câu?\"; 1.3 window f237-260, voice measured f238-256). The duckling is off screen in S07; he was last seen in S06 (f207-230) speaking L09 with both wings down, from nearly the same camera position as S08 (2 cm apart in x, 0.2 deg in yaw; S06 camera 10 cm lower at 1.20 m, pitch -3.4 deg, 1.09 m from the duckling). S08 opens with the wing already at the bill, as in the start frame; the raising of the wing is not shown and no source times it. Audio: no voice f261-266 (0.000-0.250 s); the measured voice starts at f267 (0.250 s), one frame before the 1.3 window opens (f268, 0.292 s). Prop state unchanged since S03 (jelly block out of the mould). Panel-level differences between SB_S06 and SB_S08 (the previs frames pv_0220 and pv_0261 are consistent with each other: jelly at the same x, duckling at x 0.50): SB_S06 draws the duckling larger and at about x 0.54, the jelly pushed to the left edge (x 0-0.35 against 0.13-0.49), a wide wooden post at x 0.77-0.95 (against a door frame from x 0.88), a flat rectangular-looking metal mould (against a faceted one) and a chair with a back (storyboard.md). These belong to the panels and do not change this shot\u0027s action.",
+                       "to_next":  "Hard cut at f286|f287 to S09 (f287-331, CAM_PV_S09 32 mm, over the duckling\u0027s shoulder, 1.18 m, pitch +4 deg): the duckling becomes the foreground figure at lower-left seen from behind (0.51 m from the lens), the cow sits mid-frame with half-lidded drowsy eyes and nods twice (f287-305, f305-323) per 1.2 v5. [Open conflict on S09: #2 lock B05 says wide round eyes, frozen; 1.2 v5 and storyboard v2 say drowsy and nodding; user undecided; 1.2 v5 is followed.] The locked silence runs f281-364, so S08 must end silent. The duckling ends S08 on the same seat in the same pose, bill closed; no source lowers the wing inside S08, and the S09 panel shows him only from behind (wing position not readable). Observation across the cut: the S08 panel shows a smooth jelly block on a teal tray, the S09 panel a fluted jelly on a brown wooden tray; that mismatch belongs to the panels, not to this shot\u0027s action."
+                   },
+    "tail_rule":  "The generated clip is 4 s (96 frames); only its first 26 frames (0.000-1.083 s = f261-286) are used. From 1.083 s to 4.0 s the duckling stays exactly as at f286: same seat, head upright, wing still where the start frame has it, bill closed, same quiet closed-bill chewing at the same rate, silent. No second \"Uhuh\", no other sound or word, no re-opening of the bill, no lowering or sliding of the wing, no swallow gesture, no head turn, no blink acting, no prop movement, no camera movement, no cut, no fade. The tail is trimmed away.",
+    "assumptions":  [
+                        {
+                            "item":  "The start frame SB_S08 is used unchanged, although its bill is open and only partly covered by the wing.",
+                            "why_needed":  "1.2 v5 (higher authority) says the wing covers the bill while he chews; the panel shows the wing tip only at the screen-right corner of an open bill with a green morsel. One default had to be chosen so that all fields agree; the panel is the given start frame and no source times a wing move.",
+                            "proposed_default":  "Keep the panel: the wing stays exactly where the panel has it (partial cover), no wing slide; only the bill closes (next item). Alternative for the user: redraw SB_S08 with the wing over a closed bill (as the V04 cell of bang_bieu_cam_chung_v2.jpg, but head upright and not embarrassed); then the bill-closing beat is dropped and the cover matches 1.2 v5 literally."
+                        },
+                        {
+                            "item":  "Bill-closing beat f261-263 (0.000-0.125 s).",
+                            "why_needed":  "The start frame has the bill open; chewing and the hum are specified closed-bill. No source gives a frame count for the closing.",
+                            "proposed_default":  "The bill closes within the first 3 frames, the morsel is no longer visible, and the bill stays closed from f264 to f286. Nothing else moves during the closing."
+                        },
+                        {
+                            "item":  "The wing is already at the bill at f261 and stays there to f286; no raise, slide or lowering is shown.",
+                            "why_needed":  "1.2 v5 says \u0027Vịt lấy cánh che mỏ\u0027 but no source times a raise; the previs dummy has no wings and is static; the start frame already shows the wing up; the shot is only 26 frames.",
+                            "proposed_default":  "Hold the panel\u0027s wing position for the whole shot."
+                        },
+                        {
+                            "item":  "Chewing rhythm and size.",
+                            "why_needed":  "1.2 v5 only says \u0027đang nhai\u0027; no source gives a rate or amplitude, and the generator or animator must be told something.",
+                            "proposed_default":  "Continuous, small, closed-bill chewing from f264, one cycle about 12 frames (0.5 s, about two chews per second), about 2 cycles in f264-286, continuous across beat borders and at the same rate in the trimmed tail. No cheek puffing, no swallow."
+                        },
+                        {
+                            "item":  "How \"Uhuh.\" is delivered.",
+                            "why_needed":  "1.2 and 1.3 give the line and its window but not the mouth shape. The reference still (one frame) only shows fingertips at the lips with the mouth appearing closed; it cannot prove the mouth stays shut through the line.",
+                            "proposed_default":  "One muffled hum with the bill closed, no open-bill lip-sync, no nod or other accompanying gesture."
+                        },
+                        {
+                            "item":  "Expression.",
+                            "why_needed":  "1.2 v5 names no emotion for S08 (\u0027thản nhiên\u0027 belongs to S06); only the removal of \u0027ngượng\u0027 is sourced (PROJECT_INDEX #3 item 5).",
+                            "proposed_default":  "The face of the start frame held unchanged, neutral; not embarrassed."
+                        },
+                        {
+                            "item":  "Gaze and blinking.",
+                            "why_needed":  "No locked source states where the duckling looks in S08; the reference clip and draft V04 have the eyes lowered, but 5.1 forbids an extra bow and the start frame has the eyes open, looking toward the cow\u0027s side of the lens.",
+                            "proposed_default":  "Keep the gaze of the start frame for the whole shot; no blink, no eye dart."
+                        },
+                        {
+                            "item":  "Which wing is at the bill.",
+                            "why_needed":  "No text source names the wing.",
+                            "proposed_default":  "As in the start frame: the wing on screen-right (the duckling\u0027s left wing). The other wing stays down and still."
+                        },
+                        {
+                            "item":  "Focus.",
+                            "why_needed":  "Previs has depth of field off and 3.3 has not locked official cameras.",
+                            "proposed_default":  "Keep the focus of the start frame (duckling sharp), no rack focus."
+                        },
+                        {
+                            "item":  "Camera numbers and character scale come from the storyboard camera CAM_PV_S08 and provisional heights (Vịt about 0.9 m).",
+                            "why_needed":  "5.1 states these are not the official 3.3 cameras and the heights await the #2 lock.",
+                            "proposed_default":  "Use the locked previs v001 numbers as they are."
+                        },
+                        {
+                            "item":  "Start frame is centre-cropped to 16:9 before use; {BO_SHEET} is not passed for this shot.",
+                            "why_needed":  "The panel is 1376x768 (43:24), and the cow is fully off screen in S08.",
+                            "proposed_default":  "Crop about 5 px per side at 720p height (as the #6 preview did); references used: {FRAME}, {VIT_SHEET}, {AUDIO} only."
+                        },
+                        {
+                            "item":  "Generation mode and the definition of {AUDIO}.",
+                            "why_needed":  "ke_hoach_1000_credit.md section 1: a first-frame image cannot be combined with an audio file, and an audio reference must be 2-30 s; the S08 slice is 1.083 s. If the track simply ran on, it would bring in the S09 sounds (4.1: clicks at f293 and f303, noise burst f307-318).",
+                            "proposed_default":  "Plan section 6 main method: multi-reference mode with {FRAME} designated as the first frame and {AUDIO} = f261-286 of 04_sound/4.1_voice_rau_cau_f001-395_48k.wav (samples 520,000-572,000, original background layer included), padded with silence to 4.0 s (not the continuation of the track). Alternative for the user: first-frame mode without {AUDIO} (exact start frame; little is lost because the bill stays closed), with \u0027following {AUDIO}\u0027 removed from the prompt. In both cases the final sound is the original 4.1 file, not the generated sound."
+                        },
+                        {
+                            "item":  "Flow sparkle watermark in the start frame.",
+                            "why_needed":  "The panel carries the mark at about (0.93, 0.875) on the mould; preview_v001.md notes it will carry into the video. The prompt\u0027s \u0027no logos\u0027 will not remove it.",
+                            "proposed_default":  "For the lowest-quality test pass, use the panel as is and accept the mark (static, on the mould, outside the 9:16 strip). For a run meant to be kept, the user decides whether to supply a clean start frame first (cleaned on a working copy in the same pre-processing step as the 16:9 crop, or a re-rendered panel)."
+                        },
+                        {
+                            "item":  "Timing marks in prompt_en are whole seconds (0-1 s, 1-4 s).",
+                            "why_needed":  "ke_hoach_1000_credit.md section 1: the Seedance prompt takes timestamps in whole seconds, so sub-second marks cannot be relied on.",
+                            "proposed_default":  "Exact windows stay in the spec fields (1.3: f268-280; measured voice f267-276). Frame accuracy is obtained when the clip is trimmed to its first 26 frames and the 4.1 track is laid over, not from the prompt."
+                        },
+                        {
+                            "item":  "Seconds convention in this spec.",
+                            "why_needed":  "Frame ranges are closed, so a beat\u0027s end time must be defined.",
+                            "proposed_default":  "from_s = start of from_frame = (from_frame - 261)/24; to_s = end of to_frame = (to_frame - 260)/24. Beats therefore tile 0.000-1.083 s."
+                        }
+                    ],
+    "conflicts":  [
+                      "Embarrassment: 1.1 reference analysis (S08 \u0027ngượng\u0027) and #2 draft V04 (\u0027Cúi, cánh che mỏ, đang nhai, ngượng\u0027) versus 1.2 v5, whose S08 row has no emotion word (\u0027Vịt lấy cánh che mỏ vì đang nhai\u0027), and PROJECT_INDEX #3 item 5 (user edit: \u0027S08 Vịt che mỏ vì đang nhai, không ngượng\u0027). Followed the newer locked text: not embarrassed; no blush in any case (2.2 lock). The neutral, start-frame face is an assumption, not a statement of 1.2 v5.",
+                      "Bowed head: 1.2 v5 framing word \u0027cúi\u0027, reference keyframe S08 (head bowed, eyes down) and the V04 sheet cell (head bowed, eyes lowered) versus the 5.1 lock (\u0027cúi\u0027 = camera pitched down, the character does not bow further) and SB_S08 (head upright, eyes open). Followed 5.1: camera pitch -12.9 deg, head upright.",
+                      "Bill coverage: 1.2 v5 says the wing covers the bill; SB_S08 (lower authority, still \u0027chờ duyệt\u0027, yet it is the start frame) shows the wing tip only at the screen-right corner of the bill, the bill mostly visible, open, with a green morsel inside. Default chosen: panel unchanged, wing held where it is, bill closes in f261-263 and stays closed; no wing slide is added because no source times one. The cover is therefore only partial. Full cover as 1.2 v5 words it needs a redrawn panel: user to decide.",
+                      "Workflow rule \u0027an on-screen speaker moves its mouth only inside its speech windows\u0027 versus 1.2 v5 \u0027đang nhai\u0027 (chewing runs through the whole shot, also outside f268-280) and the open bill inherited from the start frame (closing in f261-263). Resolved: chewing is the locked action, kept small and closed-bill; the closing is the bridge from the panel; speech is restricted to f268-280 and is a closed-bill hum.",
+                      "L11 timing: 1.3 gives f268-280 (subtitle on/off, +-1 frame); 4.1 measured the voice at f267-276 (one frame early, ends four frames before the window closes). The spec lists the 1.3 window; the hum sits on the real audio (0.250-0.667 s) when the locked track is laid over.",
+                      "Clean single versus dirty single: the reference keyframe S08 has A\u0027s dark shoulder in the right foreground; the 5.1 previs lock and SB_S08 keep the cow fully out of frame (\u0027Bò ngoài khung\u0027). Followed the previs lock: no cow in frame."
+                  ],
+    "start_frame_deviations":  [
+                                   "Bill only partly covered: the wing tip touches the screen-right corner of the bill, most of the bill (about x 0.44-0.54, y 0.43-0.58) stays visible. 1.2 v5 says the wing covers the bill. Handled by holding the wing as drawn (no slide).",
+                                   "Bill is open with a small green morsel visible inside. 1.2 v5 only says \u0027đang nhai\u0027 and the reference still shows the mouth appearing closed; a video model may read the open bill as talking. Handled by the closing beat f261-263.",
+                                   "The wing pose exists only in the panel: the previs dummy has no wings and 5.1 lists \u0027S08 Vịt lấy cánh che mỏ\u0027 as not yet acted, so the previs gives no check on wing height or which wing is used (panel: screen-right wing, the duckling\u0027s left).",
+                                   "Head turn: in the previs the duckling faces 180 deg, about 11.8 deg off the lens axis; in the panel the head is turned more strongly to screen-left (same direction, toward the cow\u0027s side).",
+                                   "Right edge: previs has a narrow wooden post at x 0.87-0.95 with wall beyond it; the panel shows a wider wooden door frame with a hinge running from about x 0.88 to the frame edge.",
+                                   "Flow sparkle watermark at the bottom-right (about x 0.93, y 0.875, on the mould); it will carry into the video if the panel is used unchanged (also noted in 06_render/preview_v001/preview_v001.md).",
+                                   "Panel is 1376x768 (43:24), not 16:9; it needs a centre crop of about 5 px per side at 720p height.",
+                                   "No deviation found in framing or props otherwise: duckling size and position (hair x 0.39-0.63, top y 0.12), head upright, jelly block on plate on teal tray at bottom-left and metal mould at the bottom-right corner all match pv_0261."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. Keep its framing, set, props and lighting. The duckling matches {VIT_SHEET}: fluffy cream duckling, navy-black bowl-cut hair, tiny glossy black bead eyes, no eye whites, no blush. One continuous shot, no cut. CAMERA: locked-off static close-up, 45 mm lens, high angle tilted down about 13 degrees from 1.3 m height. No camera movement, no focus change. ACTION: the duckling sits still, head upright. One wing stays at his bill exactly as in the first frame and never moves. His bill, slightly open in the first frame, closes at once and stays closed for the whole clip. He keeps chewing: small closed-bill chews, about two per second. 0-1 second: early in this second, mouth full, he hums one muffled \"Uhuh.\" through the closed bill, once only, following {AUDIO}; no nod. 1-4 seconds: silent, same pose, wing still at the bill, same quiet chewing, nothing new happens. Expression unchanged: neutral, not embarrassed. Eyes keep the first-frame gaze. No blink, no head turn, no gesture. The green jelly, plate, tray and metal mould do not move. No cow, no other character, nothing enters the frame. No music, no subtitles, no captions, no on-screen text, no logos."
+}

@@ -1,0 +1,56 @@
+# Mam_Studio_Kit - so cai dat. Dung uninstall de go; dung sua tay.
+version=1.2.2
+date=20261124-200105
+mode=skills
+project=E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio
+memdir=C:\Users\PC\.claude\projects\E--MikeVee-Freelancer-Hoat-hinh-AI-Mam-studio\memory
+D	skills	C:\Users\PC\.claude\skills\mam-studio-design-system		
+D	skills	C:\Users\PC\.claude\skills\mam-studio-quy-tac		
+D	skills	C:\Users\PC\.claude\skills\thay-nhan-vat-clip-goc		
+D	skills	C:\Users\PC\.claude\skills\ve-storyboard-phim-ngan		
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\boi_canh\rau_cau_bep_nha_bo_vit\README.md	c21353cd86757fc8a4326d7bcafe65ddef90341ff1d90acd12cfc9fb795e7110	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\boi_canh\rau_cau_bep_nha_bo_vit\ref_bep_san_vuon_01.webp	2bf414de814b7c6dfcc3ac5cf6ddbd0238f91e6ef404e082ac39cc6df14405ee	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\design_system\quy_chuan_hinh_anh.md	40b2ec133836e7b3be8e10aa745204ea354c680ab9b1ca9c11060bfbb4e40e34	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\design_system\README.md	abc98e5f0ab3bf4aa5b7df6468997f904db495b1cd4c7444931f3cf678609858	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\design_system\ban_sao_trang_claude_ai\README.md	07571039dcdaaced150d1aba194ae938f546fb43528de29f1a34348409b23496	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\design_system\ban_sao_trang_claude_ai\tokens.json	3e251e64e645fcd8d51f529ddedac9507f716801c038642fc262117255923a54	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\mau_du_an\CLAUDE.md	f08a5b745dc8632d3d5c561975096436c5ea54ee17c9d42e90dab031dfbd06e3	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bo_bia_4_goc_2026-11-24_CHOT.jpg	c10120082673b7efd0ce18ff43d67e71180678763d9645f168bd83e0c669e9f1	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bo_bia_4_goc_2026-11-24_raw.jpg	99d87b4025b596c87769b4e2d9901ff3b13a260c26ee100099caa910a0af9e50	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bo_bia_character_sheet.md	f79b00fbdb43d5cbf57a1a07abe0236ccbd42b27f85dcf8655dac4091cd20190	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\cho_phu_quoc\cho_phu_quoc_character_sheet.md	104ec8907849c9f2bda3d56467e75c9dfaa8050e5bf4fca1f3087fca066c459e	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\cho_phu_quoc\cho_pq_character_sheet_v1_CHOT.jpg	7371232a49854b4b0e0980c27775f78a96d0f8dc21e2ed1963da575e49c95ffc	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\cho_phu_quoc\cho_pq_character_sheet_v1_raw.jpg	ea0be7dd6961882ca269647050c25838eca55704a9df7276a16413987d42f2fe	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\ga\ga_character_sheet.md	c0bdc0e8e8bad810ac5b11608909b4d882702b05368061e7e268267a3fa99b86	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\ga\ga_character_sheet_CHOT.png	e0202529b15d95ee1eba16de9d565d3b80bcf0b562b68da7d0f165d4e11a851d	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\ga\ga_character_sheet_CHOT_co_nhan.jpg	5028fd4734fe97bce059a93a363a42e6e8da3e6b58b8fc6951cd7d14c0c35edc	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\heo\heo_1_den_trang_character_sheet_CHOT_co_nhan.jpg	368a3718f9522aa0255c14d0d5120730b4ab1b7b708394bb61e24e6b3de5a5ce	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\heo\heo_1_den_trang_character_sheet_CHOT_raw.jpg	7932919b7d7db74646a1afad187521e9727d2e6d2aa728f582f1b1e233d84834	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\heo\heo_2_hong_character_sheet_CHOT_co_nhan.jpg	6ff3348246a8963a3007322a7a31893913005a0604a1edd7c35fc7f870a90b12	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\heo\heo_2_hong_character_sheet_CHOT_raw.jpg	8ec980fd3b9edf5899876adeba4476e1c621f55207e23c7b4ee5d8e389729830	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\heo\heo_character_sheet.md	53cc575858851e32d9bb5cb01174d2985348b45fda1a6d58941d3e6175f9cec4	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\meo\meo_character_sheet.md	f33d9664bca69626ebeb9e891cbd650fb97ee8b1651fb36793b52da6aba017b9	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\meo\meo_character_sheet_2026-11-23_CHOT.jpg	3d5cd0abb89bfee9ee9e73c1fd8fe0f1f13e53c51cd879bd27680e3ac0c86a19	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\meo\meo_character_sheet_2026-11-23_raw.jpg	c9ef1e647d45fb696f40aa738944efb3d8dd646457123ee086bad4780c5e7bf9	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\vit_lon\vit_lon_character_sheet.md	df8f633f2c55849f069aa9715658cceec7218e8d4c39ffc6ee7e5ebf62d5789a	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\vit_lon\vit_lon_character_sheet_v1a.jpg	e492f454ab5ab98fde815cd62027756a5930ff19b6e5211b21fab4aafd3ed3d0	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\vit_lon\vit_lon_character_sheet_v1a_raw.jpg	886ae4d7dd76caf80f5d053a2792e46a20d5e1bac62e63e49e9eb285eba87891	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\vit_lon\tham_chieu\Duck_character_turnaround_sheet_3af3b1fe.jpg	a7570087e957d09227abc99c43bc9536b792756cb85bfae68691bf363b95a73e	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\vit_lon\tham_chieu\Duck_character_turnaround_sheet_ebd7d6f6.jpg	cf34ab46baa9871c5305d099dc225dd2b03c10e77b65401ba2f42acb39496b51	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\_style_chung\README.md	8e060a272eb34bbe040410630625c16700e00e1bd227afa4f55da19ebb928cf6	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\_style_chung\style_bo_vit_4_goc.jpg	118f12528564d64440da1499fe739b3d59e6a99e0a08535011802dfb7f743155	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\bao_cao_clip_goc.md	6b8272d7534927be14240314f6018abe306f58e8d8b7340b5f306e4dfd70d3c5	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\ghi_chu_v001.md	832164b1934999b981b7eb2ebfd7cf6968cf7dc7f6eb9f58c7bb4c016365c760	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\ghi_chu_v003.md	e1a257980bc34d17fae187aa49d9f10e4e1b83f6a4d5afafa378b41a8197c38e	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\ghi_chu_v004.md	302fd32de9d3790fea48c38dbb781c485478f3674bf02c5a69ccc97017341835	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\ghi_chu_v005.md	08922396ceeef4ac003e9a138f952deba11bf74a44056ca0fdcd6849137bc950	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\nen_quan_nhau_trong_v1.jpg	5724698bc7b9b1520081c307074429d79eadddc08ecdfb44825b669b6c626587	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\thoai_clip_goc.srt	5be29d25493bf2331047312701c5dc796e0e4794ac70234929a8269faf87ccf9	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\vi_du_tap_uong_oi_e\Uong-oi-e_SESSION_ZIP_2026-11-23.md	67a346532142eb5b9050290f69edfb8315b79dd5afb93beadc01c28961d644e5	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\README.md	eedfebc963cb210e2694e3d9a7060dd8163934e4119f0d2c2ea79cf20f9b89b7	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\VERSION	c62a5cc61ac4525935753f5ec284c0a052a4b1da4b3a3580dce2b7d77a2154ae	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\quy_trinh\quy_trinh_day_du.md	73b85911b2a609a48ccd4162c1784ad8f0bcbc8623180aba28a2f2d23a3dfbf4	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bieu_cam\bo_bia_B05_S09_im_lang.png	ced18e92407536e48dd0006550fd81aa4f7d148872c72ee0b6b2c7e04b085aee	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\tham_chieu\bo_bia_turnaround_ref_01.jpg	94de4fc3d68edd0c43ec6b2dd916b92ea831c8c3fa950562aad407864d9246d4	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bo_bia_character_sheet_v1a_raw.jpg	7a7825df2b28bfb9596238cbb679059bc8c46328f5db41fe98ceaaacae39320f	
+F	resources	E:\MikeVee\Freelancer\Hoat hinh AI\Mam_studio\_Mam_Studio_Kit\tai_nguyen\nhan_vat\bo_bia\bo_bia_character_sheet_v1a.jpg	aabcf809374e836cc09386c00fa063faec93f07e585a8185fa01a16028a0235b	
