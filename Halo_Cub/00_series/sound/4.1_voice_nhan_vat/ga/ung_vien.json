@@ -1,0 +1,153 @@
+{
+ "character": "Gà Kho",
+ "key": "ga",
+ "test_line": "Nội quy điều 7! Mười giờ đóng cổng!",
+ "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+ "tempo": 1.12,
+ "candidates": [
+  {
+   "letter": "A",
+   "voice_id": "b8b0c910",
+   "voicestudio_name": "Halo_Cub - ga - A - seed 7",
+   "pool": "m",
+   "instruct": "male, elderly, low pitch",
+   "attrs": [
+    "male",
+    "elderly",
+    "low pitch"
+   ],
+   "seed": 7,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 155.0,
+    "range_st": 11.4,
+    "dur_s": 5.43
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    150,
+    175
+   ],
+   "files": {
+    "listen": "ga/ga_A_b8b0c910.wav",
+    "raw": "ga/ga_A_b8b0c910.raw.wav",
+    "identity_sample": "ga/ga_A_b8b0c910.mau.wav"
+   },
+   "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.12,
+   "loudness_lufs": -20,
+   "heard": "Nội quy điều 7, 10 giờ đóng cổng",
+   "cer": 0.25,
+   "pitch_test_line": {
+    "median_hz": 160.4,
+    "range_st": 15.0,
+    "dur_s": 2.2
+   },
+   "pitch_identity": {
+    "median_hz": 155.0,
+    "range_st": 11.4,
+    "dur_s": 5.43
+   }
+  },
+  {
+   "letter": "B",
+   "voice_id": "688dd59b",
+   "voicestudio_name": "Halo_Cub - ga - B - seed 19",
+   "pool": "m",
+   "instruct": "male, elderly, moderate pitch",
+   "attrs": [
+    "male",
+    "elderly",
+    "moderate pitch"
+   ],
+   "seed": 19,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 171.6,
+    "range_st": 10.8,
+    "dur_s": 5.39
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    150,
+    175
+   ],
+   "files": {
+    "listen": "ga/ga_B_688dd59b.wav",
+    "raw": "ga/ga_B_688dd59b.raw.wav",
+    "identity_sample": "ga/ga_B_688dd59b.mau.wav"
+   },
+   "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+   "num_step": 48,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.12,
+   "loudness_lufs": -20,
+   "heard": "Nội quy điều 7, 10 giờ đóng cổng.",
+   "cer": 0.25,
+   "pitch_test_line": {
+    "median_hz": 168.9,
+    "range_st": 14.6,
+    "dur_s": 2.26
+   },
+   "pitch_identity": {
+    "median_hz": 171.6,
+    "range_st": 10.8,
+    "dur_s": 5.39
+   }
+  },
+  {
+   "letter": "C",
+   "voice_id": "3eaeabef",
+   "voicestudio_name": "Halo_Cub - ga - C - seed 88",
+   "pool": "m",
+   "instruct": "male, elderly, moderate pitch",
+   "attrs": [
+    "male",
+    "elderly",
+    "moderate pitch"
+   ],
+   "seed": 88,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 172.8,
+    "range_st": 12.4,
+    "dur_s": 5.41
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    150,
+    175
+   ],
+   "files": {
+    "listen": "ga/ga_C_3eaeabef.wav",
+    "raw": "ga/ga_C_3eaeabef.raw.wav",
+    "identity_sample": "ga/ga_C_3eaeabef.mau.wav"
+   },
+   "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.12,
+   "loudness_lufs": -20,
+   "heard": "Nội quy điều 7, 10 giờ đóng cổng",
+   "cer": 0.25,
+   "pitch_test_line": {
+    "median_hz": 168.6,
+    "range_st": 15.6,
+    "dur_s": 2.25
+   },
+   "pitch_identity": {
+    "median_hz": 172.8,
+    "range_st": 12.4,
+    "dur_s": 5.41
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "letter": "B",
+ "voice_id": "5a66fbcf",
+ "voicestudio_name": "Halo_Cub - bo - B - seed 19",
+ "pool": "m",
+ "instruct": "male, young adult, low pitch",
+ "attrs": [
+  "male",
+  "young adult",
+  "low pitch"
+ ],
+ "seed": 19,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 144.1,
+  "range_st": 8.5,
+  "dur_s": 5.45
+ },
+ "screen_cer": 0.014,
+ "band_hz": [
+  95,
+  150
+ ],
+ "files": {
+  "listen": "bo/bo_B_5a66fbcf.wav",
+  "raw": "bo/bo_B_5a66fbcf.raw.wav",
+  "identity_sample": "bo/bo_B_5a66fbcf.mau.wav"
+ },
+ "spoken_text": "Duma… Biết làm rau câu luôn.",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 0.92,
+ "loudness_lufs": -20,
+ "heard": "Zuma biết làm rau câu luôn",
+ "cer": 0.048,
+ "pitch_test_line": {
+  "median_hz": 143.9,
+  "range_st": 6.9,
+  "dur_s": 2.04
+ },
+ "pitch_identity": {
+  "median_hz": 144.1,
+  "range_st": 8.5,
+  "dur_s": 5.45
+ },
+ "character": "Bò Bía",
+ "test_line": "Duma… Biết làm rau câu luôn."
+}

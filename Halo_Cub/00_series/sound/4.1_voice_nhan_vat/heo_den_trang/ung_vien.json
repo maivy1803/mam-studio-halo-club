@@ -1,0 +1,153 @@
+{
+ "character": "Heo Ba Chỉ",
+ "key": "heo_den_trang",
+ "test_line": "Hả? Ăn trước tính sau.",
+ "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+ "tempo": 0.85,
+ "candidates": [
+  {
+   "letter": "A",
+   "voice_id": "cabec0e2",
+   "voicestudio_name": "Halo_Cub - heo_den_trang - A - seed 123",
+   "pool": "m",
+   "instruct": "male, young adult, very low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "very low pitch"
+   ],
+   "seed": 123,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 107.3,
+    "range_st": 8.7,
+    "dur_s": 5.42
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    70,
+    115
+   ],
+   "files": {
+    "listen": "heo_den_trang/heo_den_trang_A_cabec0e2.wav",
+    "raw": "heo_den_trang/heo_den_trang_A_cabec0e2.raw.wav",
+    "identity_sample": "heo_den_trang/heo_den_trang_A_cabec0e2.mau.wav"
+   },
+   "spoken_text": "Hả? Ăn trước tính sau.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.85,
+   "loudness_lufs": -20,
+   "heard": "Ăn trước tính sau",
+   "cer": 0.125,
+   "pitch_test_line": {
+    "median_hz": 104.2,
+    "range_st": 10.2,
+    "dur_s": 1.88
+   },
+   "pitch_identity": {
+    "median_hz": 107.3,
+    "range_st": 8.7,
+    "dur_s": 5.42
+   }
+  },
+  {
+   "letter": "B",
+   "voice_id": "c95929fd",
+   "voicestudio_name": "Halo_Cub - heo_den_trang - B - seed 19",
+   "pool": "m",
+   "instruct": "male, young adult, very low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "very low pitch"
+   ],
+   "seed": 19,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 113.8,
+    "range_st": 7.2,
+    "dur_s": 5.37
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    70,
+    115
+   ],
+   "files": {
+    "listen": "heo_den_trang/heo_den_trang_B_c95929fd.wav",
+    "raw": "heo_den_trang/heo_den_trang_B_c95929fd.raw.wav",
+    "identity_sample": "heo_den_trang/heo_den_trang_B_c95929fd.mau.wav"
+   },
+   "spoken_text": "Hả? Ăn trước tính sau.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.85,
+   "loudness_lufs": -20,
+   "heard": "Hả? Ăn trước tính sau.",
+   "cer": 0.0,
+   "pitch_test_line": {
+    "median_hz": 112.2,
+    "range_st": 9.2,
+    "dur_s": 1.83
+   },
+   "pitch_identity": {
+    "median_hz": 113.8,
+    "range_st": 7.2,
+    "dur_s": 5.37
+   }
+  },
+  {
+   "letter": "C",
+   "voice_id": "660584f8",
+   "voicestudio_name": "Halo_Cub - heo_den_trang - C - seed 88",
+   "pool": "m",
+   "instruct": "male, young adult, very low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "very low pitch"
+   ],
+   "seed": 88,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 116.4,
+    "range_st": 8.1,
+    "dur_s": 5.4
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    70,
+    115
+   ],
+   "files": {
+    "listen": "heo_den_trang/heo_den_trang_C_660584f8.wav",
+    "raw": "heo_den_trang/heo_den_trang_C_660584f8.raw.wav",
+    "identity_sample": "heo_den_trang/heo_den_trang_C_660584f8.mau.wav"
+   },
+   "spoken_text": "Hả? Ăn trước tính sau.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.85,
+   "loudness_lufs": -20,
+   "heard": "Hả? Ăn trước tính sau.",
+   "cer": 0.0,
+   "pitch_test_line": {
+    "median_hz": 114.9,
+    "range_st": 10.6,
+    "dur_s": 1.82
+   },
+   "pitch_identity": {
+    "median_hz": 116.4,
+    "range_st": 8.1,
+    "dur_s": 5.4
+   }
+  }
+ ]
+}

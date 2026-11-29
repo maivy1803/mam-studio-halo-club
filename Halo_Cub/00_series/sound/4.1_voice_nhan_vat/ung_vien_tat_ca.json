@@ -1,0 +1,1252 @@
+{
+ "heo_den_trang": {
+  "character": "Heo Ba Chỉ",
+  "key": "heo_den_trang",
+  "test_line": "Hả? Ăn trước tính sau.",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 0.85,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "cabec0e2",
+    "voicestudio_name": "Halo_Cub - heo_den_trang - A - seed 123",
+    "pool": "m",
+    "instruct": "male, young adult, very low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "very low pitch"
+    ],
+    "seed": 123,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 107.3,
+     "range_st": 8.7,
+     "dur_s": 5.42
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     70,
+     115
+    ],
+    "files": {
+     "listen": "heo_den_trang/heo_den_trang_A_cabec0e2.wav",
+     "raw": "heo_den_trang/heo_den_trang_A_cabec0e2.raw.wav",
+     "identity_sample": "heo_den_trang/heo_den_trang_A_cabec0e2.mau.wav"
+    },
+    "spoken_text": "Hả? Ăn trước tính sau.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.85,
+    "loudness_lufs": -20,
+    "heard": "Ăn trước tính sau",
+    "cer": 0.125,
+    "pitch_test_line": {
+     "median_hz": 104.2,
+     "range_st": 10.2,
+     "dur_s": 1.88
+    },
+    "pitch_identity": {
+     "median_hz": 107.3,
+     "range_st": 8.7,
+     "dur_s": 5.42
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "c95929fd",
+    "voicestudio_name": "Halo_Cub - heo_den_trang - B - seed 19",
+    "pool": "m",
+    "instruct": "male, young adult, very low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "very low pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 113.8,
+     "range_st": 7.2,
+     "dur_s": 5.37
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     70,
+     115
+    ],
+    "files": {
+     "listen": "heo_den_trang/heo_den_trang_B_c95929fd.wav",
+     "raw": "heo_den_trang/heo_den_trang_B_c95929fd.raw.wav",
+     "identity_sample": "heo_den_trang/heo_den_trang_B_c95929fd.mau.wav"
+    },
+    "spoken_text": "Hả? Ăn trước tính sau.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.85,
+    "loudness_lufs": -20,
+    "heard": "Hả? Ăn trước tính sau.",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 112.2,
+     "range_st": 9.2,
+     "dur_s": 1.83
+    },
+    "pitch_identity": {
+     "median_hz": 113.8,
+     "range_st": 7.2,
+     "dur_s": 5.37
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "660584f8",
+    "voicestudio_name": "Halo_Cub - heo_den_trang - C - seed 88",
+    "pool": "m",
+    "instruct": "male, young adult, very low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "very low pitch"
+    ],
+    "seed": 88,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 116.4,
+     "range_st": 8.1,
+     "dur_s": 5.4
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     70,
+     115
+    ],
+    "files": {
+     "listen": "heo_den_trang/heo_den_trang_C_660584f8.wav",
+     "raw": "heo_den_trang/heo_den_trang_C_660584f8.raw.wav",
+     "identity_sample": "heo_den_trang/heo_den_trang_C_660584f8.mau.wav"
+    },
+    "spoken_text": "Hả? Ăn trước tính sau.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.85,
+    "loudness_lufs": -20,
+    "heard": "Hả? Ăn trước tính sau.",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 114.9,
+     "range_st": 10.6,
+     "dur_s": 1.82
+    },
+    "pitch_identity": {
+     "median_hz": 116.4,
+     "range_st": 8.1,
+     "dur_s": 5.4
+    }
+   }
+  ]
+ },
+ "bo": {
+  "character": "Bò Bía",
+  "key": "bo",
+  "test_line": "Duma… Biết làm rau câu luôn.",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 0.92,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "a0b7b057",
+    "voicestudio_name": "Halo_Cub - bo - A - seed 7",
+    "pool": "m",
+    "instruct": "male, young adult, low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 7,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 142.6,
+     "range_st": 10.1,
+     "dur_s": 5.38
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     95,
+     150
+    ],
+    "files": {
+     "listen": "bo/bo_A_a0b7b057.wav",
+     "raw": "bo/bo_A_a0b7b057.raw.wav",
+     "identity_sample": "bo/bo_A_a0b7b057.mau.wav"
+    },
+    "spoken_text": "Duma… Biết làm rau câu luôn.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.92,
+    "loudness_lufs": -20,
+    "heard": "Duma biết làm rau câu luôn",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 164.4,
+     "range_st": 9.4,
+     "dur_s": 2.0
+    },
+    "pitch_identity": {
+     "median_hz": 142.6,
+     "range_st": 10.1,
+     "dur_s": 5.38
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "5a66fbcf",
+    "voicestudio_name": "Halo_Cub - bo - B - seed 19",
+    "pool": "m",
+    "instruct": "male, young adult, low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 144.1,
+     "range_st": 8.5,
+     "dur_s": 5.45
+    },
+    "screen_cer": 0.014,
+    "band_hz": [
+     95,
+     150
+    ],
+    "files": {
+     "listen": "bo/bo_B_5a66fbcf.wav",
+     "raw": "bo/bo_B_5a66fbcf.raw.wav",
+     "identity_sample": "bo/bo_B_5a66fbcf.mau.wav"
+    },
+    "spoken_text": "Duma… Biết làm rau câu luôn.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.92,
+    "loudness_lufs": -20,
+    "heard": "Zuma biết làm rau câu luôn",
+    "cer": 0.048,
+    "pitch_test_line": {
+     "median_hz": 143.9,
+     "range_st": 6.9,
+     "dur_s": 2.04
+    },
+    "pitch_identity": {
+     "median_hz": 144.1,
+     "range_st": 8.5,
+     "dur_s": 5.45
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "a6b1df3d",
+    "voicestudio_name": "Halo_Cub - bo - C - seed 88",
+    "pool": "m",
+    "instruct": "male, young adult, low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 88,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 148.6,
+     "range_st": 9.0,
+     "dur_s": 5.36
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     95,
+     150
+    ],
+    "files": {
+     "listen": "bo/bo_C_a6b1df3d.wav",
+     "raw": "bo/bo_C_a6b1df3d.raw.wav",
+     "identity_sample": "bo/bo_C_a6b1df3d.mau.wav"
+    },
+    "spoken_text": "Duma… Biết làm rau câu luôn.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.92,
+    "loudness_lufs": -20,
+    "heard": "Zuma biết làm rau câu luôn",
+    "cer": 0.048,
+    "pitch_test_line": {
+     "median_hz": 133.9,
+     "range_st": 6.8,
+     "dur_s": 2.0
+    },
+    "pitch_identity": {
+     "median_hz": 148.6,
+     "range_st": 9.0,
+     "dur_s": 5.36
+    }
+   }
+  ]
+ },
+ "ga": {
+  "character": "Gà Kho",
+  "key": "ga",
+  "test_line": "Nội quy điều 7! Mười giờ đóng cổng!",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 1.12,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "b8b0c910",
+    "voicestudio_name": "Halo_Cub - ga - A - seed 7",
+    "pool": "m",
+    "instruct": "male, elderly, low pitch",
+    "attrs": [
+     "male",
+     "elderly",
+     "low pitch"
+    ],
+    "seed": 7,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 155.0,
+     "range_st": 11.4,
+     "dur_s": 5.43
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     175
+    ],
+    "files": {
+     "listen": "ga/ga_A_b8b0c910.wav",
+     "raw": "ga/ga_A_b8b0c910.raw.wav",
+     "identity_sample": "ga/ga_A_b8b0c910.mau.wav"
+    },
+    "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.12,
+    "loudness_lufs": -20,
+    "heard": "Nội quy điều 7, 10 giờ đóng cổng",
+    "cer": 0.25,
+    "pitch_test_line": {
+     "median_hz": 160.4,
+     "range_st": 15.0,
+     "dur_s": 2.2
+    },
+    "pitch_identity": {
+     "median_hz": 155.0,
+     "range_st": 11.4,
+     "dur_s": 5.43
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "688dd59b",
+    "voicestudio_name": "Halo_Cub - ga - B - seed 19",
+    "pool": "m",
+    "instruct": "male, elderly, moderate pitch",
+    "attrs": [
+     "male",
+     "elderly",
+     "moderate pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 171.6,
+     "range_st": 10.8,
+     "dur_s": 5.39
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     175
+    ],
+    "files": {
+     "listen": "ga/ga_B_688dd59b.wav",
+     "raw": "ga/ga_B_688dd59b.raw.wav",
+     "identity_sample": "ga/ga_B_688dd59b.mau.wav"
+    },
+    "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+    "num_step": 48,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.12,
+    "loudness_lufs": -20,
+    "heard": "Nội quy điều 7, 10 giờ đóng cổng.",
+    "cer": 0.25,
+    "pitch_test_line": {
+     "median_hz": 168.9,
+     "range_st": 14.6,
+     "dur_s": 2.26
+    },
+    "pitch_identity": {
+     "median_hz": 171.6,
+     "range_st": 10.8,
+     "dur_s": 5.39
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "3eaeabef",
+    "voicestudio_name": "Halo_Cub - ga - C - seed 88",
+    "pool": "m",
+    "instruct": "male, elderly, moderate pitch",
+    "attrs": [
+     "male",
+     "elderly",
+     "moderate pitch"
+    ],
+    "seed": 88,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 172.8,
+     "range_st": 12.4,
+     "dur_s": 5.41
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     175
+    ],
+    "files": {
+     "listen": "ga/ga_C_3eaeabef.wav",
+     "raw": "ga/ga_C_3eaeabef.raw.wav",
+     "identity_sample": "ga/ga_C_3eaeabef.mau.wav"
+    },
+    "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.12,
+    "loudness_lufs": -20,
+    "heard": "Nội quy điều 7, 10 giờ đóng cổng",
+    "cer": 0.25,
+    "pitch_test_line": {
+     "median_hz": 168.6,
+     "range_st": 15.6,
+     "dur_s": 2.25
+    },
+    "pitch_identity": {
+     "median_hz": 172.8,
+     "range_st": 12.4,
+     "dur_s": 5.41
+    }
+   }
+  ]
+ },
+ "meo": {
+  "character": "Mèo Mướp",
+  "key": "meo",
+  "test_line": "Ờ. Rồi sao?",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 0.9,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "a8c5ce0f",
+    "voicestudio_name": "Halo_Cub - meo - A - seed 42",
+    "pool": "f",
+    "instruct": "female, young adult, low pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 42,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 223.1,
+     "range_st": 9.6,
+     "dur_s": 5.48
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     230
+    ],
+    "files": {
+     "listen": "meo/meo_A_a8c5ce0f.wav",
+     "raw": "meo/meo_A_a8c5ce0f.raw.wav",
+     "identity_sample": "meo/meo_A_a8c5ce0f.mau.wav"
+    },
+    "spoken_text": "Ờ. Rồi sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.9,
+    "loudness_lufs": -20,
+    "heard": "Ờ, rồi sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 269.8,
+     "range_st": 6.8,
+     "dur_s": 1.46
+    },
+    "pitch_identity": {
+     "median_hz": 223.1,
+     "range_st": 9.6,
+     "dur_s": 5.48
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "d0af48cc",
+    "voicestudio_name": "Halo_Cub - meo - B - seed 19",
+    "pool": "f",
+    "instruct": "female, young adult, low pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 233.7,
+     "range_st": 10.1,
+     "dur_s": 5.41
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     230
+    ],
+    "files": {
+     "listen": "meo/meo_B_d0af48cc.wav",
+     "raw": "meo/meo_B_d0af48cc.raw.wav",
+     "identity_sample": "meo/meo_B_d0af48cc.mau.wav"
+    },
+    "spoken_text": "Ờ. Rồi sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.9,
+    "loudness_lufs": -20,
+    "heard": "Ờ, rồi sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 242.8,
+     "range_st": 9.2,
+     "dur_s": 1.48
+    },
+    "pitch_identity": {
+     "median_hz": 233.7,
+     "range_st": 10.1,
+     "dur_s": 5.41
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "50c0ff36",
+    "voicestudio_name": "Halo_Cub - meo - C - seed 123",
+    "pool": "f",
+    "instruct": "female, young adult, low pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 123,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 234.1,
+     "range_st": 9.7,
+     "dur_s": 5.42
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     150,
+     230
+    ],
+    "files": {
+     "listen": "meo/meo_C_50c0ff36.wav",
+     "raw": "meo/meo_C_50c0ff36.raw.wav",
+     "identity_sample": "meo/meo_C_50c0ff36.mau.wav"
+    },
+    "spoken_text": "Ờ. Rồi sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.9,
+    "loudness_lufs": -20,
+    "heard": "Ờ, rồi sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 269.1,
+     "range_st": 14.4,
+     "dur_s": 1.35
+    },
+    "pitch_identity": {
+     "median_hz": 234.1,
+     "range_st": 9.7,
+     "dur_s": 5.42
+    }
+   },
+   {
+    "letter": "D",
+    "voice_id": "f14ae02e",
+    "voicestudio_name": "Halo_Cub - meo - D - seed 517",
+    "pool": "m",
+    "instruct": "male, young adult, low pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "low pitch"
+    ],
+    "seed": 517,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 148.0,
+     "range_st": 8.6,
+     "dur_s": 5.34
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     130,
+     170
+    ],
+    "files": {
+     "listen": "meo/meo_D_f14ae02e.wav",
+     "raw": "meo/meo_D_f14ae02e.raw.wav",
+     "identity_sample": "meo/meo_D_f14ae02e.mau.wav"
+    },
+    "spoken_text": "Ờ. Rồi sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 0.9,
+    "loudness_lufs": -20,
+    "heard": "Ờ, rồi sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 169.6,
+     "range_st": 9.2,
+     "dur_s": 1.44
+    },
+    "pitch_identity": {
+     "median_hz": 148.0,
+     "range_st": 8.6,
+     "dur_s": 5.34
+    }
+   }
+  ]
+ },
+ "cho": {
+  "character": "Chó Xúc Xích",
+  "key": "cho",
+  "test_line": "Lỡ có chuyện gì thì sao?",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 1.08,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "48a38131",
+    "voicestudio_name": "Halo_Cub - cho - A - seed 256",
+    "pool": "m",
+    "instruct": "male, young adult, moderate pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "moderate pitch"
+    ],
+    "seed": 256,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 182.4,
+     "range_st": 9.8,
+     "dur_s": 5.43
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     172,
+     200
+    ],
+    "files": {
+     "listen": "cho/cho_A_48a38131.wav",
+     "raw": "cho/cho_A_48a38131.raw.wav",
+     "identity_sample": "cho/cho_A_48a38131.mau.wav"
+    },
+    "spoken_text": "Lỡ có chuyện gì thì sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Lỡ có chuyện gì thì sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 170.4,
+     "range_st": 9.8,
+     "dur_s": 1.88
+    },
+    "pitch_identity": {
+     "median_hz": 182.4,
+     "range_st": 9.8,
+     "dur_s": 5.43
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "914d5717",
+    "voicestudio_name": "Halo_Cub - cho - B - seed 123",
+    "pool": "m",
+    "instruct": "male, young adult, moderate pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "moderate pitch"
+    ],
+    "seed": 123,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 179.6,
+     "range_st": 11.2,
+     "dur_s": 5.4
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     172,
+     200
+    ],
+    "files": {
+     "listen": "cho/cho_B_914d5717.wav",
+     "raw": "cho/cho_B_914d5717.raw.wav",
+     "identity_sample": "cho/cho_B_914d5717.mau.wav"
+    },
+    "spoken_text": "Lỡ có chuyện gì thì sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Lỡ có chuyện gì thì sao?",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 178.6,
+     "range_st": 17.2,
+     "dur_s": 1.87
+    },
+    "pitch_identity": {
+     "median_hz": 179.6,
+     "range_st": 11.2,
+     "dur_s": 5.4
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "56774c31",
+    "voicestudio_name": "Halo_Cub - cho - C - seed 7",
+    "pool": "m",
+    "instruct": "male, young adult, moderate pitch",
+    "attrs": [
+     "male",
+     "young adult",
+     "moderate pitch"
+    ],
+    "seed": 7,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 176.9,
+     "range_st": 10.6,
+     "dur_s": 5.41
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     172,
+     200
+    ],
+    "files": {
+     "listen": "cho/cho_C_56774c31.wav",
+     "raw": "cho/cho_C_56774c31.raw.wav",
+     "identity_sample": "cho/cho_C_56774c31.mau.wav"
+    },
+    "spoken_text": "Lỡ có chuyện gì thì sao?",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Lỡ có chuyện gì thì sao",
+    "cer": 0.0,
+    "pitch_test_line": {
+     "median_hz": 181.8,
+     "range_st": 8.1,
+     "dur_s": 1.91
+    },
+    "pitch_identity": {
+     "median_hz": 176.9,
+     "range_st": 10.6,
+     "dur_s": 5.41
+    }
+   }
+  ]
+ },
+ "heo_hong": {
+  "character": "Heo Quay",
+  "key": "heo_hong",
+  "test_line": "Hello cả nhà iu! Hôm nay tui review rau câu nha!",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 1.08,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "c7780556",
+    "voicestudio_name": "Halo_Cub - heo_hong - A - seed 42",
+    "pool": "f",
+    "instruct": "female, young adult, high pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "high pitch"
+    ],
+    "seed": 42,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 312.6,
+     "range_st": 9.0,
+     "dur_s": 5.41
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     220,
+     340
+    ],
+    "files": {
+     "listen": "heo_hong/heo_hong_A_c7780556.wav",
+     "raw": "heo_hong/heo_hong_A_c7780556.raw.wav",
+     "identity_sample": "heo_hong/heo_hong_A_c7780556.mau.wav"
+    },
+    "spoken_text": "Hello cả nhà iu! Hôm nay tui review rau câu nha!",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Hello cả nhà yêu, hôm nay tôi review rau câu nha!",
+    "cer": 0.083,
+    "pitch_test_line": {
+     "median_hz": 373.1,
+     "range_st": 7.5,
+     "dur_s": 2.88
+    },
+    "pitch_identity": {
+     "median_hz": 312.6,
+     "range_st": 9.0,
+     "dur_s": 5.41
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "a3149e70",
+    "voicestudio_name": "Halo_Cub - heo_hong - B - seed 88",
+    "pool": "f",
+    "instruct": "female, young adult, high pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "high pitch"
+    ],
+    "seed": 88,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 313.4,
+     "range_st": 9.7,
+     "dur_s": 5.46
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     220,
+     340
+    ],
+    "files": {
+     "listen": "heo_hong/heo_hong_B_a3149e70.wav",
+     "raw": "heo_hong/heo_hong_B_a3149e70.raw.wav",
+     "identity_sample": "heo_hong/heo_hong_B_a3149e70.mau.wav"
+    },
+    "spoken_text": "Hello cả nhà iu! Hôm nay tui review rau câu nha!",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Hello cả nhà yêu, hôm nay tôi review rau câu nha!",
+    "cer": 0.083,
+    "pitch_test_line": {
+     "median_hz": 389.4,
+     "range_st": 9.5,
+     "dur_s": 2.9
+    },
+    "pitch_identity": {
+     "median_hz": 313.4,
+     "range_st": 9.7,
+     "dur_s": 5.46
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "518621ce",
+    "voicestudio_name": "Halo_Cub - heo_hong - C - seed 19",
+    "pool": "f",
+    "instruct": "female, young adult, high pitch",
+    "attrs": [
+     "female",
+     "young adult",
+     "high pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 315.5,
+     "range_st": 10.1,
+     "dur_s": 5.31
+    },
+    "screen_cer": 0.042,
+    "band_hz": [
+     220,
+     340
+    ],
+    "files": {
+     "listen": "heo_hong/heo_hong_C_518621ce.wav",
+     "raw": "heo_hong/heo_hong_C_518621ce.raw.wav",
+     "identity_sample": "heo_hong/heo_hong_C_518621ce.mau.wav"
+    },
+    "spoken_text": "Hello cả nhà iu! Hôm nay tui review rau câu nha!",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.08,
+    "loudness_lufs": -20,
+    "heard": "Hello cả nhà yêu, hôm nay tôi review rau câu nha.",
+    "cer": 0.083,
+    "pitch_test_line": {
+     "median_hz": 363.4,
+     "range_st": 8.7,
+     "dur_s": 2.84
+    },
+    "pitch_identity": {
+     "median_hz": 315.5,
+     "range_st": 10.1,
+     "dur_s": 5.31
+    }
+   }
+  ]
+ },
+ "vit": {
+  "character": "Vịt Lộn",
+  "key": "vit",
+  "test_line": "Khi dễ tao mạy.",
+  "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "tempo": 1.0,
+  "candidates": [
+   {
+    "letter": "A",
+    "voice_id": "a0c8c41a",
+    "voicestudio_name": "Halo_Cub - vit - A - seed 19",
+    "pool": "m",
+    "instruct": "male, teenager, very high pitch",
+    "attrs": [
+     "male",
+     "teenager",
+     "very high pitch"
+    ],
+    "seed": 19,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 278.2,
+     "range_st": 10.4,
+     "dur_s": 5.33
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     250,
+     500
+    ],
+    "pitch_shift_st": 5,
+    "pitch_shifted": {
+     "median_hz": 347.0,
+     "range_st": 11.0,
+     "dur_s": 1.29
+    },
+    "files": {
+     "listen": "vit/vit_A_a0c8c41a.wav",
+     "raw": "vit/vit_A_a0c8c41a.raw.wav",
+     "identity_sample": "vit/vit_A_a0c8c41a.mau.wav",
+     "listen_shifted": "vit/vit_A_a0c8c41a.cao5.wav"
+    },
+    "spoken_text": "Khi dễ tao mạy.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.0,
+    "loudness_lufs": -20,
+    "heard": "Khi dễ tào mạnh",
+    "cer": 0.273,
+    "pitch_test_line": {
+     "median_hz": 259.9,
+     "range_st": 10.2,
+     "dur_s": 1.3
+    },
+    "pitch_identity": {
+     "median_hz": 278.2,
+     "range_st": 10.4,
+     "dur_s": 5.33
+    }
+   },
+   {
+    "letter": "B",
+    "voice_id": "fa4a1790",
+    "voicestudio_name": "Halo_Cub - vit - B - seed 88",
+    "pool": "m",
+    "instruct": "male, teenager, very high pitch",
+    "attrs": [
+     "male",
+     "teenager",
+     "very high pitch"
+    ],
+    "seed": 88,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 265.9,
+     "range_st": 11.6,
+     "dur_s": 5.43
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     250,
+     500
+    ],
+    "pitch_shift_st": 5,
+    "pitch_shifted": {
+     "median_hz": 378.2,
+     "range_st": 8.8,
+     "dur_s": 1.67
+    },
+    "files": {
+     "listen": "vit/vit_B_fa4a1790.wav",
+     "raw": "vit/vit_B_fa4a1790.raw.wav",
+     "identity_sample": "vit/vit_B_fa4a1790.mau.wav",
+     "listen_shifted": "vit/vit_B_fa4a1790.cao5.wav"
+    },
+    "spoken_text": "Khi dễ tao mạy.",
+    "num_step": 48,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.0,
+    "loudness_lufs": -20,
+    "heard": "Khi dễ tào mạnh",
+    "cer": 0.273,
+    "pitch_test_line": {
+     "median_hz": 283.5,
+     "range_st": 7.5,
+     "dur_s": 1.68
+    },
+    "pitch_identity": {
+     "median_hz": 265.9,
+     "range_st": 11.6,
+     "dur_s": 5.43
+    }
+   },
+   {
+    "letter": "C",
+    "voice_id": "835d9813",
+    "voicestudio_name": "Halo_Cub - vit - C - seed 42",
+    "pool": "m",
+    "instruct": "male, teenager, very high pitch",
+    "attrs": [
+     "male",
+     "teenager",
+     "very high pitch"
+    ],
+    "seed": 42,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 264.2,
+     "range_st": 11.8,
+     "dur_s": 5.42
+    },
+    "screen_cer": 0.0,
+    "band_hz": [
+     250,
+     500
+    ],
+    "pitch_shift_st": 5,
+    "pitch_shifted": {
+     "median_hz": 421.6,
+     "range_st": 7.5,
+     "dur_s": 1.25
+    },
+    "files": {
+     "listen": "vit/vit_C_835d9813.wav",
+     "raw": "vit/vit_C_835d9813.raw.wav",
+     "identity_sample": "vit/vit_C_835d9813.mau.wav",
+     "listen_shifted": "vit/vit_C_835d9813.cao5.wav"
+    },
+    "spoken_text": "Khi dễ tao mạy.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.0,
+    "loudness_lufs": -20,
+    "heard": "Khi dễ tao mày",
+    "cer": 0.091,
+    "pitch_test_line": {
+     "median_hz": 315.2,
+     "range_st": 6.5,
+     "dur_s": 1.26
+    },
+    "pitch_identity": {
+     "median_hz": 264.2,
+     "range_st": 11.8,
+     "dur_s": 5.42
+    }
+   },
+   {
+    "letter": "D",
+    "voice_id": "50a2bc17",
+    "voicestudio_name": "Halo_Cub - vit - D - seed 256",
+    "pool": "m",
+    "instruct": "male, teenager, very high pitch",
+    "attrs": [
+     "male",
+     "teenager",
+     "very high pitch"
+    ],
+    "seed": 256,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 262.1,
+     "range_st": 11.7,
+     "dur_s": 5.14
+    },
+    "screen_cer": 0.014,
+    "band_hz": [
+     250,
+     500
+    ],
+    "pitch_shift_st": 5,
+    "pitch_shifted": {
+     "median_hz": 414.0,
+     "range_st": 5.6,
+     "dur_s": 1.31
+    },
+    "files": {
+     "listen": "vit/vit_D_50a2bc17.wav",
+     "raw": "vit/vit_D_50a2bc17.raw.wav",
+     "identity_sample": "vit/vit_D_50a2bc17.mau.wav",
+     "listen_shifted": "vit/vit_D_50a2bc17.cao5.wav"
+    },
+    "spoken_text": "Khi dễ tao mạy.",
+    "num_step": 32,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.0,
+    "loudness_lufs": -20,
+    "heard": "Khi dễ tao mày",
+    "cer": 0.091,
+    "pitch_test_line": {
+     "median_hz": 306.0,
+     "range_st": 8.0,
+     "dur_s": 1.32
+    },
+    "pitch_identity": {
+     "median_hz": 262.1,
+     "range_st": 11.7,
+     "dur_s": 5.14
+    }
+   },
+   {
+    "letter": "E",
+    "voice_id": "2f9795e2",
+    "voicestudio_name": "Halo_Cub - vit - E - seed 7",
+    "pool": "m",
+    "instruct": "male, teenager, very high pitch",
+    "attrs": [
+     "male",
+     "teenager",
+     "very high pitch"
+    ],
+    "seed": 7,
+    "model_id": "k2-fsa/OmniVoice",
+    "language": "vi",
+    "screen_pitch": {
+     "median_hz": 258.3,
+     "range_st": 12.0,
+     "dur_s": 5.37
+    },
+    "screen_cer": 0.042,
+    "band_hz": [
+     250,
+     500
+    ],
+    "pitch_shift_st": 5,
+    "pitch_shifted": {
+     "median_hz": 343.1,
+     "range_st": 9.5,
+     "dur_s": 1.64
+    },
+    "files": {
+     "listen": "vit/vit_E_2f9795e2.wav",
+     "raw": "vit/vit_E_2f9795e2.raw.wav",
+     "identity_sample": "vit/vit_E_2f9795e2.mau.wav",
+     "listen_shifted": "vit/vit_E_2f9795e2.cao5.wav"
+    },
+    "spoken_text": "Khi dễ tao mạy.",
+    "num_step": 48,
+    "speed": 1.0,
+    "effect_preset": "raw",
+    "tempo": 1.0,
+    "loudness_lufs": -20,
+    "heard": "Khi dễ tao mạnh",
+    "cer": 0.182,
+    "pitch_test_line": {
+     "median_hz": 256.1,
+     "range_st": 9.5,
+     "dur_s": 1.65
+    },
+    "pitch_identity": {
+     "median_hz": 258.3,
+     "range_st": 12.0,
+     "dur_s": 5.37
+    }
+   }
+  ]
+ }
+}

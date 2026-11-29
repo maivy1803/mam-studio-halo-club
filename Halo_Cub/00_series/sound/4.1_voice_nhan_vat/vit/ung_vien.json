@@ -1,0 +1,284 @@
+{
+ "character": "Vịt Lộn",
+ "key": "vit",
+ "test_line": "Khi dễ tao mạy.",
+ "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+ "tempo": 1.0,
+ "candidates": [
+  {
+   "letter": "A",
+   "voice_id": "a0c8c41a",
+   "voicestudio_name": "Halo_Cub - vit - A - seed 19",
+   "pool": "m",
+   "instruct": "male, teenager, very high pitch",
+   "attrs": [
+    "male",
+    "teenager",
+    "very high pitch"
+   ],
+   "seed": 19,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 278.2,
+    "range_st": 10.4,
+    "dur_s": 5.33
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    250,
+    500
+   ],
+   "pitch_shift_st": 5,
+   "pitch_shifted": {
+    "median_hz": 347.0,
+    "range_st": 11.0,
+    "dur_s": 1.29
+   },
+   "files": {
+    "listen": "vit/vit_A_a0c8c41a.wav",
+    "raw": "vit/vit_A_a0c8c41a.raw.wav",
+    "identity_sample": "vit/vit_A_a0c8c41a.mau.wav",
+    "listen_shifted": "vit/vit_A_a0c8c41a.cao5.wav"
+   },
+   "spoken_text": "Khi dễ tao mạy.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.0,
+   "loudness_lufs": -20,
+   "heard": "Khi dễ tào mạnh",
+   "cer": 0.273,
+   "pitch_test_line": {
+    "median_hz": 259.9,
+    "range_st": 10.2,
+    "dur_s": 1.3
+   },
+   "pitch_identity": {
+    "median_hz": 278.2,
+    "range_st": 10.4,
+    "dur_s": 5.33
+   }
+  },
+  {
+   "letter": "B",
+   "voice_id": "fa4a1790",
+   "voicestudio_name": "Halo_Cub - vit - B - seed 88",
+   "pool": "m",
+   "instruct": "male, teenager, very high pitch",
+   "attrs": [
+    "male",
+    "teenager",
+    "very high pitch"
+   ],
+   "seed": 88,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 265.9,
+    "range_st": 11.6,
+    "dur_s": 5.43
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    250,
+    500
+   ],
+   "pitch_shift_st": 5,
+   "pitch_shifted": {
+    "median_hz": 378.2,
+    "range_st": 8.8,
+    "dur_s": 1.67
+   },
+   "files": {
+    "listen": "vit/vit_B_fa4a1790.wav",
+    "raw": "vit/vit_B_fa4a1790.raw.wav",
+    "identity_sample": "vit/vit_B_fa4a1790.mau.wav",
+    "listen_shifted": "vit/vit_B_fa4a1790.cao5.wav"
+   },
+   "spoken_text": "Khi dễ tao mạy.",
+   "num_step": 48,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.0,
+   "loudness_lufs": -20,
+   "heard": "Khi dễ tào mạnh",
+   "cer": 0.273,
+   "pitch_test_line": {
+    "median_hz": 283.5,
+    "range_st": 7.5,
+    "dur_s": 1.68
+   },
+   "pitch_identity": {
+    "median_hz": 265.9,
+    "range_st": 11.6,
+    "dur_s": 5.43
+   }
+  },
+  {
+   "letter": "C",
+   "voice_id": "835d9813",
+   "voicestudio_name": "Halo_Cub - vit - C - seed 42",
+   "pool": "m",
+   "instruct": "male, teenager, very high pitch",
+   "attrs": [
+    "male",
+    "teenager",
+    "very high pitch"
+   ],
+   "seed": 42,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 264.2,
+    "range_st": 11.8,
+    "dur_s": 5.42
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    250,
+    500
+   ],
+   "pitch_shift_st": 5,
+   "pitch_shifted": {
+    "median_hz": 421.6,
+    "range_st": 7.5,
+    "dur_s": 1.25
+   },
+   "files": {
+    "listen": "vit/vit_C_835d9813.wav",
+    "raw": "vit/vit_C_835d9813.raw.wav",
+    "identity_sample": "vit/vit_C_835d9813.mau.wav",
+    "listen_shifted": "vit/vit_C_835d9813.cao5.wav"
+   },
+   "spoken_text": "Khi dễ tao mạy.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.0,
+   "loudness_lufs": -20,
+   "heard": "Khi dễ tao mày",
+   "cer": 0.091,
+   "pitch_test_line": {
+    "median_hz": 315.2,
+    "range_st": 6.5,
+    "dur_s": 1.26
+   },
+   "pitch_identity": {
+    "median_hz": 264.2,
+    "range_st": 11.8,
+    "dur_s": 5.42
+   }
+  },
+  {
+   "letter": "D",
+   "voice_id": "50a2bc17",
+   "voicestudio_name": "Halo_Cub - vit - D - seed 256",
+   "pool": "m",
+   "instruct": "male, teenager, very high pitch",
+   "attrs": [
+    "male",
+    "teenager",
+    "very high pitch"
+   ],
+   "seed": 256,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 262.1,
+    "range_st": 11.7,
+    "dur_s": 5.14
+   },
+   "screen_cer": 0.014,
+   "band_hz": [
+    250,
+    500
+   ],
+   "pitch_shift_st": 5,
+   "pitch_shifted": {
+    "median_hz": 414.0,
+    "range_st": 5.6,
+    "dur_s": 1.31
+   },
+   "files": {
+    "listen": "vit/vit_D_50a2bc17.wav",
+    "raw": "vit/vit_D_50a2bc17.raw.wav",
+    "identity_sample": "vit/vit_D_50a2bc17.mau.wav",
+    "listen_shifted": "vit/vit_D_50a2bc17.cao5.wav"
+   },
+   "spoken_text": "Khi dễ tao mạy.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.0,
+   "loudness_lufs": -20,
+   "heard": "Khi dễ tao mày",
+   "cer": 0.091,
+   "pitch_test_line": {
+    "median_hz": 306.0,
+    "range_st": 8.0,
+    "dur_s": 1.32
+   },
+   "pitch_identity": {
+    "median_hz": 262.1,
+    "range_st": 11.7,
+    "dur_s": 5.14
+   }
+  },
+  {
+   "letter": "E",
+   "voice_id": "2f9795e2",
+   "voicestudio_name": "Halo_Cub - vit - E - seed 7",
+   "pool": "m",
+   "instruct": "male, teenager, very high pitch",
+   "attrs": [
+    "male",
+    "teenager",
+    "very high pitch"
+   ],
+   "seed": 7,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 258.3,
+    "range_st": 12.0,
+    "dur_s": 5.37
+   },
+   "screen_cer": 0.042,
+   "band_hz": [
+    250,
+    500
+   ],
+   "pitch_shift_st": 5,
+   "pitch_shifted": {
+    "median_hz": 343.1,
+    "range_st": 9.5,
+    "dur_s": 1.64
+   },
+   "files": {
+    "listen": "vit/vit_E_2f9795e2.wav",
+    "raw": "vit/vit_E_2f9795e2.raw.wav",
+    "identity_sample": "vit/vit_E_2f9795e2.mau.wav",
+    "listen_shifted": "vit/vit_E_2f9795e2.cao5.wav"
+   },
+   "spoken_text": "Khi dễ tao mạy.",
+   "num_step": 48,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 1.0,
+   "loudness_lufs": -20,
+   "heard": "Khi dễ tao mạnh",
+   "cer": 0.182,
+   "pitch_test_line": {
+    "median_hz": 256.1,
+    "range_st": 9.5,
+    "dur_s": 1.65
+   },
+   "pitch_identity": {
+    "median_hz": 258.3,
+    "range_st": 12.0,
+    "dur_s": 5.37
+   }
+  }
+ ]
+}

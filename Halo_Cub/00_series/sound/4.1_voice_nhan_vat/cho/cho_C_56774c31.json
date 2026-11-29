@@ -1,0 +1,50 @@
+{
+ "letter": "C",
+ "voice_id": "56774c31",
+ "voicestudio_name": "Halo_Cub - cho - C - seed 7",
+ "pool": "m",
+ "instruct": "male, young adult, moderate pitch",
+ "attrs": [
+  "male",
+  "young adult",
+  "moderate pitch"
+ ],
+ "seed": 7,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 176.9,
+  "range_st": 10.6,
+  "dur_s": 5.41
+ },
+ "screen_cer": 0.0,
+ "band_hz": [
+  172,
+  200
+ ],
+ "files": {
+  "listen": "cho/cho_C_56774c31.wav",
+  "raw": "cho/cho_C_56774c31.raw.wav",
+  "identity_sample": "cho/cho_C_56774c31.mau.wav"
+ },
+ "spoken_text": "Lỡ có chuyện gì thì sao?",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 1.08,
+ "loudness_lufs": -20,
+ "heard": "Lỡ có chuyện gì thì sao",
+ "cer": 0.0,
+ "pitch_test_line": {
+  "median_hz": 181.8,
+  "range_st": 8.1,
+  "dur_s": 1.91
+ },
+ "pitch_identity": {
+  "median_hz": 176.9,
+  "range_st": 10.6,
+  "dur_s": 5.41
+ },
+ "character": "Chó Xúc Xích",
+ "test_line": "Lỡ có chuyện gì thì sao?"
+}

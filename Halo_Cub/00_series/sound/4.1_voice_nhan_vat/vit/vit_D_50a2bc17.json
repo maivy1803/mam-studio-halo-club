@@ -1,0 +1,57 @@
+{
+ "letter": "D",
+ "voice_id": "50a2bc17",
+ "voicestudio_name": "Halo_Cub - vit - D - seed 256",
+ "pool": "m",
+ "instruct": "male, teenager, very high pitch",
+ "attrs": [
+  "male",
+  "teenager",
+  "very high pitch"
+ ],
+ "seed": 256,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 262.1,
+  "range_st": 11.7,
+  "dur_s": 5.14
+ },
+ "screen_cer": 0.014,
+ "band_hz": [
+  250,
+  500
+ ],
+ "pitch_shift_st": 5,
+ "pitch_shifted": {
+  "median_hz": 414.0,
+  "range_st": 5.6,
+  "dur_s": 1.31
+ },
+ "files": {
+  "listen": "vit/vit_D_50a2bc17.wav",
+  "raw": "vit/vit_D_50a2bc17.raw.wav",
+  "identity_sample": "vit/vit_D_50a2bc17.mau.wav",
+  "listen_shifted": "vit/vit_D_50a2bc17.cao5.wav"
+ },
+ "spoken_text": "Khi dễ tao mạy.",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 1.0,
+ "loudness_lufs": -20,
+ "heard": "Khi dễ tao mày",
+ "cer": 0.091,
+ "pitch_test_line": {
+  "median_hz": 306.0,
+  "range_st": 8.0,
+  "dur_s": 1.32
+ },
+ "pitch_identity": {
+  "median_hz": 262.1,
+  "range_st": 11.7,
+  "dur_s": 5.14
+ },
+ "character": "Vịt Lộn",
+ "test_line": "Khi dễ tao mạy."
+}

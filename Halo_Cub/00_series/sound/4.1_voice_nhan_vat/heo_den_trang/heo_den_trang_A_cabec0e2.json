@@ -1,0 +1,50 @@
+{
+ "letter": "A",
+ "voice_id": "cabec0e2",
+ "voicestudio_name": "Halo_Cub - heo_den_trang - A - seed 123",
+ "pool": "m",
+ "instruct": "male, young adult, very low pitch",
+ "attrs": [
+  "male",
+  "young adult",
+  "very low pitch"
+ ],
+ "seed": 123,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 107.3,
+  "range_st": 8.7,
+  "dur_s": 5.42
+ },
+ "screen_cer": 0.0,
+ "band_hz": [
+  70,
+  115
+ ],
+ "files": {
+  "listen": "heo_den_trang/heo_den_trang_A_cabec0e2.wav",
+  "raw": "heo_den_trang/heo_den_trang_A_cabec0e2.raw.wav",
+  "identity_sample": "heo_den_trang/heo_den_trang_A_cabec0e2.mau.wav"
+ },
+ "spoken_text": "Hả? Ăn trước tính sau.",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 0.85,
+ "loudness_lufs": -20,
+ "heard": "Ăn trước tính sau",
+ "cer": 0.125,
+ "pitch_test_line": {
+  "median_hz": 104.2,
+  "range_st": 10.2,
+  "dur_s": 1.88
+ },
+ "pitch_identity": {
+  "median_hz": 107.3,
+  "range_st": 8.7,
+  "dur_s": 5.42
+ },
+ "character": "Heo Ba Chỉ",
+ "test_line": "Hả? Ăn trước tính sau."
+}

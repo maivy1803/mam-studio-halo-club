@@ -1,0 +1,116 @@
+[
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 7,
+  "file": "heo_hong/sang_loc/f_high_seed7.wav",
+  "pitch": {
+   "median_hz": 317.2,
+   "range_st": 10.8,
+   "dur_s": 5.38
+  },
+  "heard": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.0,
+  "secs": 19.0
+ },
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 19,
+  "file": "heo_hong/sang_loc/f_high_seed19.wav",
+  "pitch": {
+   "median_hz": 315.5,
+   "range_st": 10.1,
+   "dur_s": 5.31
+  },
+  "heard": "Nhà chợ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.042,
+  "secs": 19.0
+ },
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 42,
+  "file": "heo_hong/sang_loc/f_high_seed42.wav",
+  "pitch": {
+   "median_hz": 312.6,
+   "range_st": 9.0,
+   "dur_s": 5.41
+  },
+  "heard": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.0,
+  "secs": 19.0
+ },
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 88,
+  "file": "heo_hong/sang_loc/f_high_seed88.wav",
+  "pitch": {
+   "median_hz": 313.4,
+   "range_st": 9.7,
+   "dur_s": 5.46
+  },
+  "heard": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.0,
+  "secs": 18.9
+ },
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 123,
+  "file": "heo_hong/sang_loc/f_high_seed123.wav",
+  "pitch": {
+   "median_hz": 321.2,
+   "range_st": 9.1,
+   "dur_s": 5.43
+  },
+  "heard": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.0,
+  "secs": 19.0
+ },
+ {
+  "pool": "f",
+  "instruct": "female, young adult, high pitch",
+  "attrs": [
+   "female",
+   "young adult",
+   "high pitch"
+  ],
+  "seed": 256,
+  "file": "heo_hong/sang_loc/f_high_seed256.wav",
+  "pitch": {
+   "median_hz": 320.7,
+   "range_st": 10.2,
+   "dur_s": 5.41
+  },
+  "heard": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+  "cer": 0.0,
+  "secs": 19.0
+ }
+]

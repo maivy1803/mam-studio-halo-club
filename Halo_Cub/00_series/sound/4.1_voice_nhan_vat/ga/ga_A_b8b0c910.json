@@ -1,0 +1,50 @@
+{
+ "letter": "A",
+ "voice_id": "b8b0c910",
+ "voicestudio_name": "Halo_Cub - ga - A - seed 7",
+ "pool": "m",
+ "instruct": "male, elderly, low pitch",
+ "attrs": [
+  "male",
+  "elderly",
+  "low pitch"
+ ],
+ "seed": 7,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 155.0,
+  "range_st": 11.4,
+  "dur_s": 5.43
+ },
+ "screen_cer": 0.0,
+ "band_hz": [
+  150,
+  175
+ ],
+ "files": {
+  "listen": "ga/ga_A_b8b0c910.wav",
+  "raw": "ga/ga_A_b8b0c910.raw.wav",
+  "identity_sample": "ga/ga_A_b8b0c910.mau.wav"
+ },
+ "spoken_text": "Nội quy điều bảy! Mười giờ đóng cổng!",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 1.12,
+ "loudness_lufs": -20,
+ "heard": "Nội quy điều 7, 10 giờ đóng cổng",
+ "cer": 0.25,
+ "pitch_test_line": {
+  "median_hz": 160.4,
+  "range_st": 15.0,
+  "dur_s": 2.2
+ },
+ "pitch_identity": {
+  "median_hz": 155.0,
+  "range_st": 11.4,
+  "dur_s": 5.43
+ },
+ "character": "Gà Kho",
+ "test_line": "Nội quy điều 7! Mười giờ đóng cổng!"
+}

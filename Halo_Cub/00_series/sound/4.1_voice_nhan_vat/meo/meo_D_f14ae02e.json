@@ -1,0 +1,50 @@
+{
+ "letter": "D",
+ "voice_id": "f14ae02e",
+ "voicestudio_name": "Halo_Cub - meo - D - seed 517",
+ "pool": "m",
+ "instruct": "male, young adult, low pitch",
+ "attrs": [
+  "male",
+  "young adult",
+  "low pitch"
+ ],
+ "seed": 517,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 148.0,
+  "range_st": 8.6,
+  "dur_s": 5.34
+ },
+ "screen_cer": 0.0,
+ "band_hz": [
+  130,
+  170
+ ],
+ "files": {
+  "listen": "meo/meo_D_f14ae02e.wav",
+  "raw": "meo/meo_D_f14ae02e.raw.wav",
+  "identity_sample": "meo/meo_D_f14ae02e.mau.wav"
+ },
+ "spoken_text": "Ờ. Rồi sao?",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 0.9,
+ "loudness_lufs": -20,
+ "heard": "Ờ, rồi sao?",
+ "cer": 0.0,
+ "pitch_test_line": {
+  "median_hz": 169.6,
+  "range_st": 9.2,
+  "dur_s": 1.44
+ },
+ "pitch_identity": {
+  "median_hz": 148.0,
+  "range_st": 8.6,
+  "dur_s": 5.34
+ },
+ "character": "Mèo Mướp",
+ "test_line": "Ờ. Rồi sao?"
+}

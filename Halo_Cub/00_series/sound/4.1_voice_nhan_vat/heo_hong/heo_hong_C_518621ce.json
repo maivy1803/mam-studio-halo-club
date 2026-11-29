@@ -1,0 +1,50 @@
+{
+ "letter": "C",
+ "voice_id": "518621ce",
+ "voicestudio_name": "Halo_Cub - heo_hong - C - seed 19",
+ "pool": "f",
+ "instruct": "female, young adult, high pitch",
+ "attrs": [
+  "female",
+  "young adult",
+  "high pitch"
+ ],
+ "seed": 19,
+ "model_id": "k2-fsa/OmniVoice",
+ "language": "vi",
+ "screen_pitch": {
+  "median_hz": 315.5,
+  "range_st": 10.1,
+  "dur_s": 5.31
+ },
+ "screen_cer": 0.042,
+ "band_hz": [
+  220,
+  340
+ ],
+ "files": {
+  "listen": "heo_hong/heo_hong_C_518621ce.wav",
+  "raw": "heo_hong/heo_hong_C_518621ce.raw.wav",
+  "identity_sample": "heo_hong/heo_hong_C_518621ce.mau.wav"
+ },
+ "spoken_text": "Hello cả nhà iu! Hôm nay tui review rau câu nha!",
+ "num_step": 32,
+ "speed": 1.0,
+ "effect_preset": "raw",
+ "tempo": 1.08,
+ "loudness_lufs": -20,
+ "heard": "Hello cả nhà yêu, hôm nay tôi review rau câu nha.",
+ "cer": 0.083,
+ "pitch_test_line": {
+  "median_hz": 363.4,
+  "range_st": 8.7,
+  "dur_s": 2.84
+ },
+ "pitch_identity": {
+  "median_hz": 315.5,
+  "range_st": 10.1,
+  "dur_s": 5.31
+ },
+ "character": "Heo Quay",
+ "test_line": "Hello cả nhà iu! Hôm nay tui review rau câu nha!"
+}

@@ -1,0 +1,153 @@
+{
+ "character": "Bò Bía",
+ "key": "bo",
+ "test_line": "Duma… Biết làm rau câu luôn.",
+ "identity_line": "Nhà trọ Halo nằm trong một con hẻm nhỏ ở Sài Gòn, có bếp chung, bàn ăn dài và dây phơi ngoài sân.",
+ "tempo": 0.92,
+ "candidates": [
+  {
+   "letter": "A",
+   "voice_id": "a0b7b057",
+   "voicestudio_name": "Halo_Cub - bo - A - seed 7",
+   "pool": "m",
+   "instruct": "male, young adult, low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "low pitch"
+   ],
+   "seed": 7,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 142.6,
+    "range_st": 10.1,
+    "dur_s": 5.38
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    95,
+    150
+   ],
+   "files": {
+    "listen": "bo/bo_A_a0b7b057.wav",
+    "raw": "bo/bo_A_a0b7b057.raw.wav",
+    "identity_sample": "bo/bo_A_a0b7b057.mau.wav"
+   },
+   "spoken_text": "Duma… Biết làm rau câu luôn.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.92,
+   "loudness_lufs": -20,
+   "heard": "Duma biết làm rau câu luôn",
+   "cer": 0.0,
+   "pitch_test_line": {
+    "median_hz": 164.4,
+    "range_st": 9.4,
+    "dur_s": 2.0
+   },
+   "pitch_identity": {
+    "median_hz": 142.6,
+    "range_st": 10.1,
+    "dur_s": 5.38
+   }
+  },
+  {
+   "letter": "B",
+   "voice_id": "5a66fbcf",
+   "voicestudio_name": "Halo_Cub - bo - B - seed 19",
+   "pool": "m",
+   "instruct": "male, young adult, low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "low pitch"
+   ],
+   "seed": 19,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 144.1,
+    "range_st": 8.5,
+    "dur_s": 5.45
+   },
+   "screen_cer": 0.014,
+   "band_hz": [
+    95,
+    150
+   ],
+   "files": {
+    "listen": "bo/bo_B_5a66fbcf.wav",
+    "raw": "bo/bo_B_5a66fbcf.raw.wav",
+    "identity_sample": "bo/bo_B_5a66fbcf.mau.wav"
+   },
+   "spoken_text": "Duma… Biết làm rau câu luôn.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.92,
+   "loudness_lufs": -20,
+   "heard": "Zuma biết làm rau câu luôn",
+   "cer": 0.048,
+   "pitch_test_line": {
+    "median_hz": 143.9,
+    "range_st": 6.9,
+    "dur_s": 2.04
+   },
+   "pitch_identity": {
+    "median_hz": 144.1,
+    "range_st": 8.5,
+    "dur_s": 5.45
+   }
+  },
+  {
+   "letter": "C",
+   "voice_id": "a6b1df3d",
+   "voicestudio_name": "Halo_Cub - bo - C - seed 88",
+   "pool": "m",
+   "instruct": "male, young adult, low pitch",
+   "attrs": [
+    "male",
+    "young adult",
+    "low pitch"
+   ],
+   "seed": 88,
+   "model_id": "k2-fsa/OmniVoice",
+   "language": "vi",
+   "screen_pitch": {
+    "median_hz": 148.6,
+    "range_st": 9.0,
+    "dur_s": 5.36
+   },
+   "screen_cer": 0.0,
+   "band_hz": [
+    95,
+    150
+   ],
+   "files": {
+    "listen": "bo/bo_C_a6b1df3d.wav",
+    "raw": "bo/bo_C_a6b1df3d.raw.wav",
+    "identity_sample": "bo/bo_C_a6b1df3d.mau.wav"
+   },
+   "spoken_text": "Duma… Biết làm rau câu luôn.",
+   "num_step": 32,
+   "speed": 1.0,
+   "effect_preset": "raw",
+   "tempo": 0.92,
+   "loudness_lufs": -20,
+   "heard": "Zuma biết làm rau câu luôn",
+   "cer": 0.048,
+   "pitch_test_line": {
+    "median_hz": 133.9,
+    "range_st": 6.8,
+    "dur_s": 2.0
+   },
+   "pitch_identity": {
+    "median_hz": 148.6,
+    "range_st": 9.0,
+    "dur_s": 5.36
+   }
+  }
+ ]
+}
