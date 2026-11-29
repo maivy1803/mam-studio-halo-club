@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "plugins": {
+    "lemo-opuscar@lemolab": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PC\\.claude\\plugins\\cache\\lemolab\\lemo-opuscar\\9eb7739a0fca",
+        "version": "9eb7739a0fca",
+        "installedAt": "2026-11-10T05:54:01.034Z",
+        "lastUpdated": "2026-11-10T05:54:01.034Z",
+        "gitCommitSha": "9eb7739a0fca4c6990fe966cb8b87b1930f7193a"
+      }
+    ],
+    "blender-skills@blender-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PC\\.claude\\plugins\\cache\\blender-skills\\blender-skills\\1.3.0",
+        "version": "1.3.0",
+        "installedAt": "2026-11-10T06:14:30.046Z",
+        "lastUpdated": "2026-11-10T06:14:30.046Z",
+        "gitCommitSha": "904f095d8f36a6e72adaebb08d07f884a074743d"
+      }
+    ]
+  }
+}

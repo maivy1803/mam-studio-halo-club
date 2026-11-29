@@ -1,0 +1,259 @@
+{
+    "shot":  "S06",
+    "frame_start":  207,
+    "frame_end":  230,
+    "duration_frames":  24,
+    "duration_s":  1,
+    "camera":  {
+                   "framing":  "Cận Vịt (1.2 v5): close-up of the seated duckling alone, head and upper chest above the table edge, 16:9. The cow is behind the camera, out of frame.",
+                   "lens_mm":  45,
+                   "height_m":  1.2,
+                   "angle":  "Height 1.20 m, pitched down 3.4° (pitch -3.4°), yaw 11.6°, horizontal FOV 43.6°, camera at (-0.12, 3.75, 1.20) m, 1.09 m from the duckling; CAM_PV_S06 is identical to the S04 camera (previs numbers). Computed from these numbers, not worded in any source: the optical axis meets the duckling at about 1.14 m height and the head centre sits at y 0.49, so the lens is roughly level with the duckling\u0027s head (about 6 cm above its centre); the lens is about 12° off the duckling\u0027s facing axis, on the cow\u0027s side of the table, so the duckling is seen near-frontal with its face turned slightly to screen-left.",
+                   "movement":  "None. Static locked-off camera for all 24 frames (no keyframes in previs): no pan, tilt, roll, zoom, dolly, handheld shake.",
+                   "composition":  "Previs (pv_0207/0218/0230, identical): duckling centred horizontally (x 0.50), head centre about y 0.49, head spanning about x 0.38-0.62 (inside the central 9:16 crop band x 0.342-0.658); green jelly block in the foreground lower-left (about x 0.14-0.48, top at y 0.73); work tray along the bottom edge; spare metal mould cut by the lower-right corner; vertical wooden post at about x 0.89-0.94; plain wall behind. The start frame SB_S06 keeps the same elements but places the head centre at about (0.54, 0.36). The composition of the start frame is held unchanged for the whole shot.",
+                   "focus":  "Duckling\u0027s face sharp throughout. Previs has DOF off; the start frame SB_S06 is rendered with shallow depth of field (foreground jelly, mould and background soft). Keep the start frame\u0027s focus state; no focus pull.",
+                   "sources":  [
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md (camera table row S06 = S04: 45 mm, 43.6°, 1.20 m, pitch -3.4°, yaw 11.6°; all 10 cameras static, DOF off; S03-S08 dummies stand still)",
+                                   "05_blender/5.1_bang_dung_blender.md (section 2 row S06: CAM_PV_S06 45 mm, same angle as S04, \u0027đứng yên\u0027; LOCKED block)",
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md v5 (S06: Khung \u0027Cận Vịt\u0027)",
+                                   "05_blender/5.1_previs_render/frames/pv_0207.png, pv_0218.png, pv_0230.png",
+                                   "03_moi_truong/storyboard/blockout/SB_S06_blockout.png (same framing as previs)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S06.jpg (start frame)",
+                                   "PROJECT_INDEX.md section 2 (5.1 lock; Project Brief: 16:9 with safe zone for vertical crop)"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Vịt Lộn",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Seated on the far side of the table at (0.95, 3.97, 0.69), facing 180° (toward the cow); has not moved since S03 and does not move in this shot (5.1 lock). In the start frame SB_S06: head and upper chest visible above the tray, head centre about (0.54, 0.36), head turned slightly to screen-left toward the cow sitting opposite (off-screen, just left of the lens); not looking into the lens; no wing raised or visible above the table.",
+                           "expression":  "Thản nhiên: nonchalant, matter-of-fact (1.2 v5). Face as drawn in SB_S06: bead eyes open, no frown crease, no closed-eye smile; the bill is drawn open with slightly upturned corners. Rule (assumption 5): the bill corners stay as drawn in the start frame and never widen toward the S04 smile (S04 is \u0027Vịt cười\u0027, drawn with eyes closed in arcs); when the bill closes (f229-230 and the tail) it is the plain closed bill of the locked character sheet. Bead eyes with one highlight, no eye whites, no blush (#2 lock 2.2). Restrained acting as in the reference clip S06 (plain face, no gestures).",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  207,
+                                                    "to_frame":  208,
+                                                    "from_s":  0,
+                                                    "to_s":  0.083,
+                                                    "action":  "Holds the start-frame pose, completely still. Bill does not articulate yet (it keeps the shape drawn in the start frame).",
+                                                    "source":  "1.3 (L09 starts f209); 5.1 section 2 row S06 (\u0027đứng yên\u0027); SB_S06.jpg; assumption 1"
+                                                },
+                                                {
+                                                    "from_frame":  209,
+                                                    "to_frame":  228,
+                                                    "from_s":  0.083,
+                                                    "to_s":  0.917,
+                                                    "action":  "Continues talking, nonchalant: says L09 \"Phải ăn nhiều vô.\" Only the bill moves; head, body and wings hold the start-frame pose. Voice actually audible f210-226 (0.125-0.833 s).",
+                                                    "source":  "1.2 v5 row S06 (\u0027Vịt nói tiếp, thản nhiên\u0027); 1.3 L09 f209-228; 4.1 (voice f210-226); 5.1 (\u0027đứng yên\u0027); reference clip keyframe S06 (no gestures)"
+                                                },
+                                                {
+                                                    "from_frame":  229,
+                                                    "to_frame":  230,
+                                                    "from_s":  0.917,
+                                                    "to_s":  1,
+                                                    "action":  "Line finished: bill closed (plain closed bill as on the locked sheet), same pose and same nonchalant face held still to the cut.",
+                                                    "source":  "1.3 (L09 ends f228, next line L10 belongs to the cow in S07); 5.1 (\u0027đứng yên\u0027); vit_lon_character_sheet_v1a (closed bill); assumption 2"
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L09",
+                                              "text":  "Phải ăn nhiều vô.",
+                                              "from_frame":  209,
+                                              "to_frame":  228,
+                                              "from_s":  0.083,
+                                              "to_s":  0.917
+                                          }
+                                      ],
+                           "mouth_rule":  "The bill articulates only inside f209-228 (0.083-0.917 s, 1.3); the voice is actually audible f210-226 (0.125-0.833 s, 4.1). f207-208: bill holds the start-frame shape without moving. f229-230 and the whole tail: bill closed and still. No extra syllables, no chewing (chewing belongs to S08). {AUDIO} = the locked WAV 04_sound/4.1_voice_rau_cau_f001-395_48k.wav from the start of f207 to the end of f230 only (8.5833-9.5833 s; samples 412000-459999 at 48 kHz), followed by digital silence up to 4.000 s. That slice holds only L09 (L08 voice ends f201, L10 voice starts f238) plus the original background bed. Never feed the continuing track after f230: it carries the cow\u0027s L10 (voice f238-256) and the duckling\u0027s L11 (voice f267-276), which the on-screen duckling would mouth in the tail. Reason for the padding: reference audio must be 2-30 s long (credit plan sections 1 and 6); the S10 trial input is likewise a 4.000 s WAV (G7_S10/dau_vao/S10_giong_Bo_f332-383_4s.wav)."
+                       },
+                       {
+                           "name":  "Bò Bía",
+                           "presence":  "off_screen",
+                           "position_and_pose":  "Seated opposite the duckling at (-0.33, 3.95, 0.69), facing 0°; behind the S06 camera, entirely out of frame (previs: \u0027Bò ở sau máy (ngoài khung)\u0027). No part of the cow (shoulder, ear, horn, hoof) enters the frame.",
+                           "expression":  "Not visible in this shot. For reference only: S05 before = listening with narrowed, suspicious eyes; S07 after = wide round eyes, stunned (1.2 v5).",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  207,
+                                                    "to_frame":  230,
+                                                    "from_s":  0,
+                                                    "to_s":  1,
+                                                    "action":  "Off screen for the whole shot; nothing to animate.",
+                                                    "source":  "previs_camera_chuyen_dong.md rows S04/S06; 5.1 section 2 row S06"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "Off screen and silent in S06: no cow voice, breath or reaction sound. Its next line is L10 at f237 in S07."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Khối rau câu (green jelly block) on its white plate",
+                      "state_or_motion":  "Already out of the mould (state since f77 in S02). Foreground lower-left, in front of the duckling at set position (0.55, 4.0). Static: not touched, no wobble, no slide.",
+                      "source":  "5.1 section 2 rows S03-S06 (\u0027khối + khuôn đã nhấc\u0027, \u0027đứng yên\u0027); 03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md section 7.2 (draft set file: \u0027Khối trên đĩa (0.55, 4.0)\u0027); 1.2 v5 \u0027Khác clip\u0027; pv_0207.png; SB_S06.jpg",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  },
+                  {
+                      "name":  "Khay làm việc (teal wooden work tray)",
+                      "state_or_motion":  "Static on the table under the plate, along the bottom of the frame.",
+                      "source":  "pv_0207.png; SB_S06.jpg; 3.1 section 7.2 (SM_RC_Khay_LamViec at X 0.55, Y 4.0); 5.1 (set 3.1 unchanged)",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  },
+                  {
+                      "name":  "Spare metal mould (khuôn chờ) at the head of the table",
+                      "state_or_motion":  "Static, cut by the lower-right corner of the frame. Identified by position: the grey-blue object in the previs corner matches the spare mould SM_RC_Khuon_Cho at (0.6, 3.58) of set 3.1 (my calculation from the previs camera: about 25° to camera-right).",
+                      "source":  "pv_0207.png; 03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md section 7.2; SB_S06.jpg (metal vessel in the same corner)",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  },
+                  {
+                      "name":  "Lifted mould (khuôn đã nhấc)",
+                      "state_or_motion":  "Lies at (0.55, 4.45), outside the left edge of this camera\u0027s view (my calculation: about 35° to camera-left, half-FOV 21.8°); not visible in the previs frames or in the start frame and must not be added.",
+                      "source":  "5.1 LOCKED block (lifted mould at (0.55, 4.45) from f77); pv_0207.png; SB_S06.jpg",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  },
+                  {
+                      "name":  "Small jelly plates around the tray (4) and small jelly pieces by the pot",
+                      "state_or_motion":  "On the set but outside this camera\u0027s view for f207-230: plates at (0.02, 3.62), (0.12, 4.38), (0.62, 4.82), (0.15, 5.20) and pieces at (2.27, 6.75), (2.25, 6.98) all fall more than 39° off the lens axis (half-FOV 21.8°; my calculation from the previs camera). Not visible in pv_0207 or in the start frame; must not be added.",
+                      "source":  "1.2 v5 \u0027Khác clip\u0027 (\u0027vài đĩa rau câu nhỏ quanh khay trên bàn, và vài cục nhỏ cạnh nồi\u0027); 03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md section 7.2 (positions); pv_0207.png; SB_S06.jpg",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  },
+                  {
+                      "name":  "Ghế đẩu (the duckling\u0027s stool)",
+                      "state_or_motion":  "Static; almost entirely hidden behind the table and tray. No chair backrest.",
+                      "source":  "03_moi_truong/storyboard/storyboard.md deviation list (the blockout is the correct source and has the stool: \u0027S06: Vịt ngồi ghế tựa thay cho ghế đẩu\u0027); 5.1 LOCKED positions (duckling at (0.95, 3.97, 0.69) both standing on the stool in S01-S02 and seated from S03; 0.69 m is the stool seat height in 3.1). 1.2 v5 names the stool only for S01-S02.",
+                      "from_frame":  207,
+                      "to_frame":  230
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "Hard cut f206 to f207 from S05 (f170-206): close-up of the cow listening with narrowed, suspicious eyes (40 mm, 1.42 m, pitch 0°) while the duckling\u0027s L08 \"Rau gì cũng được.\" plays off screen (1.3 f184-206; voice measured f186-201). S06 is the reverse angle on the duckling, who continues the same thought with L09 two frames after the cut (f209). The duckling\u0027s seat and position are unchanged since S03; props are in the state reached at f77. Screen direction (computed from the locked previs positions and cameras): the duckling in S06 faces slightly screen-left; the cow in S05/S07 has its facing axis about 13° to camera-right, i.e. slightly screen-right, so the two eyelines oppose across the cut. SB_S05 agrees with this (the cow\u0027s irises sit toward the screen-right end of both eyes). In the previs the S06 camera is identical to the S04 camera, but the SB_S04 panel is framed much wider (whole duckling on the stool, garden opening and door behind) than SB_S06, so the two duck close-ups will not match in scale and background unless one panel is corrected.",
+                       "to_next":  "Hard cut f230 to f231 to S07 (f231-260): close-up of the cow (40 mm, 1.42 m, pitch 0°, same angle as S03/S05), eyes wide and round, stunned, saying L10 \"Cái mày chọn rau câu?\" at f237-260 (voice f238-256); the duckling is off screen there. SB_S07 shows the cow looking straight at the lens rather than slightly screen-right; that belongs to the S07 spec and changes nothing in S06. At the out-frame f230 the duckling is still, bill closed, seated in the same pose. Its next appearance is S08 (f261-286, same seat, camera pitched down, wing covering the bill because it is chewing); no wing raise and no chewing may start in S06."
+                   },
+    "tail_rule":  "The generated clip is 4.000 s (96 frames at 24 fps); the shot is a 24-frame window of it, by default clip frames 1-24 (0.000-1.000 s = f207-230). If the generated bill movement does not land on f209-228, the window may be slipped later in the edit so that it does (credit plan sections 3 and 6: \u0027dịch hình cho khớp giọng\u0027); camera, body and props are static, so a slipped window changes only the bill phase. After the line and up to 4.000 s the duckling holds the f230 pose exactly (seated, same head direction, bill closed, same nonchalant face, no wing raised), the camera stays locked off and the props stay static. No new action, no further speech or sound ({AUDIO} is digital silence after 1.000 s, never the continuing voice track), no cut, fade or transition. Everything outside the used 24-frame window is trimmed away.",
+    "assumptions":  [
+                        {
+                            "item":  "f207-208 (0.000-0.083 s), before L09 starts",
+                            "why_needed":  "No source lists an action for these 2 frames, and the start frame already shows the bill open.",
+                            "proposed_default":  "Duckling holds the start-frame pose without moving; the open bill of the start frame is accepted as the onset shape of L09. Alternative if not accepted: redraw the panel with the bill closed."
+                        },
+                        {
+                            "item":  "f229-230 (0.917-1.000 s), after L09 ends",
+                            "why_needed":  "No source lists an action after the line; the generator must be told what the bill and body do.",
+                            "proposed_default":  "Bill closed (the plain closed bill of the locked character sheet), pose and expression held still to the cut."
+                        },
+                        {
+                            "item":  "Head, body, wings and eyelids during the line",
+                            "why_needed":  "1.2 v5 only says \u0027nói tiếp, thản nhiên\u0027; previs dummy stands still; the reference clip shows no gesture.",
+                            "proposed_default":  "Only the bill moves. No nod, tilt, head turn, wing gesture, body shift or blink in the 1-second shot."
+                        },
+                        {
+                            "item":  "Eyeline and screen direction",
+                            "why_needed":  "No source states where the duckling looks; the generator may otherwise turn it to the lens.",
+                            "proposed_default":  "Keep the head direction of the start frame: slightly to screen-left, toward the cow sitting opposite (consistent with the locked positions, facing 180°, and the previs frame). Not looking into the lens. Note: this is the opposite screen direction to the reference clip, where the speaker faces screen-right in S04/S06 (see conflicts)."
+                        },
+                        {
+                            "item":  "How \u0027thản nhiên\u0027 reads on the face; bill corners",
+                            "why_needed":  "1.2 v5 gives one word; the only drawn version is the panel redone after the user\u0027s edit, and its open bill has slightly upturned corners (reads as a light smile) while S04, not S06, is the smiling shot.",
+                            "proposed_default":  "Use the face of SB_S06 as is: bead eyes open, relaxed, no frown, no closed-eye smile. The bill corners stay as drawn and never widen toward the S04 smile; when the bill closes (f229-230 and the tail) it is a plain closed bill as on the locked sheet. Alternative: redraw the panel with a flatter bill."
+                        },
+                        {
+                            "item":  "Depth of field",
+                            "why_needed":  "Previs has DOF off; the start frame has a soft foreground and background.",
+                            "proposed_default":  "Keep the start frame\u0027s focus state, duckling sharp, no focus change."
+                        },
+                        {
+                            "item":  "Jelly and other props",
+                            "why_needed":  "No source describes prop motion in S06; a generator may add jelly wobble or extra plates.",
+                            "proposed_default":  "All visible props completely static; no object that is not in the start frame is added."
+                        },
+                        {
+                            "item":  "Cow presence in frame",
+                            "why_needed":  "Previs puts the cow behind the camera; the generator must not add a foreground shoulder or ear.",
+                            "proposed_default":  "Cow entirely out of frame and silent."
+                        },
+                        {
+                            "item":  "Which camera numbers to use",
+                            "why_needed":  "The previs cameras are storyboard cameras, not the official 3.3 cameras (3.3 is not locked).",
+                            "proposed_default":  "Use the locked previs v001 camera CAM_PV_S06 (45 mm, 1.20 m, pitch -3.4°, static)."
+                        },
+                        {
+                            "item":  "Duck placement in frame: panel versus previs",
+                            "why_needed":  "The start frame places the head about 0.04 right and 0.13 higher than the previs and moves the jelly to the left edge; a static camera cannot correct this during the shot.",
+                            "proposed_default":  "Generate from SB_S06 as it is and keep its composition. Alternative: redraw the panel to the previs layout first."
+                        },
+                        {
+                            "item":  "Start-frame clean-up ({FRAME})",
+                            "why_needed":  "SB_S06 is 1376x768 (not exactly 16:9) and carries the Flow sparkle mark at the lower right, which would be carried into the video.",
+                            "proposed_default":  "Crop the panel to 16:9 (1366x768, as done for the S10 trial input S10_khung_dau_16x9.jpg) and remove the mark before using it as {FRAME}. The S10 trial input was cropped but still shows the mark."
+                        },
+                        {
+                            "item":  "Which file is {VIT_SHEET}",
+                            "why_needed":  "The locked sheet vit_lon_character_sheet_v1a.jpg has burned-in text (header \u0027VỊT LỘN — character sheet v1 (nháp, chưa khóa)\u0027, labels FRONT / BACK / CHÂN DUNG, footer) while the prompt forbids text.",
+                            "proposed_default":  "Use the unlabelled original of the same locked design, 02_nhan_vat/2.2_Vit_lon/character_sheet/vit_lon_character_sheet_v1a_raw.jpg (named in the 2.2 character sheet lock; the S10 trial also used the raw cow sheet)."
+                        },
+                        {
+                            "item":  "Preparation of {AUDIO}",
+                            "why_needed":  "The shot\u0027s slice f207-230 is 1.000 s, shorter than the 2 s minimum for reference audio, and a 4 s slice of the continuing track would contain L10 and L11.",
+                            "proposed_default":  "Locked WAV from the start of f207 to the end of f230 only (8.5833-9.5833 s; samples 412000-459999 at 48 kHz), then digital silence up to 4.000 s. The credit plan only requires padding to 2 s; 4.000 s matches the clip length and the S10 trial input."
+                        },
+                        {
+                            "item":  "Generation mode",
+                            "why_needed":  "The credit plan records that first-frame mode cannot take an audio file; first frame, sheet and audio together need reference mode.",
+                            "proposed_default":  "prompt_en is written for reference mode with {FRAME} designated as the first frame, {VIT_SHEET} as design reference and {AUDIO} as the voice (credit plan section 6 main approach, as in the S10 trial request). In the first-frame-only fallback drop {VIT_SHEET} and \u0027lip-synced to {AUDIO}\u0027; the line stays written in the prompt and the picture is slipped to the 4.1 voice in the edit. Frame-accurate lip sync to the audio file is not yet verified."
+                        },
+                        {
+                            "item":  "S06 generated alone from SB_S06",
+                            "why_needed":  "The credit plan (proposal, awaiting approval) merges S04+S06 into one 5 s run (G4) from the S04 framing because 10 separate 4 s runs exceed the 1,000-credit cap.",
+                            "proposed_default":  "This spec follows the task: S06 is one separate 4 s clip started from SB_S06. If the merged G4 run is approved instead, SB_S06 is not the start frame, S06 inherits the S04 framing, and the first beat and start_frame_deviations no longer apply."
+                        },
+                        {
+                            "item":  "Timeline granularity in prompt_en",
+                            "why_needed":  "The credit plan records that the model takes prompt timing in whole seconds; a 0.08 s beat cannot be executed.",
+                            "proposed_default":  "prompt_en uses two whole-second blocks (0-1 s the line, 1-4 s the hold). The frame-exact beats stay in motion_beats for the edit and the animator; the 2-frame lead-in comes from {AUDIO} (voice starts at 0.125 s) and, if needed, from slipping the window."
+                        },
+                        {
+                            "item":  "Which 24 frames of the clip are used",
+                            "why_needed":  "The model\u0027s mouth timing may be only approximate; the credit plan allows shifting the picture to match the 4.1 voice.",
+                            "proposed_default":  "Clip frames 1-24 by default; slip the window later only if needed so that the bill movement falls on f209-228."
+                        },
+                        {
+                            "item":  "Seconds convention",
+                            "why_needed":  "Beats are given as closed frame ranges and in seconds.",
+                            "proposed_default":  "from_s = (from_frame - 207)/24; to_s = end of the last frame = (to_frame - 206)/24, so the beats tile 0.000-1.000 s without gaps."
+                        }
+                    ],
+    "conflicts":  [
+                      "Expression: 1.2 v5 (locked, newest) says \u0027Vịt nói tiếp, thản nhiên\u0027; the #2 draft list V03 says \u0027Nghiêm túc hơn\u0027, as does the reference-clip analysis 1.1 (the superseded panel cu_truoc_sua_S06-S09/SB_S06.jpg drew it with a frown). Followed 1.2 v5: nonchalant, no frown.",
+                      "Panel face versus 1.2 v5: SB_S06 draws the bill open with slightly upturned corners (reads as a light smile); 1.2 v5 says \u0027thản nhiên\u0027 and gives the smile to S04. Acting follows 1.2 v5; the panel is kept as start frame and the corners are not widened (assumption).",
+                      "Speech window: 1.3 gives L09 f209-228; 4.1 measured the voice at f210-226. Mouth window follows 1.3; the audible core f210-226 is noted.",
+                      "Seat: the blockout uses a stool (storyboard.md names the blockout as the correct source and lists \u0027S06: Vịt ngồi ghế tựa thay cho ghế đẩu\u0027 as a panel deviation); 1.2 v5 names the stool for S01-S02 and does not name the seat from S03; the 5.1 lock keeps the duckling at the same point and height (0.69 m) as on the stool. Followed the stool. In the current SB_S06 no backrest is visible (the backrest chair is in the superseded panel under cu_truoc_sua_S06-S09).",
+                      "Framing between panels: the previs lock makes the S06 camera identical to S04, but SB_S04 is far wider than SB_S06. Followed the previs; SB_S06 matches the previs scale, SB_S04 does not.",
+                      "Screen direction versus the reference clip: reference S06 (and S04) shows the speaker in near-profile facing screen-RIGHT; locked previs v001 and SB_S06 show the duckling near-frontal, turned slightly to screen-LEFT (screen direction mirrored against the reference, in addition to profile versus near-frontal). Followed previs and panel (higher in the order).",
+                      "Eyeline across the cuts: the previs geometry (computed) gives duckling screen-left in S06 and cow slightly screen-right in S05/S07. SB_S05 agrees (irises toward screen-right); SB_S07 has the cow looking straight at the lens. To be settled in S07, not by changing S06.",
+                      "Dialogue spelling: an earlier AI-video test note (bo_bia_S05-S07_nghi_ngo_boc_me_4s.md) quotes the user\u0027s typing \u0027phải ăn nhiều dô\u0027; 1.3 locks \u0027Phải ăn nhiều vô.\u0027 Used \u0027vô\u0027.",
+                      "Start frame versus mouth rule: SB_S06 shows the bill open at f207, while L09 starts at f209 (1.3) and the voice at f210 (4.1). See assumption 1.",
+                      "Generation plan: the task generates each shot as its own 4 s clip; the credit plan (proposal, not yet approved) merges S04+S06 into one 5 s run (G4) in which S06 would follow the S04 framing. Followed the task; see assumptions.",
+                      "Audio length: the shot\u0027s voice slice is 1.000 s; the credit plan records a 2-30 s limit for reference audio. Resolved by padding with silence (assumption), not by taking more of the track."
+                  ],
+    "start_frame_deviations":  [
+                                   "Bill is drawn open with slightly upturned corners (light open-bill smile, tongue visible) on the first frame, 2 frames before L09 starts (f209) and 3 frames before the voice (f210); 1.2 v5 asks for \u0027thản nhiên\u0027.",
+                                   "Duck placement: head centre about (0.54, 0.36) in the panel versus (0.50, 0.49) in the previs; about 0.04 to the right and 0.13 higher. Head size is about the same (0.25 versus 0.24 of frame width). More chest is visible above the tray.",
+                                   "9:16 crop band: the head\u0027s right edge reaches about x 0.665, just outside the central band (0.342-0.658); in the previs the head (0.38-0.62) is fully inside.",
+                                   "Jelly block: in the previs it sits wholly inside the frame at lower centre-left (x 0.14-0.48, top y 0.73) and overlaps the duck\u0027s lower body; in the panel it is larger, pushed to the left edge and cut by it (x 0-0.35, top y 0.55) and does not overlap the duck.",
+                                   "Tray: the previs tray runs along the bottom from x 0 to 0.75; the panel shows only one corner of a weathered teal tray at about x 0.34-0.68.",
+                                   "Wooden post: thin in the previs (x 0.89-0.94); about three times wider in the panel (x 0.77-0.95).",
+                                   "Lower-right object: in the previs a small corner of the spare mould (x 0.88-1.0, y 0.87-1.0); in the panel a larger metal vessel (x 0.77-1.0, y 0.72-1.0) of a different shape.",
+                                   "Seat: a small round wooden edge is visible behind the tray at about x 0.67-0.72, y 0.85-0.96. storyboard.md records the seat in this panel as a chair with a backrest instead of the stool; no backrest is visible in the current image.",
+                                   "Depth of field: the previs has none; the panel has shallow focus with soft foreground and background.",
+                                   "Flow sparkle mark at the lower right (about x 0.93, y 0.87).",
+                                   "Image size 1376x768, slightly wider than 16:9; needs a small side crop (1366x768).",
+                                   "Does not match the neighbouring duck panels of the same previs camera and seat: SB_S04 is much wider with a garden and door background; SB_S08 has the jelly at lower centre-left with the tray across the bottom."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. Keep its framing, set, lighting, focus and style (3D animated duckling in a real kitchen) unchanged. Duckling design: {VIT_SHEET} - cream down, navy-black bowl-cut hair, tiny black bead eyes, no eye whites, no blush.\nCAMERA: close-up of the duckling, 45mm, completely locked off. No pan, tilt, zoom, dolly, shake or focus change.\nACTION: the duckling sits still behind the table, head turned slightly to screen-left toward a listener off-screen. He does not look at the camera. Calm, matter-of-fact face, eyes open; understated, restrained acting.\n0-1 seconds: he speaks at once, plainly, in Vietnamese, lip-synced to {AUDIO}: \"Phải ăn nhiều vô.\" The line ends before 1 second. Only his bill moves; head, body and wings stay still.\n1-4 seconds: bill closed and neutral; he holds the same pose and face, motionless and silent. Nothing new happens.\nThe green jelly on its plate, the tray and the metal mould never move.\nFORBIDDEN: any other character, the cow, hands; new objects or props; gestures, nod, head turn, blink, chewing, wider smile, new expressions; extra words or sounds; music; subtitles, captions, text, logos; cuts or transitions."
+}

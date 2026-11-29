@@ -1,0 +1,161 @@
+{
+    "cross_shot_issues":  [
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02"
+                                            ],
+                                  "severity":  "blocker",
+                                  "problem":  "Mould and wing state do not match across the cut f51|f52, and the two specs resolve the same assumption differently. S01 ends with the duck\u0027s wings at its sides and the mould untouched on its plate (panel pose held). S02 assumes both wings are already on the mould at f52 and asks S01 to end that way; S01 did not adopt it. In addition the S02 prompt describes the locked timeline (mould on the plate f52-56, lifted f57-64) but its {FRAME} = SB_S02.jpg already shows the mould lifted and tilted in the wings, plus a white bowl standing on the locked set-down spot (0.55, 4.45). As written, S02 cannot be generated from its own start frame, and with the fallback the mould jumps from \u0027on the plate\u0027 (f51) to \u0027in the air\u0027 (f52).",
+                                  "fix":  "One decision for both shots before any S02 take: (a) redraw SB_S02 with the mould still rim-down on the plate, both wings on it, left white bowl removed, and give S01 a start frame/end pose with both wings resting on the mould (this also shows the locked \u0027Vịt đang làm rau câu\u0027 of 1.2 v5 without adding a gesture); or (b) keep both panels, accept the jump, and rewrite the S02 0-1 s block to \u0027finishes raising the mould clear of the jelly, then moves it to frame left and sets it down\u0027. Write the chosen wing state identically in S01.to_next and S02.from_previous."
+                              },
+                              {
+                                  "shots":  [
+                                                "S02",
+                                                "S09",
+                                                "S03",
+                                                "S04",
+                                                "S06",
+                                                "S08",
+                                                "S10"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "End state of the lifted mould is specified in S02 only and contradicts the S09 start frame. S02 sets it down open side up (previs object swap at f77; the turn-over inside f65-76 is an assumption no source animates). SB_S09.jpg shows the same fluted mould as SB_S01 standing rim-down beside the jelly plate, and the S09 spec only says \u0027static, already set down\u0027 with no orientation. S03-S08 and S10 keep it out of frame, so S09 is the only later shot that shows it.",
+                                  "fix":  "Pick one orientation and write it into S02 (beat f73-76, prop entry, prompt) and S09 (prop entry). Least invention: S02 sets the mould down rim-down exactly as held (drops the unsourced turn and matches SB_S09). If the previs \u0027open side up\u0027 is kept, SB_S09 must be corrected before it is used as {FRAME}."
+                              },
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02",
+                                                "S04",
+                                                "S06",
+                                                "S08",
+                                                "S09"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "Prop look jumps between start frames, and every spec says \u0027keep the first frame\u0027, so the jumps are baked into the generated shots. Tray: brown wood in SB_S01 and SB_S09, teal in SB_S02/S04/S06/S08. Mould: fluted in SB_S01 and SB_S09, smooth cup in SB_S02, large ring mould in SB_S04, angular vessel in SB_S06/S08. Jelly block: fluted dome in SB_S02, smooth truncated cone in SB_S04/S06/S08/S09. Small jelly plates (1.2 v5 \u0027vài đĩa rau câu nhỏ quanh khay\u0027): three (cream, green, pink) in SB_S01, none in SB_S02 (two empty white bowls instead), one in SB_S09. Bowl in front of the cow: steel in SB_S01, white ceramic in SB_S02. Duck\u0027s stool: orange square in SB_S01, round dark wood in SB_S02/S04.",
+                                  "fix":  "Name one master look for tray, mould, jelly block and small plates (the .blend set 3.1 is the stated authority for positions; the look needs the user\u0027s choice) and correct the deviating panels before video generation, or record an explicit acceptance of these jumps for the lowest-quality pass. Until then add the same sentence to every affected spec: \u0027prop look follows {FRAME}; mismatch with shots Sxx accepted / pending\u0027."
+                              },
+                              {
+                                  "shots":  [
+                                                "S03",
+                                                "S05",
+                                                "S07"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "The three shots share one locked camera, seat and set (CAM_PV_S03 = S05 = S07) but are specified inconsistently. (1) Forelegs: hooves below the frame in S03 and S05 (\u0027stay below the frame for all of S05\u0027), both hooves resting on the table edge in S07. (2) Eyeline: S03 holds the gaze into the lens, S05 holds it just past the lens toward screen right (the duck), S07 holds \u0027where the panel has it\u0027 = into the lens; by the locked positions the duck is about 13 degrees to screen right. (3) Set and character look: three different backgrounds and tables, golden bell and pink muzzle (S03, S05) versus bronze bell and grey-mauve muzzle (S07). (4) Inputs: S03 and S07 run in reference mode with {BO_SHEET} and {AUDIO}; S05 runs in first-frame mode with no sheet and no audio, so identity control differs inside one set-up. (5) Prompt wording: S03 says \u0027eye level\u0027, S05 states that no source calls this camera eye level, S07 says \u0027level camera\u0027.",
+                                  "fix":  "Make one master cow close-up start frame (framing, background, table, bell, muzzle colour, foreleg state, gaze slightly screen right per the 5.1 positions) and derive the S03/S05/S07 frames from it by changing only the face. Then use one identical camera/pose paragraph in the three specs: same foreleg state, same eyeline sentence, \u0027level camera\u0027 (not \u0027eye level\u0027), same input mode and same sheet rule. If the panels stay as they are, state the accepted jumps identically in all three specs."
+                              },
+                              {
+                                  "shots":  [
+                                                "S09",
+                                                "S10",
+                                                "S08",
+                                                "S07"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "The cow\u0027s posture and face change across the cut f331|f332 without a source, and the 5.1 lock \u0027cúi = camera pitch, the character does not bow further\u0027 is resolved differently in S08 and S10. S09 ends with the head level, gaze toward the duck, flat mouth, both hooves on the table, backless stool, plant-shelf wall. S10 starts (SB_S10.jpg) with the head lowered, gaze down, a small smile already present, forelegs hanging out of frame, a chair with a backrest, a slat-screen wall. S08 keeps the duck\u0027s head upright under the pitched camera; S10 holds a lowered head for 64 frames. S10\u0027s prompt is written for \u0027Variant B\u0027 (smile from the first frame), which contradicts 1.2 v5 \u0027Bò im lặng, rồi mỉm cười\u0027. Foreleg state over the cow\u0027s shots reads: off-frame (S03, S05) -\u003e on table (S07, S09) -\u003e hanging (S10).",
+                                  "fix":  "Correct SB_S10 before generation: head level, resting closed muzzle with no smile, stool without backrest, same foreleg state as S09; then switch S10 to its Variant A wording (smile forms after the silence). If the panel is kept, the user must explicitly accept the head/smile/seat jump. Decide the foreleg state once for S03/S05/S07/S09/S10 and write it identically."
+                              },
+                              {
+                                  "shots":  [
+                                                "S04",
+                                                "S06"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "Identical locked camera (CAM_PV_S04 = S06), different start framings. S04 uses a 720x405 crop of SB_S04 (head about 40% of frame height, whole torso, both feet and the round stool top visible, no tray, post or mould, plain wall, \u0027^ ^\u0027 eyes). S06 uses SB_S06 uncropped (head about 46%, centre at (0.54, 0.36), teal tray rim hiding the lower body, wide wooden post, metal vessel, shallow focus). With only S05 between them the duck changes scale, foreground and background. Each spec flags it but neither fixes it, and S06 says \u0027generate from SB_S06 as it is\u0027 while S04 says \u0027S04\u0027s frame governs\u0027.",
+                                  "fix":  "One common start framing for both shots: either derive the S04 start frame from SB_S06 (same framing, face changed to the smiling \u0027^ ^\u0027 state) or take the S06 start frame from the S04 result. Then give both specs the same head size/position and the same list of visible props. Decide this before either shot is generated."
+                              },
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02",
+                                                "S03",
+                                                "S07",
+                                                "S10",
+                                                "S05",
+                                                "S09",
+                                                "S08"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "The cow\u0027s reference-sheet rule differs from shot to shot, so the cow\u0027s colours can change between shots. S01 and S02 prompts say the cow is \u0027exactly as {BO_SHEET}\u0027 (locked sheet: grey-mauve muzzle, dark head with narrow blaze); S03 and S10 say the sheet is identity only and the first frame\u0027s colours win (panels: bright pink muzzle, wide white face); S07 calls it a \u0027design reference\u0027; S05 and S09 attach no sheet. S03, S05, S07, S09, S10 name the unlabelled *_raw.jpg sheets; S01, S02 and S08 do not say which file, and the labelled sheets carry burned-in text.",
+                                  "fix":  "One rule for all shots: the *_raw.jpg sheets wherever a sheet is attached, and one colour master (locked sheet v1a or the panels). If the sheet is master, regrade the panels to it before generation; if the panels are master, change S01/S02 to \u0027identity reference only; colours as in {FRAME}\u0027."
+                              },
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02"
+                                            ],
+                                  "severity":  "major",
+                                  "problem":  "Speech across the cut f51|f52. Both specs follow 1.3 consistently (cow\u0027s muzzle closed from f50; duck\u0027s bill closed at f52, speaking f53-80), but 4.1 measured continuous voice f3-78 with dips only at f32 and f63, so the S01 audio slice ends and the S02 slice starts in mid-voice, and the lip-sync is audio-driven. If the real sentence border is the dip at f63 (4.1 open question 2), the duck would mouth the cow\u0027s words in f52-62 and the cow would be shown silent while still speaking. No other cut has this problem: L04 (voice from f87, muzzle from f88), the L07 tail (f169-170, S05 generated silent) and L11 (voice from f267) are handled consistently with 1.3 and 4.1.",
+                                  "fix":  "The user listens to f1-80 of the locked WAV and confirms who is speaking in f50-62 before S01 and S02 are generated. If 1.3 stands, no change. If the border is f63, #1 must correct 1.3 first; the S01/S02 specs then take the new windows (no change may be made here)."
+                              },
+                              {
+                                  "shots":  [
+                                                "S09"
+                                            ],
+                                  "severity":  "minor",
+                                  "problem":  "S09 uses a different seconds convention from the other nine shots. Everywhere else to_s is the end of to_frame; S09 gives the start of to_frame (0.375, 0.75, 1.125, 1.5, 1.833), which leaves one-frame gaps between its beats and ends the last beat and the duck\u0027s hold at 1.833 s although the shot lasts 1.875 s.",
+                                  "fix":  "Set S09 to_s to the end of the frame: f296 -\u003e 0.417, f305 -\u003e 0.792, f314 -\u003e 1.167, f323 -\u003e 1.542, f331 -\u003e 1.875; duck beat f287-331 -\u003e 1.875. from_s values stay."
+                              },
+                              {
+                                  "shots":  [
+                                                "S08",
+                                                "S09"
+                                            ],
+                                  "severity":  "minor",
+                                  "problem":  "Duck across the cut f286|f287. S08 keeps small closed-bill chewing running to f286 (and through its tail) with the left wing at the bill; S09 specifies the duck motionless with \u0027no chewing motion\u0027 and the wing still at the bill out of sight. The chewing therefore stops on the cut. Invisible in the generated S09 (duck seen from behind), but it is an unresolved state for the animator, and no source says when the wing comes down.",
+                                  "fix":  "Record one state for the hand-over in both specs (wing stays at the bill through S09; chewing either continues unseen or is declared ended at f286) and mark it as needing approval for 5.2. No change to the S09 generation."
+                              },
+                              {
+                                  "shots":  [
+                                                "S08",
+                                                "S09",
+                                                "S10",
+                                                "S03",
+                                                "S05",
+                                                "S07"
+                                            ],
+                                  "severity":  "minor",
+                                  "problem":  "Screen direction of the cow flips for S09. The S09 camera (y 4.18) is on the other side of the cow-duck line from every other seated camera (y 3.70-3.75): the duck is at screen left and the cow looks slightly screen left in S09, while in S03/S05/S07/S10 the duck is off screen to camera right and the cow\u0027s facing is slightly screen right. Both are the locked previs v001; the angles are small (about 8 and 13 degrees off frontal).",
+                                  "fix":  "Keep the locked cameras for this pass. Note it for 3.3 (official cameras not yet locked): an over-the-shoulder position on the duck\u0027s other shoulder would keep the line."
+                              },
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02"
+                                            ],
+                                  "severity":  "minor",
+                                  "problem":  "The cow\u0027s place and heading change on the cut: end of S01 (1.5, 3.25) facing 170 degrees, S02 (1.4, 3.5) facing 150 degrees. Both are locked in 5.1, and SB_S01 already shows the torso turned roughly as in S02. S01 nevertheless adds a final turn to 170 degrees in f46-51 that the next shot immediately undoes.",
+                                  "fix":  "No change without the user. If the user prefers, S01 ends on the {FRAME} pose (as S01 conflicts[5] offers), which is closer to the S02 lock."
+                              },
+                              {
+                                  "shots":  [
+                                                "S01",
+                                                "S02",
+                                                "S03",
+                                                "S04",
+                                                "S05",
+                                                "S06",
+                                                "S07",
+                                                "S08",
+                                                "S09",
+                                                "S10"
+                                            ],
+                                  "severity":  "minor",
+                                  "problem":  "The same technical assumptions are resolved differently from shot to shot. (a) Prompt time marks: whole-second blocks in S01, S02, S04, S06, S08, S09, S10; decimal marks in S03 (0.04 / 0.83 / 0.96 s) and S07 (0.25 / 1.08 s), although all cite the same note that the model takes whole seconds. (b) Trim: fixed first N frames (S01, S02, S03, S05, S08, S09) versus a sliding window allowed (S04, S06, S07, S10). (c) Flow watermark in {FRAME}: remove first (S01, S06, S09), leave for the test pass (S02, S07, S08), user decides (S03, S05), cropped off (S04), not addressed in the prompt inputs (S10). (d) Idle motion: barely visible breathing allowed (S01 duck, S02 cow, S10 cow) versus pure hold with no breathing (S05); \u0027no blink\u0027 is stated in S03-S10 but not in S01 and S02. (e) Off-screen line: S05 removes L08 and the audio from the generation, S10 keeps \u0027Ok.\u0027 in {AUDIO} and in the prompt. (f) Input mode: reference mode with audio for S01-S04, S06-S08, S10; first-frame mode without audio for S05 and S09. (g) {AUDIO} padding with silence to 4 s is stated everywhere except S10. (h) Lens and angle words in the prompt: stated in S01, S03, S05, S06, S07, S08; deliberately omitted in S10; absent in S02, S04, S09.",
+                                  "fix":  "Fix one rule per point and apply it to all ten specs: whole-second blocks in every prompt (S03, S07 rewritten); one trim rule (first N frames, sliding only as a stated fallback); one watermark rule; one idle rule (\u0027hold; at most barely visible breathing; no blink\u0027); one off-screen-line rule for S05 and S10; silence padding stated in S10; either always or never name lens/angle in the prompt (never is safer, since {FRAME} fixes the camera)."
+                              }
+                          ],
+    "questions_for_user":  [
+                               "S09: mặt Bò theo khóa B05 của #2 (mắt mở to tròn, đứng hình) hay theo 1.2 v5 + storyboard v2 (mắt lờ đờ, gật gù 2 lần; mắt tròn chuyển sang S07)? Hiện đang làm theo 1.2 v5.",
+                               "S01: ảnh SB_S01 vẽ Bò đã đứng ở cuối đường đi và Vịt đứng yên. Chọn: (1) giữ ảnh, Bò quay người rồi đi vòng ra sau Vịt và quay lại; (2) vẽ khung đầu mới có Bò còn ở cửa phòng khách; (3) bỏ đoạn đi. Và Vịt ở S01 có đặt hai cánh lên khuôn (đang làm rau câu) hay đứng yên như ảnh?",
+                               "S02: ảnh SB_S02 vẽ khuôn đã nhấc sẵn và có thêm một bát trắng ở chỗ đặt khuôn. Vẽ lại khung đầu (khuôn còn úp trên đĩa, bỏ bát trắng) hay chấp nhận shot bắt đầu khi khuôn đã nhấc? Khuôn sau khi nhấc đặt ngửa (theo previs) hay đặt úp (như ảnh SB_S09)?",
+                               "S10 và S08: ảnh S10 đã cười sẵn từ khung đầu, đầu cúi, ngồi ghế tựa, tay buông (S09 kết thúc đầu thẳng, không cười, móng đặt trên bàn, ghế đẩu); ảnh S08 cánh chỉ chạm mép mỏ, mỏ đang mở. Vẽ lại hai ảnh này cho đúng 1.2 v5 và khóa 5.1, hay chấp nhận như ảnh? Nụ cười S10 bắt đầu ở f361 hay cùng câu thoại f365?",
+                               "Ba cận Bò S03/S05/S07 dùng chung một camera nhưng ba ảnh khác nền, khác bàn, khác chuông, khác màu mũi, móng lúc có lúc không, hướng mắt khác nhau. Làm lại thành một khung gốc chung rồi chỉ đổi mặt, hay chấp nhận lệch ở lượt chất lượng thấp này? Màu Bò lấy theo sheet đã khóa (mũi xám tím) hay theo ảnh storyboard (mũi hồng)?",
+                               "Hai cận Vịt S04/S06 dùng chung một camera nhưng ảnh S04 rộng hơn hẳn (thấy cả thân, chân, ghế), và đạo cụ giữa các ảnh không giống nhau (khay gỗ nâu / khay xanh, khuôn có múi / khuôn trơn, khối rau câu có múi / trơn, số đĩa rau câu nhỏ 3 / 0 / 1). Chọn một khung chung cho S04+S06 và một bộ đạo cụ chuẩn nào để sửa các ảnh còn lại?",
+                               "Giọng f1–80: nghe lại file 4.1 và xác nhận ranh giới câu. Bò nói hết ở f49 và Vịt bắt đầu ở f53 như 1.3, hay ranh giới thật ở chỗ trũng f32 và f63? (Quyết định ai mấp máy miệng quanh điểm cắt S01/S02.)",
+                               "Cách chạy Seedance: 10 clip 4 giây riêng từng shot như bản này, hay gộp S03+S05+S07 và S04+S06 theo ke_hoach_1000_credit? Shot không có thoại trên hình (S05, S09) chạy chế độ ảnh khung đầu không kèm tiếng được không, và có xóa dấu Flow ở góc phải dưới của các ảnh trước khi chạy không?"
+                           ],
+    "frame_total_ok":  true
+}

@@ -1,0 +1,8 @@
+PSNR (Y+UV avg) vs hinh goc 480p, f1-395, cat 400 dong tren (bo phu de), ban 1080p thu nho area:
+K 34.7994
+A3 41.0192
+XA 36.5368
+F 37.5828
+SSIM All: K 0.956 A3 0.983 XA 0.962 F 0.969
+F vs X4R(raw x4plus) PSNR 46.53 avg min 43.15; F vs xoa_logo 51.63
+Rau-cau-done vs F: PSNR 41.6-42.0 dB (3 moc), vs KIE 26.6-27.4

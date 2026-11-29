@@ -1,0 +1,283 @@
+{
+    "shot":  "S02",
+    "frame_start":  52,
+    "frame_end":  86,
+    "duration_frames":  35,
+    "duration_s":  1.458,
+    "camera":  {
+                   "framing":  "FOR THE SEEDANCE CLIP: the framing is that of the start frame {FRAME} (panel SB_S02.jpg), kept unchanged for every frame: two-shot at shoulder height (1.2 v5: \"Hai nhân vật, ngang vai\"), both characters behind the table; Vịt is seen whole, down to his feet on the stool top; Bò from the belly up; the table fills about the bottom quarter of the frame; the plate with the jelly sits on the tray at about (0.37, 0.79). REFERENCE FOR THE LATER BLENDER ANIMATION (locked previs camera CAM_PV_S02, a copy of the storyboard camera, not yet the official 3.3 camera): the same two-shot but tighter on the table: both characters cut off by the table edge (chest/belly up), only a thin strip of table, plate in the lower-left foreground at about (0.22, 0.88). The values in lens_mm, height_m and angle are the previs camera\u0027s.",
+                   "lens_mm":  35,
+                   "height_m":  1.45,
+                   "angle":  "Previs camera CAM_PV_S02: near shoulder level, pitched down 4.4 deg, yaw 16.6 deg (lens looks toward +X, slightly +Y), horizontal field of view 54.4 deg, position (-0.70, 3.20, 1.45) m, on the near side of the table. Near-frontal on Vịt (he faces 180 deg = about 17 deg to screen-left of the lens axis), three-quarter on Bò (he faces 150 deg = about 47 deg off the lens axis, turned to screen-left toward the plate in front of Vịt). The start-frame panel reads as slightly higher or more pitched down than these numbers (more table visible); the generated clip keeps the panel\u0027s angle as it is.",
+                   "movement":  "None. Static, locked-off for all 35 frames (no camera keyframes in the previs; all 10 previs cameras are static). Hard cut in at f52 and hard cut out after f86. No zoom, pan, tilt, dolly, shake or reframing (in particular no reframing from the panel framing toward the previs numbers).",
+                   "composition":  "Vịt on screen left, 1.78 m from camera; Bò on screen right, 2.05 m from camera (slightly deeper, behind Vịt\u0027s left shoulder). Start frame (Seedance clip): head centres at about Vịt (0.35, 0.38) and Bò (0.63, 0.39); plate/jelly (0.37, 0.79); tray spans about x 0.18-0.55; left white bowl (0.18, 0.78); right white bowl (0.59, 0.88). Previs (Blender reference): heads per previs_camera_chuyen_dong.md Vịt (0.34, 0.47), Bò (0.62, 0.37); measured on pv_0052.png about (0.36, 0.39) and (0.65, 0.41); mould/plate at lower left (0.23, 0.92). Left/right arrangement and head sizes match between panel and previs. Fridge at far left, wooden post right of centre in both.",
+                   "focus":  "Previs has depth of field switched off: both characters and the jelly plate are sharp. Keep the focus of the start frame for the whole shot; no rack focus.",
+                   "sources":  [
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/01_kich_ban/1.2_phan_canh_shotlist.md (v5, row S02, column Khung)",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/05_blender/5.1_bang_dung_blender.md (section 2 row S02, LOCKED block)",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/06_render/seedance_v001/previs_camera_chuyen_dong.md (camera table row S02)",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/05_blender/5.1_previs_render/frames/pv_0051.png, pv_0052.png, pv_0064.png, pv_0072.png, pv_0076.png, pv_0086.png",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/03_moi_truong/storyboard/flow_v2_bep_that/SB_S02.jpg",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/03_moi_truong/storyboard/blockout/SB_S02_blockout.png",
+                                   "E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/03_moi_truong/storyboard/storyboard.md"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Vịt Lộn (duckling, role B)",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Screen left. Standing on the stool behind the table at (0.95, 3.97), feet at stool height 0.69 m, body facing 180 deg: toward the plate at (0.55, 4.00), 0.40 m in front of him, and roughly toward the camera (1.78 m away). He does not change position (previs: Vịt never moves in the whole episode); both feet stay on the stool, no step, no hop. At f52 both wings are on the upside-down mould that sits on the plate (assumption: the previs dummies have no arms; 5.1 lists \u0027Vịt dùng tay nhấc khuôn ở S02\u0027 as acting still to be done). To reach the plate and the set-down spot (about 0.6 m from his body centre) his torso leans toward the mould only as far as the reach requires and comes back upright with the wings (assumption). The head direction of the start frame is held for the whole shot.",
+                           "expression":  "V01 \u0027Cười tự hào\u0027 (proud smile) for the whole shot f52-86 (#2 expression list, draft; user decision of 2026-11-16, PROJECT_INDEX question 15: follow the reference clip). Drawn the way the #2 lock 2.2 defines this character\u0027s smile: eyes closed into two small arcs \u0027^ ^\u0027 plus a smiling bill. Kept small (rule of the #2 list: the reference clip acts restrained, light face). The start-frame panel shows the neutral face (open bead eyes, bill closed) at f52; the smile comes on as the line starts at f53 and is then held unchanged to f86 and through the trimmed tail. After the line the bill is closed and the smile stays (no return to neutral). Locked design rules: when open, the eyes are tiny round glossy black beads with one highlight; never eye whites, coloured iris, human eyelids or blush. The draft V01 cell shows open bead eyes with an open smiling bill instead: see conflicts, the user decides.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  52,
+                                                    "to_frame":  56,
+                                                    "from_s":  0,
+                                                    "to_s":  0.208,
+                                                    "action":  "Stands still with both wings on the aluminium mould, which sits upside-down (rim down) on the plate and covers the jelly. The mould does not move yet.",
+                                                    "source":  "5.1 table row S02 (lift starts at f56); previs_camera_chuyen_dong.md (\u0027f52–56 khuôn úp trên đĩa\u0027); 5.1_dung_previs.py keys f1/f56 at base; pv_0052.png. Wings on the mould = assumption."
+                                                },
+                                                {
+                                                    "from_frame":  57,
+                                                    "to_frame":  64,
+                                                    "from_s":  0.208,
+                                                    "to_s":  0.542,
+                                                    "action":  "Lifts the mould straight up 22 cm with both wings (raised pose reached at key f64). The jelly block is uncovered and stays on the plate.",
+                                                    "source":  "1.2 v5 row S02 (\u0027Vịt nhấc khuôn, rau câu ra đĩa\u0027); 5.1 row S02 (\u0027khuôn nhấc lên f56–64\u0027, \u0027khối rau câu lộ ra\u0027); previs_camera_chuyen_dong.md (\u0027f56–64 nhấc thẳng lên 22 cm\u0027); script key f64 (+0.22 m); pv_0064.png"
+                                                },
+                                                {
+                                                    "from_frame":  65,
+                                                    "to_frame":  72,
+                                                    "from_s":  0.542,
+                                                    "to_s":  0.875,
+                                                    "action":  "Carries the mould at the same height 45 cm to his right = screen left, from above the plate (0.55, 4.00) to above the spot beside the tray (0.55, 4.45) (reached at key f72). Feet stay on the stool; the torso leans only as far as the reach requires.",
+                                                    "source":  "5.1 row S02 (\u0027chuyển sang bên f64–76\u0027); previs_camera_chuyen_dong.md (\u0027f64–76 đưa sang trái\u0027); the f72 split comes from the script key f72 only; pv_0072.png. Lean = assumption."
+                                                },
+                                                {
+                                                    "from_frame":  73,
+                                                    "to_frame":  76,
+                                                    "from_s":  0.875,
+                                                    "to_s":  1.042,
+                                                    "action":  "Lowers the mould and sets it down on the table beside the tray at (0.55, 4.45), open side up, and lets go at f76. The mould is turned over within the same carry-and-lower movement f65-76; no separate flipping beat, no flourish.",
+                                                    "source":  "5.1 row S02 (\u0027đặt xuống f76\u0027) and LOCKED block (\u0027khuôn đã nhấc nằm ở (0.55, 4.45) từ f77\u0027); script key f76; pv_0076.png (still rim-down), pv_0086.png (resting object open side up). The turn itself is in no source = assumption."
+                                                },
+                                                {
+                                                    "from_frame":  77,
+                                                    "to_frame":  80,
+                                                    "from_s":  1.042,
+                                                    "to_s":  1.208,
+                                                    "action":  "Both wings come back to his sides and the torso comes upright while he finishes the line. No gesture. The mould rests where it was set down; the jelly stays uncovered on the plate.",
+                                                    "source":  "5.1 (from f77 the static object SM_RC_Khuon_Da_Nhac replaces the moving mould; no action listed for Vịt after f76); 1.3 (L03 ends f80). Wing return and its duration = assumption."
+                                                },
+                                                {
+                                                    "from_frame":  81,
+                                                    "to_frame":  86,
+                                                    "from_s":  1.208,
+                                                    "to_s":  1.458,
+                                                    "action":  "Holds still: upright on the stool, both wings at his sides, bill closed, same small smile. No further action.",
+                                                    "source":  "No source lists any action here; hold = minimal neutral behaviour (assumption). pv_0086.png (dummy static)."
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L03",
+                                              "text":  "Khi dễ tao mạy.",
+                                              "from_frame":  53,
+                                              "to_frame":  80,
+                                              "from_s":  0.042,
+                                              "to_s":  1.208
+                                          }
+                                      ],
+                           "mouth_rule":  "1.3 decides. Bill closed at f52 (0.000-0.042 s), even though the audio slice already has sound there (4.1: voice almost continuous f3-78, the 1.3 gap f50-52 contains sound). Bill moves only inside the L03 window f53-80 (0.042-1.208 s), lip-synced to the audio inside that window; the audible voice ends at about f78 (1.125 s; short dip of about 20 ms at f63), so the bill is in practice shut from about f79. Bill closed f81-86 (1.208-1.458 s) and through the trimmed tail. {AUDIO} = the f52-86 slice of the 4.1 voice file (1.458 s), unshifted, padded with silence to the clip length (see assumptions)."
+                       },
+                       {
+                           "name":  "Bò Bía (cow, role A)",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Screen right. Standing on the floor at (1.4, 3.5), facing 150 deg (three-quarter toward screen left; that direction points at the plate at (0.55, 4.00) in front of Vịt). 2.05 m from camera, slightly deeper than Vịt, behind Vịt\u0027s left shoulder. Visible from about the belly up above the table, arms down at his sides as in the panel. He does not move during the shot (previs_camera_chuyen_dong.md: \u0027Bò đứng ở S02: (1.4, 3.5), không di chuyển trong shot\u0027).",
+                           "expression":  "Calm, neutral (B01 \u0027Nhìn nghiêng sang Vịt, bình thản\u0027, #2 expression list, draft). Heavy half-closed eyelids as on the locked character sheet and in the panel; gaze lowered toward the mould/jelly on Vịt\u0027s side as in the panel; muzzle shut. No reaction acting.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  52,
+                                                    "to_frame":  86,
+                                                    "from_s":  0,
+                                                    "to_s":  1.458,
+                                                    "action":  "Stands still and holds the start-frame pose: body three-quarter toward screen left, gaze fixed toward the mould/jelly in front of Vịt, muzzle closed. No step, no head turn, no gesture, no nod. Only idle breathing (assumption).",
+                                                    "source":  "5.1 row S02 and LOCKED block (position (1.4, 3.5), facing 150 deg, no motion listed for Bò); previs_camera_chuyen_dong.md; pv_0052-pv_0086 (dummy static); panel SB_S02; B01 (#2 draft)"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "Silent in this shot (his L02 ended at f49 in S01; his next line L04 starts at f88 in S03). Muzzle stays closed for all of f52-86 (0.000-1.458 s) and through the trimmed tail, while Vịt speaks. Earlier AI-video tests (flow_test bo_bia_S05-S07, noted in PROJECT_INDEX) showed the model moving the cow\u0027s muzzle on the other character\u0027s line, so this must be stated explicitly."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Aluminium jelly mould (khuôn, SM_RC_Khuon_Up_Tren_Dia, then SM_RC_Khuon_Da_Nhac from f77)",
+                      "state_or_motion":  "One timeline (locked previs). f52-56: upside-down (rim down) on the plate over the jelly at (0.55, 4.00). f57-64: rises straight up 22 cm in Vịt\u0027s wings (key f64). f65-72: moves 45 cm toward screen left at that height (key f72). f73-76: is lowered and set down on the table beside the tray at (0.55, 4.45) (key f76), open side up (turned over within f65-76: assumption, no source animates the turn). f77-86: rests there open side up, untouched. Screen: in the previs framing it starts at about (0.23, 0.92) and ends at the left frame edge (a sliver stays visible at x 0-0.06); in the start-frame framing the set-down spot is inside the frame, on the bare table just left of the tray. Shape: fluted in panels SB_S01 and SB_S09, smooth in SB_S02.",
+                      "source":  "1.2 v5 row S02; 5.1 row S02 + LOCKED block; previs_camera_chuyen_dong.md (S02 mould); 5.1_dung_previs.py location keys f56/f64/f72/f76 and visibility swap at f77 (no rotation key); 3.1_bo_cuc_va_dao_cu_NHAP.md section 7.2 (DRAFT: \u0027đặt ngửa cạnh khay\u0027, placement marked there as a proposal for #5); pv_0052, pv_0064, pv_0072, pv_0076, pv_0086",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Jelly block (khối rau câu, SM_RC_Khoi_RauCau)",
+                      "state_or_motion":  "Static on the plate at (0.55, 4.00) for the whole shot. f52-56 hidden under the mould; f57-64 uncovered as the mould rises; fully visible from f64 to f86. Nobody touches it; no wobble is specified. Placeholder colour pandan green (colour not locked in 3.1); green fluted jelly in the panel.",
+                      "source":  "1.2 v5 (\u0027rau câu ra đĩa\u0027; \u0027khối Vịt nhấc khuôn ra ở S02\u0027); 5.1 row S02 (\u0027khối rau câu lộ ra\u0027); script (block visible f1-395 under the mould); pv_0052.png, pv_0064.png",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Plate and tray under the jelly",
+                      "state_or_motion":  "Static. Plate on the tray in front of Vịt, on the table. Tray is teal in panel SB_S02 (the blockout\u0027s placeholder colour) and brown wood in SB_S01 and SB_S09.",
+                      "source":  "5.1 (set 3.1 kept unchanged); pv_0052.png; panels SB_S01, SB_S02, SB_S09",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Stool (ghế đẩu) under Vịt",
+                      "state_or_motion":  "Static, 0.69 m high, behind the table at (0.95, 3.97). Vịt stands on it in S01-S02.",
+                      "source":  "1.2 v5 (\u0027S01–S02 Vịt đứng trên ghế đẩu sau bàn\u0027); 5.1 LOCKED block",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Left white bowl of the start frame (at about (0.18, 0.78))",
+                      "state_or_motion":  "Not a prop of the locked set: in the blockout frame this place holds the already-lifted mould in its resting position (0.55, 4.45), which the panel drew as a white bowl. It sits on the mould\u0027s set-down spot. Prerequisite proposed to the user: remove it from {FRAME}. If it stays: static, untouched; the mould is never put into or onto it.",
+                      "source":  "SB_S02_blockout.png (default-visible state of SM_RC_Khuon_Da_Nhac at the left edge); panel SB_S02; storyboard.md (\u0027S02: 2 bát trắng trống thay cho đĩa rau câu nhỏ\u0027)",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Right white bowl of the start frame (at about (0.59, 0.88)) = spare mould SM_RC_Khuon_Cho in front of Bò",
+                      "state_or_motion":  "Static at (0.6, 3.58). Drawn as a white ceramic bowl in SB_S02 and as a metal bowl in SB_S01. Nobody touches it.",
+                      "source":  "3.1 draft section 7.2 (SM_RC_Khuon_Cho at X 0.6, Y 3.58); pv_0052.png; SB_S02_blockout.png; panels SB_S01, SB_S02",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Small jelly plates around the tray (SM_RC_Dia_Them, 4 plates)",
+                      "state_or_motion":  "Outside the S02 frame in the locked previs (computed from the 3.1 positions and the camera numbers: one below the bottom edge, three beyond the left edge; none in pv_0052-pv_0086). None in the start frame. None may appear or be added during f52-86.",
+                      "source":  "1.2 v5 (\u0027vài đĩa rau câu nhỏ quanh khay trên bàn\u0027); 3.1 draft section 7.2 (positions); previs_camera_chuyen_dong.md (camera S02); pv_0052.png; panel SB_S02",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  },
+                  {
+                      "name":  "Table and checked runner",
+                      "state_or_motion":  "Static. Nothing else is added, moved or removed.",
+                      "source":  "5.1 (set 3.1 unchanged); pv_0052.png; panel SB_S02",
+                      "from_frame":  52,
+                      "to_frame":  86
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "S01 (f1-51, CAM_PV_S01 28 mm, height 1.55 m, pitch -9.4 deg, yaw -0.4 deg, at (-1.45, 3.62)): frontal medium two-shot; Bò walks round behind Vịt f1-45, stops at (1.5, 3.25) and has turned to 170 deg by f51; Vịt stands on the stool at (0.95, 3.97) facing 180 deg; the mould is upside-down on the plate (5.1 row S01: \u0027khuôn úp trên đĩa\u0027). Hard cut f51 -\u003e f52. The camera stays on the same side of the table, moves closer and rotates about 17 deg (28 -\u003e 35 mm; subject distance 2.4-2.9 m -\u003e 1.8-2.05 m). Mould: unchanged across the cut, still upside-down on the plate at f52 (locked previs), so there is no jump. Vịt: position unchanged; at f52 both wings are on the mould (assumption), while panel SB_S01 shows his wings at his sides, so S01 should end with both wings on the mould (to be settled in the S01 spec). Bò jumps from (1.5, 3.25)/170 deg to (1.4, 3.5)/150 deg on the cut (the previs places the change exactly at f52). Screen sides are kept: Vịt left, Bò right (S01 f51: Vịt x about 0.38, Bò x about 0.59). Speech: Bò\u0027s L02 ends f49, Vịt\u0027s L03 starts f53 (1.3); 4.1 measures the voice as continuous through the cut (f3-78), so there is no silent gap at the cut. Panel look across the cut (SB_S01 -\u003e SB_S02): brown wooden tray -\u003e teal tray; fluted mould -\u003e smooth mould; three small jelly plates (cream, green, pink) -\u003e none; metal bowl in front of Bò -\u003e white bowl.",
+                       "to_next":  "S03 (f87-109): hard cut to a close-up of Bò, CAM_PV_S03 40 mm, height 1.42 m, pitch 0 deg, yaw 166.6 deg (reverse direction), Vịt off screen behind the camera. From S03 both characters are SEATED opposite each other across the table: Bò at (-0.33, 3.95, 0.69) facing 0 deg, Vịt at (0.95, 3.97, 0.69) facing 180 deg. The change from standing to seated, and Bò\u0027s move to the other side of the table, happen on the cut (visibility keys f86/f87) and are not animated: S02 must not show anyone starting to sit or walk. State handed over at f86: jelly block uncovered on the plate; lifted mould resting open side up beside the tray at (0.55, 4.45) (5.1: \u0027khối + khuôn đã nhấc\u0027), down and released by f76; Vịt\u0027s wings at his sides by f80; both mouths closed (L03 window ends f80, voice measured to about f78; Bò\u0027s L04 window is f88-106 and its voice is measured from f87, the first frame of S03). Look of the same props in later panels, for the user to decide which is kept: SB_S09 has a brown wooden tray, a fluted mould standing beside the plate that reads as rim-down, a smooth jelly block and a small jelly plate next to it; SB_S02 has a teal tray, a smooth mould and a fluted jelly block."
+                   },
+    "tail_rule":  "The generated clip is 4.000 s; only 0.000-1.458 s (f52-86) is kept. From 1.458 s to 4.000 s hold the final pose of f86: Vịt standing upright on the stool, both wings at his sides, bill closed, same small smile; Bò standing still, muzzle closed; the mould resting open side up on the table beside the tray where it was set down; the jelly uncovered on its plate; camera locked off. No new action, no speech or mouth movement ({AUDIO} is silence after 1.458 s), no sitting down, no walking, no reaching for the jelly, no camera move, no cut, no fade. The seated positions of S03 must not be anticipated. This tail is trimmed away. Check before trimming (taken from the locked keys): at 1.042 s (end of f76) the mould is on the table and released; at 1.208 s (end of f80) the wings are back at his sides and the bill is closed. If the action runs later than that, trimming cuts the shot mid-action and the state handed to S03 is not reached: reject the take.",
+    "assumptions":  [
+                        {
+                            "item":  "Start frame for the locked mould timeline (mould still on the plate at f52)",
+                            "why_needed":  "Locked previs: mould upside-down on the plate f52-56, lifted f57-64 (1.2 v5: \u0027Vịt nhấc khuôn, rau câu ra đĩa\u0027). Panel SB_S02.jpg already shows the mould off the jelly in both wings (about the previs state at f60-64). From that frame the on-plate hold and the start of the lift cannot be shown, and the mould would jump from \u0027on the plate\u0027 (f51, S01) to \u0027in the air\u0027 (f52) on the cut. ke_hoach_1000_credit.md section 7 item 2 lists this as an open point. No file may be created in this step.",
+                            "proposed_default":  "Spec and prompt describe the locked timeline only. Prerequisite for the user to approve: {FRAME} for S02 is redrawn with the mould still upside-down on the plate, covering the jelly, both of Vịt\u0027s wings on it, everything else as in SB_S02.jpg. Fallback if the user keeps SB_S02.jpg unchanged: same prompt; the model then continues the lift from the panel\u0027s already-raised state (f52-64 = finish raising the mould clear of the jelly), and the locked timing applies from f65. Consequences of the fallback: no on-plate state at f52, a mould jump at the cut f51/f52, the reveal only partly on screen."
+                        },
+                        {
+                            "item":  "Left white bowl on the mould\u0027s set-down spot",
+                            "why_needed":  "The locked destination (0.55, 4.45), 45 cm to screen left of the plate beside the tray, is where the panel has a white bowl at about (0.18, 0.78). In the blockout that object is the already-lifted mould in its resting place, which the panel drew as a bowl, so the start frame shows the lifted mould twice. Later shots have one lifted mould beside the tray and no white bowl there.",
+                            "proposed_default":  "Prerequisite for the user to approve: remove the left white bowl from {FRAME}; the mould is then set down on the empty table just left of the tray = the locked spot. Fallback with the panel unchanged: set the mould down on the bare wooden table immediately left of that bowl, at the same depth as the tray; the bowl is not touched and nothing goes into or onto it. The prompt wording (\u0027on the bare table left of the tray, never in or on a bowl\u0027) covers both cases."
+                        },
+                        {
+                            "item":  "Orientation of the mould when set down",
+                            "why_needed":  "The locked previs rests the mould open side up from f77 (object swap, pv_0086.png) and the 3.1 draft says \u0027đặt ngửa cạnh khay\u0027 (marked there as a proposal for #5); no source animates a turn (the script has location keys only; pv_0076.png is still rim-down). The generator must be told one end state because S03-S10 inherit it.",
+                            "proposed_default":  "End state as in the locked previs: open side up. He turns the mould over within the same carry-and-lower movement (f65-76); no separate beat, no flourish. Alternative for the user: set it down rim-down as held (no turn), which matches how panel SB_S09 reads but not the previs."
+                        },
+                        {
+                            "item":  "Vịt\u0027s wings at f52 and at the end of S01",
+                            "why_needed":  "The lift starts at f57, five frames after the cut; no source gives the wing pose at f52 (the previs dummies have no arms). Panel SB_S01 shows his wings at his sides with the mould on the plate.",
+                            "proposed_default":  "At f52 both wings are already on the mould and stay there f52-56 (a hold; no reaching movement inside S02). For a match across the cut, S01 should end at f51 with both wings on the mould; that belongs to the S01 spec and is flagged for the user."
+                        },
+                        {
+                            "item":  "Vịt\u0027s wings and pose after letting go (f77-86)",
+                            "why_needed":  "No source lists any action after the mould is down at f76; the wings are then about 45 cm out to his side and need a stated time to come back.",
+                            "proposed_default":  "f77-80 (1.042-1.208 s): both wings come back to his sides and the torso comes upright while he finishes the line, no gesture. f81-86 (1.208-1.458 s): hold. Same pose through the tail."
+                        },
+                        {
+                            "item":  "How Vịt reaches the plate and the set-down spot",
+                            "why_needed":  "The plate is 0.40 m in front of him and the set-down spot about 0.6 m from his body centre; he is about 0.9 m tall (provisional) with short stubby wings, and his feet stay on the stool (previs: he never moves). No source says how he reaches.",
+                            "proposed_default":  "The torso leans toward the mould only as far as the reach requires and returns upright with the wings (f77-80). No step, no hop, no stretch played for effect."
+                        },
+                        {
+                            "item":  "Vịt\u0027s head direction and gaze",
+                            "why_needed":  "1.2 v5, 5.1 and the storyboard notes give his body facing (180 deg) but not where he looks; the previs dummy head is static.",
+                            "proposed_default":  "Keep the head direction of the start frame for the whole shot; no turn toward Bò, no look change."
+                        },
+                        {
+                            "item":  "Vịt\u0027s smile: how it is drawn, its size, onset and end",
+                            "why_needed":  "The expression source for S02 is the #2 list (draft) V01 \u0027Cười tự hào\u0027, range f52-86, confirmed by the user on 2026-11-16 as \u0027follow the reference clip\u0027. The #2 lock 2.2 defines this character\u0027s smile as eyes closed into small arcs; the draft V01 cell shows open bead eyes instead. The panel shows a neutral face. Size and onset are not specified. The locked expression concept sheet that shows the eye arcs (02_nhan_vat/2.2_Vit_lon/tham_chieu/Duck_character_turnaround_sheet_ebd7d6f6.jpg) is not among the prompt\u0027s reference inputs, and PROJECT_INDEX notes that the video model only kept the eyes right when that sheet was attached.",
+                            "proposed_default":  "Small proud smile drawn per the lock: eyes closed into two small arcs, smiling bill; never eye whites, human eyelids or blush. It comes on with the line at f53 (the start frame is neutral) and is held to f86 and through the tail, bill closed after the line (no return to neutral). The user chooses between this and the draft V01 cell (open bead eyes, smiling bill)."
+                        },
+                        {
+                            "item":  "Bò during f52-86",
+                            "why_needed":  "No source lists any action for Bò in S02 (previs: static; #2 draft B01: calm, looking sideways at Vịt).",
+                            "proposed_default":  "Hold the start-frame pose for all 35 frames: standing still, gaze fixed toward the mould/jelly, muzzle shut; only idle breathing, no head turn, nod, gesture or reaction."
+                        },
+                        {
+                            "item":  "Framing of the generated clip",
+                            "why_needed":  "The start frame fixes the framing. The panel shows more table surface and a higher plate position than the locked previs camera (pitch -4.4 deg).",
+                            "proposed_default":  "Keep the panel framing unchanged for the whole clip and do not ask the model to reframe toward the previs numbers (that would be a camera move). The previs numbers remain the reference for the later Blender animation."
+                        },
+                        {
+                            "item":  "Status of the camera numbers",
+                            "why_needed":  "5.1 states CAM_PV_S02 is a copy of the storyboard camera and not yet the official 3.3 camera; character heights (Bò about 1.7 m, Vịt about 0.9 m) are provisional.",
+                            "proposed_default":  "Use the previs values as given (35 mm, 1.45 m, pitch -4.4 deg, yaw 16.6 deg) until 3.3 and #2 lock different ones."
+                        },
+                        {
+                            "item":  "{AUDIO} slice, its padding, and the bill at f52",
+                            "why_needed":  "1.3 opens L03 at f53, but 4.1 measures voice in the slice from f52 on (sound almost continuous f3-78). The slice f52-86 is 1.458 s, while the reference audio must be 2-30 s and the clip is 4 s (ke_hoach_1000_credit.md sections 1 and 6, a proposal not yet approved). That plan also notes that a pure first-frame mode cannot take an audio file; the main route is the reference mode with the panel designated as first frame.",
+                            "proposed_default":  "{AUDIO} = f52-86 of 04_sound/4.1_voice_rau_cau_f001-395_48k.wav, unshifted, padded with silence to the 4 s clip length. 1.3 wins for the bill: closed at f52 although the slice has sound there, moving only f53-80, following the audio inside that window (audible to about f78). If the fallback first-frame mode is used, drop the {AUDIO} clause; the quoted line stays in the prompt. The sound of the final edit is always the original 4.1 file."
+                        },
+                        {
+                            "item":  "Timing marks in the prompt",
+                            "why_needed":  "ke_hoach_1000_credit.md section 1: the model\u0027s documented timing syntax is whole seconds; the G7_S10 test prompt used \u00270-1 seconds / 1-2 seconds / 2-4 seconds\u0027. Sub-second marks may be ignored and the action stretched over the 4 s clip, while the last action key is f76 = 1.042 s and the shot ends at 1.458 s.",
+                            "proposed_default":  "The prompt uses two blocks: \u00270-1 seconds\u0027 (lift, carry, set down, release, in this order, with the line) and \u00271-4 seconds\u0027 (line ends, wings back, hold). The exact sub-second values stay in motion_beats for the animator and for checking the take (see tail_rule)."
+                        },
+                        {
+                            "item":  "Watermark and aspect ratio of {FRAME}",
+                            "why_needed":  "SB_S02.jpg carries a four-point star mark at about (0.93, 0.87) and is 1376x768 (1.79:1). A \u0027no logos\u0027 line in a prompt cannot remove a mark that is already in the first frame. No file may be changed in this step.",
+                            "proposed_default":  "Crop {FRAME} to 16:9 (about 0.4 percent off each side) and clean the mark before any take meant for the final cut. For the lowest-quality test pass it can be accepted as is, as in the G7_S10 test, whose first frame S10_khung_dau_16x9.jpg still carries the mark. User to confirm."
+                        },
+                        {
+                            "item":  "Seconds convention used in this spec",
+                            "why_needed":  "Beats and speech are closed frame ranges; a program needs to know how they map to seconds.",
+                            "proposed_default":  "from_s = start of from_frame = (from_frame - 52)/24; to_s = end of to_frame = (to_frame - 52 + 1)/24. Beat ranges do not overlap; the first four end on the previs keyframes f56, f64, f72, f76."
+                        }
+                    ],
+    "conflicts":  [
+                      "Mould at the start of the shot: 1.2 v5 (\u0027Vịt nhấc khuôn, rau câu ra đĩa\u0027) and the 5.1 previs lock keep the mould upside-down on the plate f52-56 and lift it f57-64; the storyboard v2 panel SB_S02 (the intended start frame) shows it already off the jelly. Order is previs lock \u003e panel, so every field of the spec and the prompt follow the locked timeline; the panel mismatch is handled as a start-frame prerequisite with a fallback (assumptions). Listed as open in ke_hoach_1000_credit.md section 7 item 2.",
+                      "How Vịt\u0027s smile is drawn: the #2 lock 2.2 (PROJECT_INDEX lock log, 2026-11-16) says smile = eyes closed into small arcs \u0027^ ^\u0027 (shown on the locked expression concept sheet); the draft board bang_bieu_cam_chung_v2.jpg, cell V01 S02, shows open bead eyes with an open smiling bill. Used: the lock (it outranks the draft list). Flagged for the user.",
+                      "Vịt\u0027s expression in the start frame: the panel shows a neutral face with the bill closed; the #2 list (draft) V01 gives \u0027Cười tự hào\u0027 for f52-86, decided by the user on 2026-11-16 (PROJECT_INDEX question 15). 1.2 v5 and the storyboard table give only the action. Used: V01, coming on at f53 from the panel\u0027s neutral face and held to f86.",
+                      "Resting orientation of the lifted mould: the locked previs shows it open side up from f77 (object swap at f76/f77, no turn animated; pv_0076.png rim-down, pv_0086.png open side up) and the 3.1 draft says \u0027đặt ngửa\u0027; panel SB_S02 holds it tilted with the opening down; panel SB_S09 shows a fluted mould beside the plate that reads as rim-down (wider at the bottom). Used: previs (open side up), with the turn folded into the set-down as a flagged assumption.",
+                      "White bowls in the panel: storyboard.md says \u0027S02: 2 bát trắng trống thay cho đĩa rau câu nhỏ\u0027; the blockout frame SB_S02_blockout.png shows that these two places hold the already-lifted mould (left edge) and the spare mould SM_RC_Khuon_Cho (in front of Bò), and the four small jelly plates of 3.1 lie outside this camera\u0027s frame. Used: blockout geometry.",
+                      "Framing: the locked previs camera puts the plate at about (0.22, 0.88) with a thin strip of table; the panel puts it at about (0.37, 0.79) with the table filling the bottom quarter and Vịt\u0027s feet visible. The generated clip must keep its first frame\u0027s framing (anything else is a camera move), so the panel framing is used for the Seedance clip and the previs numbers stay the reference for Blender.",
+                      "Bò\u0027s head angle: the reference clip shows A in full profile (noted by #2 for B01: \u0027góc 3/4, clip ref là nghiêng hẳn\u0027); the locked previs facing of 150 deg is about 47 deg off the lens axis (three-quarter), and the panel is also three-quarter. Followed: previs lock.",
+                      "Bò\u0027s gaze: #2 draft B01 says \u0027Nhìn nghiêng sang Vịt\u0027; the panel shows his gaze lowered toward the mould/jelly, and the locked facing of 150 deg from (1.4, 3.5) points at the plate (0.55, 4.00), not at Vịt\u0027s head. Followed: previs lock and panel (gaze toward the mould/jelly in front of Vịt), held.",
+                      "L02/L03 boundary: 1.3 (locked) puts L02 at f16-49 and L03 at f53-80 with a gap f50-52; 4.1 measures the voice as almost continuous f3-78 with dips only at f32 and f63, so the gap contains sound and audible speech stops at about f78, two frames before the 1.3 window ends. PROJECT_INDEX (#4 question 4) is still open: if the real sentence boundary were the dip at f63, Bò\u0027s L02 would run into f52-62 of this shot. Followed: 1.3 (Vịt speaks f53-80, Bò silent, Vịt\u0027s bill closed at f52).",
+                      "Wording of the mould timing: the 5.1 table says lift f56–64, sideways f64–76, set down at f76; the 5.1 LOCKED block says \u0027nhấc lên f56–76\u0027; previs_camera_chuyen_dong.md says \u0027f64–76 đưa sang trái ra khỏi khung và đặt xuống\u0027. The split into sideways f65-72 and lowering f73-76 comes only from the script keys (f64, f72, f76) and is the one used. Same motion in all four.",
+                      "previs_camera_chuyen_dong.md says the lifted mould lies outside the left frame edge from f77; the rendered frames pv_0077.png and pv_0086.png still show a sliver of it at the left edge (x about 0-0.06, y about 0.78-0.92). Minor.",
+                      "previs_camera_chuyen_dong.md gives head screen positions Vịt (0.34, 0.47) and Bò (0.62, 0.37); measured on pv_0052.png the dummy head centres are about (0.36, 0.39) and (0.65, 0.41). Horizontal values agree, vertical values differ; the rendered frame was used for composition."
+                  ],
+    "start_frame_deviations":  [
+                                   "Mould state: the panel shows the mould already off the jelly, held tilted in both of Vịt\u0027s wings at chest height (about (0.38, 0.59) of frame) with the jelly fully uncovered. Locked previs at f52: mould upside-down on the plate, covering the jelly, until f56. The panel corresponds to about f60-64, not f52. With SB_S02.jpg unchanged the locked f52-56 state and the start of the lift cannot be shown; prerequisite proposed in assumptions: a start frame with the mould still on the plate and both wings on it.",
+                                   "Left white bowl at about (0.18, 0.78): it stands on the mould\u0027s locked set-down spot. In the blockout this is the already-lifted mould in its resting place, drawn by the panel as a bowl, so the lifted mould is in the start frame twice (in the wings and as this bowl). Prerequisite proposed in assumptions: remove it.",
+                                   "Right white bowl at about (0.59, 0.88): this is the spare mould SM_RC_Khuon_Cho in front of Bò, drawn as a white ceramic bowl (a metal bowl in SB_S01). Static; acceptable for the shot\u0027s action.",
+                                   "Mould shape: the held mould is a plain smooth aluminium cup, while the jelly is fluted and the mould is fluted in panels SB_S01 and SB_S09.",
+                                   "Framing: the table surface fills about the bottom 28 percent of the panel and the plate/jelly sits at about (0.37, 0.79); in the previs only a thin strip of table shows and the plate is at about (0.22, 0.88). The panel reads as a higher or more downward-pitched camera than the previs (pitch -4.4 deg). Consequence: the mould\u0027s set-down spot is inside the frame in the panel but at the left frame edge in the previs.",
+                                   "Stool and feet: the panel shows the stool top and Vịt\u0027s legs and feet above the far table edge; in the blockout geometry the 0.69 m stool is hidden behind the 0.95 m table from this camera.",
+                                   "Vịt\u0027s face: neutral, open bead eyes, bill closed, in the panel; the spec has the V01 smile for f52-86 (it comes on at f53, the second frame). If a new start frame is drawn it can carry the smile from f52.",
+                                   "Vịt\u0027s orientation: head frontal to the lens and body angled slightly toward screen right in the panel; the previs has him facing 180 deg, about 17 deg to screen left of the lens axis. Small.",
+                                   "Bò\u0027s gaze: lowered toward the mould/jelly in the panel; #2 draft B01 says looking sideways at Vịt. Body angle (three-quarter to screen left) matches the previs.",
+                                   "Look compared with the neighbouring panels: the tray is teal in SB_S02 (the blockout\u0027s placeholder colour) but brown wood in SB_S01 and SB_S09; the three small jelly plates (cream, green, pink) of SB_S01 are absent (they are outside this camera\u0027s frame in the previs as well); the jelly block is fluted here and smooth in SB_S09. These would change on the cuts.",
+                                   "Watermark: a four-point star mark sits in the bottom-right corner of the panel (about (0.93, 0.87)) and will be carried into the generated clip unless it is cleaned from the frame first (see assumptions).",
+                                   "Aspect ratio: the panel is 1376x768 (1.79:1), slightly wider than 16:9 (1.78:1); expect about 0.4 percent cropped from each side."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. Designs exactly as {VIT_SHEET} (duckling: black bead eyes, no eye whites, no blush) and {BO_SHEET} (cow). One continuous shot, no cuts. CAMERA: static, locked-off two-shot at shoulder height, exactly the framing of the first frame; no zoom, pan, tilt, shake or focus change.\n0-1 seconds: the duckling, feet staying on the stool, head direction unchanged, lifts the aluminium mould straight up off the green jelly with both wings, moves it to frame left and sets it down open side up on the bare table left of the tray, never in or on a bowl, and lets go. Meanwhile he says, lip-synced to {AUDIO}, with a small proud smile, eyes closed into two small arcs: \"Khi dễ tao mạy.\" The mould is on the table and released by 1 second.\n1-4 seconds: he finishes the line, his bill closes, his wings are back at his sides; he keeps the small smile. Then nothing moves; no new action, no speech.\nThe cow at frame right holds his first-frame pose throughout: standing still, calm, half-lidded eyes, muzzle shut; he never speaks, nods or gestures. The jelly stays untouched on its plate. Understated acting. No music, no subtitles, no text, no extra characters, no new objects."
+}

@@ -1,0 +1,215 @@
+{
+    "shot":  "S05",
+    "frame_start":  170,
+    "frame_end":  206,
+    "duration_frames":  37,
+    "duration_s":  1.542,
+    "camera":  {
+                   "framing":  "Close-up of the cow alone (1.2 v5 \u0027Cận Bò\u0027): head and upper chest, chest cut by the bottom of frame. Same framing as S03 and S07 (previs: CAM_PV_S05 is identical to CAM_PV_S03).",
+                   "lens_mm":  40,
+                   "height_m":  1.42,
+                   "angle":  "Level camera: pitch 0°, height 1.42 m, yaw 166.6°, horizontal field of view 48.5° (28.4° vertical at 16:9, computed). No source calls this eye level: with pitch 0° the optical axis is the frame\u0027s mid-line (y 0.50), which in the panel falls on the cow\u0027s nose, slightly below the eyes (eyes near y 0.34, about 9 cm above the axis at 1.06 m); in the previs frame the head-sphere centre is at y 0.43. Camera at (0.72, 3.70, 1.42), between the two seats on the duckling\u0027s half of the table: 0.23 m in x in front of the duckling\u0027s seat (x 0.95), above the tabletop just inside its duckling-side edge (3.1 draft: tabletop X -0.15 to 0.75, Y 3.4 to 6.8, top at 0.95 m), looking back at the cow from 1.06 m. Near-frontal: the camera sits 13.4° to the cow\u0027s right of its facing axis (cow heading 0°), so in the previs the muzzle points slightly toward screen right.",
+                   "movement":  "None. Locked-off static camera for all 37 frames (previs camera has no keyframes; pv_0170, pv_0188 and pv_0206 are identical apart from the burnt-in label). No pan, tilt, zoom, dolly, handheld shake or focus pull.",
+                   "focus":  "On the cow\u0027s face. Previs has depth of field switched off; keep the depth of field exactly as it appears in the start frame, unchanged for the whole shot.",
+                   "composition":  "Single character, centred horizontally. Previs frame (pv_0170/0188/0206, faceless dummy): head sphere centre about (0.50, 0.43), spanning x 0.32-0.69, y 0.10-0.76; torso filling the bottom centre (x about 0.27-0.73). Panel SB_S05.jpg: face centre about (0.50, 0.42), horn tips near y 0.10, eyes near y 0.34, nostrils near y 0.50, chin near y 0.71, head without ears x 0.38-0.63, ears reaching x 0.27-0.73, tabletop strip at y 0.95-1.0. 9:16 crop band = middle 31.6% of the width (x 0.342-0.658): in the panel the head without ears lies inside it and the ears fall outside; the previs head sphere slightly exceeds it. The duckling is off screen, behind the camera on camera-right (0.32 m to the right of and 0.16 m behind the lens, computed from the locked 5.1 positions), so the cow\u0027s eyeline passes just beside the lens toward screen right. Nothing in the foreground except the strip of wooden tabletop along the bottom edge of the panel.",
+                   "sources":  [
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md, row S05: 40 mm, 48.5°, 1.42 m, pitch 0°, yaw 166.6°, position (0.72, 3.70, 1.42), static, DOF off, \u0027Giống hệt S03\u0027; cow 1.06 m from camera",
+                                   "05_blender/5.1_bang_dung_blender.md (LOCKED), row S05: CAM_PV_S05 40 mm, same angle as S03, \u0027đứng yên\u0027; positions Bò (-0.33, 3.95, 0.69) heading 0°, Vịt (0.95, 3.97, 0.69) heading 180°; 9:16 band = 31.6% of width",
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md v5 (LOCKED), row S05: Khung \u0027Cận Bò\u0027",
+                                   "05_blender/5.1_previs_render/frames/pv_0170.png, pv_0188.png, pv_0206.png (identical apart from the burnt-in label)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S05.jpg (start frame)",
+                                   "03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md (draft; used only to say where the camera stands relative to the table): SM_BA_Ban_Mat 0.9 x 3.4 m centred X 0.3, Y 5.1, height 0.95; stools at X -0.33 and 0.93, Y 3.95"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Bò Bía",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Seated at the table at (-0.33, 3.95, 0.69), heading 0° (facing the duckling across the table), 1.06 m from the lens. Torso upright, head upright and almost square to the camera as in the panel (previs dummy: muzzle about 13° toward screen right), ears out to the sides, collar and bell on the chest. Arms and hooves are below the frame and stay there. Position and posture do not change during the shot.",
+                           "expression":  "Listening with eyes narrowed in suspicion (1.2 v5: \u0027Bò nghe, nheo mắt nghi ngờ\u0027), exactly as the start frame already shows it: heavy lids lowered, brows drawn down, pupils toward the duckling (slightly screen right), muzzle closed. Understated and deadpan like the reference clip. Held unchanged from the first to the last frame; it does not grow stronger and does not begin the wide round eyes that belong to S07.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  170,
+                                                    "to_frame":  183,
+                                                    "from_s":  0,
+                                                    "to_s":  0.583,
+                                                    "action":  "Before the off-screen line: holds the start-frame pose, completely still. Seated, eyes narrowed, gaze fixed toward the duckling off screen, muzzle closed. No head turn, tilt, nod or blink, no added idle motion. Frame 170 still carries the fading tail of the duckling\u0027s L07 from S04 (voice measured to f170); f171-183 have no voice.",
+                                                    "source":  "1.2 v5 row S05 (action); 5.1 lock row S05 (\u0027đứng yên\u0027); previs_camera_chuyen_dong.md (\u0027S03-S08, S10: hình nộm đứng yên\u0027); 1.3 (L08 starts f184); 4.1 (L07 tail f169-170); SB_S05.jpg (squint already present)"
+                                                },
+                                                {
+                                                    "from_frame":  184,
+                                                    "to_frame":  206,
+                                                    "from_s":  0.583,
+                                                    "to_s":  1.542,
+                                                    "action":  "While the duckling says L08 off screen: the same pose held unchanged, completely still, listening with narrowed, suspicious eyes. Muzzle stays closed, no lip movement, no nod, no head turn, no blink, no eye-widening, no added idle motion. The voice is actually audible at f186-201 (0.667-1.333 s); f202-206 (1.333-1.542 s) are silent and the pose is still held.",
+                                                    "source":  "1.2 v5 row S05 (action, speaker \u0027Vịt, ngoài khung\u0027); 1.3 L08 f184-206; 4.1 (L08 voice f186-201); 5.1 lock row S05 (\u0027đứng yên\u0027); 02_nhan_vat/2.1_Bo_bia/flow_test/bo_bia_S05-S07_nghi_ngo_boc_me_4s.md (unlocked Omni 1.1 Flash test: the cow\u0027s muzzle moved during the duckling\u0027s line)"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "No line in this shot. Muzzle closed on every frame f170-206, including f170 (tail of L07) and f184-206 (L08 spoken off screen), and through the trimmed tail. No lip-sync to the off-screen voice, no chewing, no sigh or snort."
+                       },
+                       {
+                           "name":  "Vịt Lộn",
+                           "presence":  "off_screen",
+                           "position_and_pose":  "Seated opposite the cow at (0.95, 3.97, 0.69), heading 180°, behind the camera on camera-right. Never in frame: no hair, wing, bill or shadow enters at any edge.",
+                           "expression":  "Not visible; none needed (expression list: \u0027S05 (L08) ... Vịt nói ngoài khung, không cần biểu cảm\u0027).",
+                           "motion_beats":  [
+
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L08",
+                                              "text":  "Rau gì cũng được.",
+                                              "from_frame":  184,
+                                              "to_frame":  206,
+                                              "from_s":  0.583,
+                                              "to_s":  1.542
+                                          }
+                                      ],
+                           "mouth_rule":  "Off screen, no mouth visible. The voice exists only in the locked voice track laid over in post; 4.1 measured it at f186-201 (0.667-1.333 s) inside the 1.3 window f184-206."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Leather collar with brass cowbell (worn by the cow)",
+                      "state_or_motion":  "Static. Hangs still on the chest; no swing or ring, because the cow does not move.",
+                      "source":  "02_nhan_vat/2.1_Bo_bia/character_sheet/bo_bia_character_sheet_v1a.jpg; SB_S05.jpg",
+                      "from_frame":  170,
+                      "to_frame":  206
+                  },
+                  {
+                      "name":  "Wooden tabletop edge along the bottom of frame",
+                      "state_or_motion":  "Static strip at the bottom edge (about y 0.95-1.0). Nothing on it in frame; nothing is placed on it.",
+                      "source":  "SB_S05.jpg (the previs frame pv_0170 shows no tabletop except a sliver at the extreme lower-right corner)",
+                      "from_frame":  170,
+                      "to_frame":  206
+                  },
+                  {
+                      "name":  "Jelly block on plate and lifted mould (scene state from S02 on)",
+                      "state_or_motion":  "Present in the set but outside this camera\u0027s view. Not visible and must not appear.",
+                      "source":  "5.1 lock row S05 (Rau câu: \u0027như trên\u0027 = khối + khuôn đã nhấc); pv_0170.png",
+                      "from_frame":  170,
+                      "to_frame":  206
+                  },
+                  {
+                      "name":  "Tray, small jelly plates around the tray, small jelly pieces by the pot",
+                      "state_or_motion":  "Present in the set from S02 on but outside this camera\u0027s view for f170-206. Not visible; must not appear on the tabletop strip or anywhere in frame.",
+                      "source":  "1.2 v5 \u0027Khác clip\u0027 (\u0027vài đĩa rau câu nhỏ quanh khay trên bàn, và vài cục nhỏ cạnh nồi\u0027); storyboard.md (\u00274 đĩa rau câu nhỏ quanh khay, 4 cục nhỏ cạnh nồi\u0027); pv_0170.png and SB_S05.jpg show none of them from this camera",
+                      "from_frame":  170,
+                      "to_frame":  206
+                  },
+                  {
+                      "name":  "Background: brick wall with wooden slat screen, shelves with pots, monstera and ferns lower left, purple apron and purple towel on a rail at right",
+                      "state_or_motion":  "Static, as in the start frame. No swaying leaves or cloth, no lighting change.",
+                      "source":  "SB_S05.jpg; pv_0170.png (shelves, plant blobs, hanging cloth block at right edge)",
+                      "from_frame":  170,
+                      "to_frame":  206
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "Hard cut at f169/f170 from S04 (f110-169): close-up of the duckling on CAM_PV_S04 (45 mm, 1.20 m), smiling and explaining with L05-L07. S05 is the reverse angle onto the cow. The audible tail of L07 runs through f169-170 (4.1), so the first frame of S05 still carries the end of the duckling\u0027s voice; the cow\u0027s muzzle is already closed. The cow was last on screen in S03 (f87-109) on this exact camera, seated in the same place, speaking L04 (1.3: f88-106; voice measured f87-105), half teasing; outside that window (f107-109) the muzzle is closed again, as SB_S03.jpg shows it. What must match S03: the cow\u0027s position and scale (same camera and seat; the panels agree, the head spans about the same x and y). What differs by script: the face (now listening, eyes narrowed, muzzle closed). The background cannot match as the panels stand: SB_S05.jpg has a different background from SB_S03.jpg (see start_frame_deviations and the assumption \u0027Background continuity S03/S05/S07\u0027); each shot follows its own panel unless the user decides otherwise. No motion carries over the cut.",
+                       "to_next":  "Hard cut at f206/f207 to S06 (f207-230): close-up of the duckling on CAM_PV_S06 (45 mm, same angle as S04), who continues calmly with L09 \u0027Phải ăn nhiều vô.\u0027 (f209-228). L08\u0027s window ends on f206 and its measured voice ends at f201, so no speech crosses the cut. The cow is off screen in S06 and returns in S07 (f231-260) on this same camera with round, wide-open, stunned eyes for L10 (1.2 v5). S05 must therefore end still in the squint with the muzzle closed (no start of eye-widening, no mouth opening). What must match S07: the cow\u0027s position and scale (same camera and seat). The background, the muzzle colour and the visible hooves cannot match as the panels stand: SB_S07.jpg differs from SB_S05.jpg in all three (see start_frame_deviations and the assumption \u0027Background continuity S03/S05/S07\u0027); each shot follows its own panel unless the user decides otherwise."
+                   },
+    "tail_rule":  "The shot is the first 37 frames of the generated clip (0.000-1.542 s). From 1.542 s to 4.0 s (clip frames 38-96 at 24 fps) the cow holds the exact final pose, completely still: seated, eyes narrowed, gaze fixed, muzzle closed. No new action, no eye-widening, no speech, no nod, no blink, no added idle motion, no camera movement, no cut, no fade, no new sound. This tail is trimmed away. The prompt describes one unbroken hold for 0-4 s and does not name the 1.542 s trim point, so the model gets no event boundary there.",
+    "assumptions":  [
+                        {
+                            "item":  "Timing of the squint",
+                            "why_needed":  "1.2 v5 says only \u0027Bò nghe, nheo mắt nghi ngờ\u0027 with no frame for when the eyes narrow; the previs dummy does not act it. The start frame SB_S05.jpg already shows the narrowed eyes.",
+                            "proposed_default":  "The squint is present on frame 170 and held unchanged to frame 206. No ramp. (The unlocked flow_test prompt used \u0027eyes slowly narrowing\u0027; not adopted.)"
+                        },
+                        {
+                            "item":  "Blinking",
+                            "why_needed":  "No source mentions a blink; a video model tends to add one, and a blink would read as a reaction beat.",
+                            "proposed_default":  "No blink in the 37 frames."
+                        },
+                        {
+                            "item":  "Head angle",
+                            "why_needed":  "The reference actor\u0027s head is turned three-quarters and slightly tilted; the locked previs has the cow facing 0° and motionless, and the panel shows the head upright and almost frontal.",
+                            "proposed_default":  "Head upright and near-frontal as in the panel; no tilt, no turn."
+                        },
+                        {
+                            "item":  "Gaze target",
+                            "why_needed":  "No source states where the eyes look. The locked 5.1 positions put the duckling behind the camera on camera-right, and the panel\u0027s pupils sit toward screen right.",
+                            "proposed_default":  "Eyes fixed toward the duckling off screen, just past the lens on screen right; the gaze does not move."
+                        },
+                        {
+                            "item":  "Idle micro-motion (needs user approval)",
+                            "why_needed":  "No source lists any secondary motion: 5.1 row S05 says \u0027đứng yên\u0027, the previs dummy is motionless, 1.2 v5 gives only \u0027Bò nghe, nheo mắt nghi ngờ\u0027. A generator still has to be told what the body does while the pose is held.",
+                            "proposed_default":  "None: a pure hold. Motion beats, tail_rule and prompt_en all say the pose is held completely still, with no breathing or other added motion. Option the user may approve instead (not in the default, because no source states it): add \u0027only barely visible breathing; ears and bell do not move\u0027 to both beats, tail_rule and the prompt, if the pure hold reads as a freeze frame."
+                        },
+                        {
+                            "item":  "Depth of field",
+                            "why_needed":  "Previs has DOF off; the panel shows a slightly soft background; no camera spec from 3.3 exists yet.",
+                            "proposed_default":  "Keep the depth of field as in the start frame, no focus change."
+                        },
+                        {
+                            "item":  "Background and lighting",
+                            "why_needed":  "Lighting (3.2) is not done and no source describes background motion.",
+                            "proposed_default":  "Plants, apron and towel static; lighting constant as in the start frame."
+                        },
+                        {
+                            "item":  "Arms and hooves",
+                            "why_needed":  "They are not visible in SB_S05.jpg, but SB_S07.jpg (same camera) shows the front hooves resting on the table.",
+                            "proposed_default":  "Arms and hooves stay below the frame for all of S05."
+                        },
+                        {
+                            "item":  "Generation mode (needs user approval)",
+                            "why_needed":  "06_render/seedance_v001/ke_hoach_1000_credit.md (a proposal, not yet approved) states that Seedance 2.5 has three mutually exclusive input modes: text only; first-frame image (optionally a last frame); multimodal reference (images + video + audio). A first-frame image cannot be combined with an audio file. In reference mode the panel is \u0027@Image 1\u0027 designated as first frame; first-frame mode is the one the plan describes as giving an exactly matching first frame, and the plan uses it for the shot without on-screen speech (S09). No source assigns a mode to S05. A character sheet cannot be attached in first-frame mode.",
+                            "proposed_default":  "First-frame-image mode with {FRAME} as the only input: no {BO_SHEET}, no {VIT_SHEET}, no {AUDIO}; generated audio switched off or discarded (the edit always uses the 4.1 file). S05 is a silent hold and SB_S05.jpg already shows the whole visible cow, so the sheet adds no information for this shot. If the pipeline must stay in reference mode, use the second option written out under \u0027Audio input and the off-screen line in the prompt\u0027; the first frame is then not guaranteed exact."
+                        },
+                        {
+                            "item":  "Audio input and the off-screen line in the prompt (needs user approval)",
+                            "why_needed":  "1.2 v5 and 1.3 lock L08 \"Rau gì cũng được.\" (Vịt, ngoài khung, f184-206) to this shot, and the brief\u0027s prompt convention is quoted dialogue plus {AUDIO}. The only evidence about off-screen lines comes from the unlocked tests in 02_nhan_vat/2.1_Bo_bia/flow_test/bo_bia_S05-S07_nghi_ngo_boc_me_4s.md, which ran on Omni 1.1 Flash in Ingredients mode (white background, full-body framing, voice synthesized by the model from the prompt), not on Seedance 2.5: there the cow\u0027s muzzle moved during the duckling\u0027s line even with \u0027muzzle shut\u0027 in the prompt, and the note\u0027s proposed, untested remedy was to drop the duckling\u0027s line and dub it later. Nothing in the sources tests Seedance 2.5 with a first frame plus an audio slice. The locked voice is laid over in post and the cow\u0027s action does not depend on the line\u0027s timing.",
+                            "proposed_default":  "Precaution: generate S05 silent. prompt_en contains neither {AUDIO} nor the quoted L08; the line stays in the spec (characters, Vịt Lộn, speech L08) and comes from the 4.1 track in the edit. Second option, a complete replacement prompt (1174 characters) that forces multimodal reference mode, so the first frame is not guaranteed exact; inputs {FRAME}, {BO_SHEET} and {AUDIO} = voice slice f170-206 (1.542 s), which must be padded with silence to at least 2 s (ke_hoach_1000_credit.md: reference audio 2-30 s) and which begins with the tail of L07 on f170 (4.1): First frame: {FRAME}. Cow identity reference only: {BO_SHEET}; {FRAME} governs colour, face and framing. One continuous 4-second shot, 16:9. Keep the cow\u0027s design and colours, the background and the lighting exactly as in {FRAME}. CAMERA: locked-off static close-up, level camera, 40 mm lens. Framing and focus stay identical to {FRAME} throughout. ACTION, 0-4 seconds: the cow sits still behind the table and listens to someone off screen, just past the camera on screen right. From the first frame to the last he holds the same pose and face as in {FRAME}, with no change at any point: eyes narrowed in a suspicious squint, gaze fixed, muzzle closed. He does not blink, nod, tilt or turn his head, raise his arms or widen his eyes. Ears, collar bell, plants and hanging cloth stay still. Understated, deadpan acting. SOUND: only {AUDIO}: off screen and never visible, a duckling says \"Rau gì cũng được.\"; the cow only listens and never opens or moves his mouth. FORBIDDEN: music, subtitles, captions, on-screen text, logos, any other character or hand entering the frame, new props or objects on the table, any camera movement, focus change, cuts, fades, lighting changes."
+                        },
+                        {
+                            "item":  "Which file is {BO_SHEET}",
+                            "why_needed":  "The locked sheet bo_bia_character_sheet_v1a.jpg carries burnt-in text: a header \u0027BÒ BÍA — character sheet v1 (nháp, chưa khóa)\u0027, the labels \u0027FRONT · Chính diện\u0027, \u0027BACK · Sau lưng\u0027, \u0027CHÂN DUNG\u0027 and a footer line. The lock log (PROJECT_INDEX.md) names bo_bia_character_sheet_v1a_raw.jpg as the same sheet without labels. Text in a reference image can leak into the video.",
+                            "proposed_default":  "Not used in the default (first-frame mode). If reference mode is used, {BO_SHEET} = 02_nhan_vat/2.1_Bo_bia/character_sheet/bo_bia_character_sheet_v1a_raw.jpg (unlabelled; bo_bia_character_sheet.md notes it still has a small Gemini star at lower right), as identity reference only; {FRAME} governs colour, face and framing."
+                        },
+                        {
+                            "item":  "Background continuity S03/S05/S07 (needs user approval)",
+                            "why_needed":  "S03, S05 and S07 use the identical previs camera, and the cow is on it three times within f87-260 (7.25 s), but the three storyboard panels show three different backgrounds, and SB_S07 also a different muzzle colour and visible hooves. The start frame fixes the look of the whole clip, so S05 cannot match S03 or S07 as the panels stand. No source decides which background governs.",
+                            "proposed_default":  "Generate from SB_S05.jpg as is (the brief names it as the start frame) and accept the background jump at the cuts in this lowest-quality pass. Making the three start frames share one background, or generating the three shots in one run from one start frame as ke_hoach_1000_credit.md proposes (run G3), is the user\u0027s decision; nothing was changed here."
+                        },
+                        {
+                            "item":  "Start frame preparation",
+                            "why_needed":  "SB_S05.jpg is 1376x768 (slightly wider than 16:9) and carries a Flow sparkle watermark and a green low-poly shape at lower right; both would persist through the clip.",
+                            "proposed_default":  "Centre-crop to 16:9 as preview_v001 did (about 5 px per side after scaling to 720 high). Whether to retouch the watermark and the green shape first is the user\u0027s decision; nothing was edited here."
+                        },
+                        {
+                            "item":  "Time convention and output frame rate",
+                            "why_needed":  "Beats are given in seconds relative to the shot start; the trim depends on the generator\u0027s frame rate.",
+                            "proposed_default":  "from_s = start of from_frame ((f-170)/24), to_s = end of to_frame ((f-169)/24). ke_hoach_1000_credit.md states the output is 24 fps; keep the clip\u0027s first 37 frames. If the model outputs another rate, conform to 24 fps before trimming."
+                        }
+                    ],
+    "conflicts":  [
+                      "Reference clip vs locked previs and panel: in keyframe S05 the listener\u0027s head is turned three-quarters toward screen left, slightly tilted, with a dark blur of the other person at the left frame edge. The 5.1 previs and SB_S05.jpg show the cow alone, near-frontal, with the eyeline toward screen right and no foreground figure. Followed 5.1 and the panel.",
+                      "Unlocked flow_test notes vs 1.2 v5: the test prompts describe the S05 reaction as \u0027eyes slowly narrowing, head tilted very slightly\u0027, and other tests used an eye roll followed by nods, or wide-open eyes through S05-S07. 1.2 v5 gives S05 only \u0027nghe, nheo mắt nghi ngờ\u0027; wide round eyes are S07 and the nodding is S09. Followed 1.2 v5.",
+                      "1.3 vs 4.1 timing: 1.3 gives L08 f184-206, 4.1 measured the voice at f186-201. 1.3 ends L07 at f168 but its audible tail reaches f170, the first frame of S05. No effect on the picture (speaker is off screen); an audio slice f170-206 would start with that tail.",
+                      "previs_camera_chuyen_dong.md gives the cow\u0027s head at screen position (0.51, 0.56) for S03/S05/S07, but in the rendered frames pv_0170/0188/0206 the head sphere is centred near (0.50, 0.43). The panel agrees with the rendered frame; composition was taken from the rendered frame and the panel.",
+                      "storyboard_bang_panel_NHAP.md (draft, based on 1.2 v4) suggests 50-85 mm for \u0027Cận Bò\u0027; the locked previs uses 40 mm. Followed the previs.",
+                      "Locked cow sheet vs storyboard panel SB_S05.jpg: the sheet (bo_bia_character_sheet_v1a, locked 2026-11-17) has a mauve-grey muzzle and near-black patches; the panel, drawn from bo_bia_turnaround_ref_01.jpg, has a bright pink muzzle and charcoal-grey patches. The panel is the start frame, so its look carries through the clip unless the user has it regraded or redrawn to the sheet first. User to decide; the default prompt follows {FRAME} and does not attach the sheet.",
+                      "5.1 previs lock vs storyboard v2 panels: the previs uses one identical camera and set for S03, S05 and S07, but SB_S03.jpg, SB_S05.jpg and SB_S07.jpg show three different backgrounds (and S07 a grey-mauve muzzle against bright pink in S03 and S05). By source order the previs outranks the panels, yet the panel is the start frame. Not resolvable here; see the assumption \u0027Background continuity S03/S05/S07\u0027.",
+                      "ke_hoach_1000_credit.md (proposal, not approved) vs this task\u0027s brief: the plan generates S03 + S05 + S07 in one 5-second run (G3, S05 at 1-3 s) in reference mode with the voice slice as audio; the brief says one 4-second clip per shot with SB_S05.jpg as start frame. Followed the brief; the mode and audio choices are listed as assumptions.",
+                      "Draft expression list vs 1.2 v5 for the next cow shot: bieu_cam_theo_kich_ban.md B04 gives S07 as \u0027bóc mẽ, mặt lạnh\u0027; 1.2 v5 gives S07 \u0027mắt tròn mở to, sững sờ\u0027. Affects only continuity.to_next; followed 1.2 v5. For S05 itself the draft (B03 \u0027nghe, nheo mắt nghi ngờ\u0027) and 1.2 v5 agree.",
+                      "Open S09 conflict (B05 lock \u0027eyes wide and round, frozen\u0027 vs 1.2 v5 and storyboard v2 \u0027mắt lờ đờ, gật gù\u0027, wide eyes moved to S07) is undecided by the user. It does not change S05: no source contradicts \u0027nheo mắt nghi ngờ\u0027 here."
+                  ],
+    "start_frame_deviations":  [
+                                   "Flow sparkle watermark at lower right (about x 0.93, y 0.87); also noted in 06_render/preview_v001/preview_v001.md. It will stay in the video if the panel is used as is.",
+                                   "Bright green flat-shaded low-poly shape at lower right (about x 0.72-0.82, y 0.86-0.95), behind the cow\u0027s shoulder: the blockout plant dummy visible at the same place in pv_0170.png, not turned into a real plant. Reads as an artefact in the photoreal kitchen.",
+                                   "Background does not match the other panels made from the same previs camera. SB_S03: two shelves with pots at left, bushes in both lower corners, a plain blue-violet cloth at right, a rounded table edge. SB_S05: monstera and ferns lower left, one shelf behind the slats, a purple apron plus a purple towel at right, a straight plank table edge. SB_S07: dark blue towel, a stool behind the cow, plants in both lower corners. The background will jump between S03, S05 and S07.",
+                                   "Muzzle colour also jumps between panels of the same camera: bright pink in SB_S03 and SB_S05, grey-mauve in SB_S07 (closer to the locked sheet).",
+                                   "Purple apron hanging at right (x about 0.82-0.93) is not in the previs frame, which has only one hanging cloth block at the right frame edge.",
+                                   "Wooden tabletop strip along the bottom edge; the previs frame shows no tabletop there.",
+                                   "Head orientation: the previs dummy\u0027s muzzle points about 13° toward screen right (heading 0° against camera yaw 166.6°); in the panel the head is almost square to the camera and only the pupils shift to screen right.",
+                                   "Front hooves are not visible in SB_S05.jpg, while SB_S07.jpg (same camera) shows them resting on the table.",
+                                   "The squint is already fully present on the panel (previs does not act it), and it is stronger than the mild squint of the reference actor and of draft cell B03: deep brow furrow and downturned muzzle. It matches the wording of 1.2 v5; do not intensify it.",
+                                   "Character colour differs from the locked sheet bo_bia_character_sheet_v1a.jpg: the muzzle is brighter pink than the sheet\u0027s mauve-grey and the dark fur patches read charcoal grey rather than near black (the panel was drawn from bo_bia_turnaround_ref_01.jpg, not from the sheet).",
+                                   "Panel size is 1376x768, slightly wider than 16:9; it needs a small crop to 16:9.",
+                                   "Framing and scale otherwise match the previs: cow centred, head spanning roughly y 0.10-0.71 (previs head sphere y 0.10-0.76), duckling not in frame."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. One continuous 4-second shot, 16:9. A stylized 3D-animated cow in a real photographed kitchen; keep his design and colours, the background and the lighting exactly as in {FRAME}. CAMERA: locked-off static close-up, level camera, 40 mm lens. Framing and focus stay identical to {FRAME} from the first frame to the last. ACTION, 0-4 seconds: the cow sits still behind the table and listens to someone off screen, just past the camera on screen right. From the first frame to the last he holds the same pose and face as in {FRAME}, with no change at any point: eyes narrowed in a suspicious squint, gaze fixed, muzzle closed. He never speaks and never opens or moves his mouth. He does not blink, nod, tilt or turn his head, raise his arms or widen his eyes. Ears, collar bell, plants and hanging cloth stay still. Understated, deadpan acting. SOUND: silent shot, nobody speaks, no voice. FORBIDDEN: music, subtitles, captions, on-screen text, logos, any other character or hand entering the frame, new props or objects on the table, camera movement (pan, tilt, zoom, dolly, shake), focus change, cuts, fades, lighting changes."
+}

@@ -1,0 +1,7 @@
+*.part-* binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.psd binary

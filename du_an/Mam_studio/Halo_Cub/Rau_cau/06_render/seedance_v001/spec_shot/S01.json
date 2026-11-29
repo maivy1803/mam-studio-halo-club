@@ -1,0 +1,232 @@
+{
+    "shot":  "S01",
+    "frame_start":  1,
+    "frame_end":  51,
+    "duration_frames":  51,
+    "duration_s":  2.125,
+    "camera":  {
+                   "framing":  "Medium shot, frontal on both characters (1.2 v5: \"Trung cảnh, chính diện hai nhân vật\"). Duck seen from above its head down to the stool top behind the table; cow seen full height on his mark (as in {FRAME}); while he is behind the table and the duck his lower body is hidden by them.",
+                   "lens_mm":  28,
+                   "height_m":  1.55,
+                   "angle":  "Pitch -9.4 deg (tilted slightly down), yaw -0.4 deg (looks along +X, square-on to the long side of the table). Horizontal field of view 65.5 deg. Camera position (-1.45, 3.62, 1.55) m. Roll: the previs camera table has no roll column; the frames look level (pv_0001: far table edge horizontal), so roll 0 is assumed (assumptions[8]).",
+                   "movement":  "None. Locked off for f1-51 and for the trimmed tail (previs: no keyframes on any of the 10 cameras). No pan, tilt, zoom, dolly or handheld shake. The camera does NOT follow the cow.",
+                   "composition":  "Screen coordinates: x 0 = left edge, 1 = right edge; y 0 = top, 1 = bottom. Duck\u0027s head at (0.38, 0.40), 2.38 m from camera, facing camera. Table runs across the lower half from the left frame edge to x~0.61; the tray with the upturned mould sits on it directly in front of the duck (x~0.24-0.45, y~0.63-0.71). Fridge at the left edge (x 0-0.12). Living-room doorway with sofa fills the right background (x~0.53-0.87). Cow (default used, assumptions[0] option 1): head at about (0.61, 0.30) in {FRAME} at f1 -\u003e x 0.59 at f11 -\u003e 0.46 at f21 -\u003e 0.39 at f31 (directly behind the duck) -\u003e 0.56 at f41 -\u003e 0.59-0.62 at f46-51, about 2.9-3.0 m from camera throughout; always farther from camera than the duck and the table. 9:16 crop band = middle 31.6% of the width (x 0.342-0.658): both head centres stay inside it for the whole default; the duck\u0027s head reaches the band\u0027s left border and the cow\u0027s screen-right side on his mark extends past its right border.",
+                   "focus":  "Previs has DOF off: deep focus, both characters and the table props sharp for the whole shot. No rack focus.",
+                   "sources":  [
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md (v5, row S01: framing)",
+                                   "05_blender/5.1_bang_dung_blender.md (section 1: 9:16 band 31.6%; section 2 row S01 and [LOCKED]: static camera CAM_PV_S01 28 mm)",
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md (camera table row S01: lens, FOV, height, pitch, yaw, position, screen positions; no keyframes, no DOF; no roll column)",
+                                   "05_blender/5.1_previs_render/frames/pv_0001-0051.png (dummy head extents measured on all 51 frames; viewed: 0001, 0011, 0021, 0024, 0025, 0026, 0027, 0028, 0030, 0031, 0036, 0046, 0048, 0051)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S01.jpg and 03_moi_truong/storyboard/blockout/SB_S01_blockout.png",
+                                   "01_kich_ban/1.1_phan_tich_clip_tham_chieu.md + tham_chieu/keyframes_S01-S10.jpg (reference only; its follow-camera is overridden by 1.2 v5)"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Bò Bía (cow, role A)",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Upright on two hind legs for the whole shot (locked character sheet; an earlier AI test drifted to a four-legged body). DEFAULT USED = assumptions[0] option 1 (SB_S01 is the first frame). f1: the {FRAME} pose, on his end mark behind and screen-right of the duck (floor mark (1.5, 3.25)), head at screen (0.61, 0.30), about 2.9-3.0 m from camera, torso about 3/4 toward screen-left, head toward camera, arms hanging at his sides. He turns to screen-left, walks along the far side of the table to directly behind the duck\u0027s back (head x 0.39 at f31; the duck is at x 0.38, 2.38 m from camera, so he is about 0.6 m behind it), turns around there, walks back, stops on the same mark at f45 and turns to face the camera (locked heading 170 deg) by f51. About 0.8-0.9 m each way. He is always farther from camera than the duck and the table and touches nothing. The locked previs entry from the living-room doorway is not part of this default (conflicts[2]).",
+                           "expression":  "Base face B00 (\"Mặt gốc\", #2 draft list): heavy half-closed droopy eyelids as on the locked sheet, flat, unchanged for the whole shot. Eyes toward the duck / the mould, as in SB_S01. The reference analysis (1.1 section 4) describes this beat as \"A ngạc nhiên vì B biết làm rau câu\"; the higher-ranked #2 draft gives B00 and 1.2 v5 names no expression for S01, so no surprise take is added (conflicts[4]).",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  1,
+                                                    "to_frame":  10,
+                                                    "from_s":  0,
+                                                    "to_s":  0.417,
+                                                    "action":  "From the {FRAME} pose on his end mark (head x~0.61, about 2.9-3.0 m from camera, torso 3/4 toward screen-left), turns on the spot to face screen-left. By f11 he is in profile facing screen-left at x~0.59, ready to walk. Muzzle starts moving with L01.",
+                                                    "source":  "assumptions[0] option 1 (bridge from the panel pose; no source describes f1-10 from this pose); SB_S01.jpg (start pose); previs_camera_chuyen_dong.md S01 table f11 (x 0.59, moving screen-left) as the state to reach"
+                                                },
+                                                {
+                                                    "from_frame":  11,
+                                                    "to_frame":  23,
+                                                    "from_s":  0.417,
+                                                    "to_s":  0.958,
+                                                    "action":  "Walks screen-left along the far side of the table toward the duck\u0027s back, in profile facing screen-left, at about 2.9-3.0 m from camera: head x 0.59 at f11 -\u003e 0.46 at f21 (screen-x targets from the previs table). From about f17 his muzzle starts to pass behind the duck\u0027s head (previs dummies, provisional sizes).",
+                                                    "source":  "previs_camera_chuyen_dong.md (S01 table f11, f21); pv_0011.png, pv_0021.png (profile facing screen-left); 5.1_bang_dung_blender.md [LOCKED] (walk along MARK_Bo_Duong_Di_S01); 1.2 v5 (\"Bò đi vòng ra sau lưng Vịt\")"
+                                                },
+                                                {
+                                                    "from_frame":  24,
+                                                    "to_frame":  30,
+                                                    "from_s":  0.958,
+                                                    "to_s":  1.25,
+                                                    "action":  "Reaches the point directly behind the duck\u0027s back and turns around there without a pause. The turn passes through facing the camera (previs: nose end-on at f26, pointing screen-right from f28); leftmost position at f30 (head x 0.39 at f31, about 3.0 m from camera, about 0.6 m behind the duck). His head is partly hidden behind the duck\u0027s head (previs dummies: at most about f17-f39, heavily about f23-f36). No lean-in, no peek over the duck\u0027s shoulder, no touch (assumptions[3]).",
+                                                    "source":  "pv_0024.png-pv_0031.png (heading and position read from the frames); previs_camera_chuyen_dong.md (f31: \"Ở ngay sau lưng Vịt\"); 1.2 v5 (\"Bò đi vòng ra sau lưng Vịt\"); 03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md (MARK_Bo_Duong_Di_S01 turns at (1.55, 4.15)); assumptions[3]"
+                                                },
+                                                {
+                                                    "from_frame":  31,
+                                                    "to_frame":  45,
+                                                    "from_s":  1.25,
+                                                    "to_s":  1.875,
+                                                    "action":  "Walks back toward screen-right, in profile facing screen-right: head x 0.39 at f31 -\u003e 0.56 at f41 -\u003e on the mark by f45 (0.62 at f46). The walk ends at f45 on floor mark (1.5, 3.25) = the spot where he stands in {FRAME}.",
+                                                    "source":  "previs_camera_chuyen_dong.md (f31, f41, f46: \"Vòng ngược lại về bên phải\", \"Dừng ở (1.5, 3.25)\"); pv_0031.png, pv_0036.png, pv_0046.png; 5.1 [LOCKED] (walk f1-45)"
+                                                },
+                                                {
+                                                    "from_frame":  46,
+                                                    "to_frame":  51,
+                                                    "from_s":  1.875,
+                                                    "to_s":  2.125,
+                                                    "action":  "Standing on the mark with no further step, turns from screen-right to face the camera: still in right profile at f48, facing the camera (locked heading 170 deg) at f50-51; head x 0.59, about 2.9 m from camera. Muzzle closed from f50.",
+                                                    "source":  "previs_camera_chuyen_dong.md (f46, f51: \"Đã đứng yên, xoay người về hướng máy\"); pv_0046.png, pv_0048.png, pv_0051.png; 5.1 [LOCKED] (\"quay về hướng 170° lúc f51\"); 1.3 (L02 ends f49)"
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L01",
+                                              "text":  "Duma…",
+                                              "from_frame":  1,
+                                              "to_frame":  15,
+                                              "from_s":  0,
+                                              "to_s":  0.625
+                                          },
+                                          {
+                                              "line_id":  "L02",
+                                              "text":  "Biết làm rau câu luôn.",
+                                              "from_frame":  16,
+                                              "to_frame":  49,
+                                              "from_s":  0.625,
+                                              "to_s":  2.042
+                                          }
+                                      ],
+                           "mouth_rule":  "Muzzle moves only inside L01 (f1-15) and L02 (f16-49), following {AUDIO}; closed from f50 and through the whole tail (1.3: L02 ends f49; the previs label at f51 shows no line). {AUDIO} = the locked 4.1 voice file cut to f1-51 (0-2.125 s; above the 2 s minimum for a reference audio, so no padding is needed), then silence to the end of the 4 s clip. 4.1 measured the voice audible from f3 (0.083 s) and almost continuous to the end of the shot, with one ~40 ms dip at f32 (1.292 s); the 1.3 border f15/16 and the gap f50-52 all carry voice, so an audio-driven lip-sync may still move the muzzle in f50-51 (the S10 test overran the end of the voice by 5-6 frames): see assumptions[4]. Previs dummies (provisional sizes): the muzzle is hidden behind the duck\u0027s head about f17-f27 and the head is partly hidden about f17-f39; the lip-sync must never move onto the duck."
+                       },
+                       {
+                           "name":  "Vịt Lộn (duckling, role B)",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Stands on a stool behind (far side of) the table at (0.95, 3.97, 0.69), heading 180 deg = facing the camera; head at screen (0.38, 0.40), 2.38 m from camera. Does not change place in the shot (previs: the duck\u0027s position never changes in the episode). Pose as in SB_S01: body square to camera, wings down at its sides; the tray with the upturned mould is on the table directly in front of it.",
+                           "expression":  "Base face V00 (\"Mặt gốc\", #2 draft list), neutral. Locked design: tiny black bead eyes with one highlight, no eye whites, no blush. Bill closed.",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  1,
+                                                    "to_frame":  51,
+                                                    "from_s":  0,
+                                                    "to_s":  2.125,
+                                                    "action":  "Holds the panel pose: stays on the stool facing camera, wings at its sides, mould untouched. No head turn toward the cow, no reaction as the cow passes behind it, no gesture; at most barely visible breathing. This is the neutral default of assumptions[1]: the locked action \"Vịt đang làm rau câu\" (1.2 v5) is NOT shown by it (conflicts[3]).",
+                                                    "source":  "SB_S01.jpg (the only source that shows the pose: wings down, eyes to camera); assumptions[1]. Place and facing only: 5.1 [LOCKED] (duck at (0.95, 3.97, 0.69), heading 180 deg); previs_camera_chuyen_dong.md (duck\u0027s position never changes)"
+                                                }
+                                            ],
+                           "speech":  [
+
+                                      ],
+                           "mouth_rule":  "Bill closed for all of f1-51 and through the tail: only the cow speaks in S01; the duck\u0027s first line L03 starts at f53 in S02 (1.3). Earlier AI-video tests put the voice onto whichever face is visible (2.1_Bo_bia/flow_test notes), so the bill must stay shut even while the cow\u0027s muzzle is hidden behind the duck\u0027s head."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Jelly mould (khuôn), upside down on a white plate",
+                      "state_or_motion":  "On the tray directly in front of the duck. Static and untouched for the whole shot and the tail; it is lifted only in S02 (f56-64) and the lift must not be anticipated here.",
+                      "source":  "5.1_bang_dung_blender.md row S01 (\"khuôn úp trên đĩa\"); previs_camera_chuyen_dong.md (S02 mould keyframes); SB_S01.jpg",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  },
+                  {
+                      "name":  "Tray under the mould plate",
+                      "state_or_motion":  "Static on the table in front of the duck.",
+                      "source":  "pv_0001.png; SB_S01.jpg; 03_moi_truong/storyboard/storyboard.md (props)",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  },
+                  {
+                      "name":  "Small bowl right of the tray",
+                      "state_or_motion":  "Static on the table at about screen x 0.51.",
+                      "source":  "pv_0001.png; SB_S01.jpg",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  },
+                  {
+                      "name":  "Three small plates of jelly (cream at back-left, green at front-left, pink at front-right)",
+                      "state_or_motion":  "Static on the table around the tray. Nobody touches them.",
+                      "source":  "1.2 v5 (\"vài đĩa rau câu nhỏ quanh khay trên bàn\"); storyboard.md (\"4 đĩa rau câu nhỏ quanh khay\"; three are inside this framing); pv_0001.png; SB_S01.jpg",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  },
+                  {
+                      "name":  "Stool under the duck",
+                      "state_or_motion":  "Static behind the table; the duck stands on it.",
+                      "source":  "1.2 v5 [LOCKED] (\"S01-S02 Vịt đứng trên ghế đẩu sau bàn\"); 5.1 [LOCKED]",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  },
+                  {
+                      "name":  "Table with red runner",
+                      "state_or_motion":  "Static. The cow passes on its far side and never touches it.",
+                      "source":  "pv_0001-0051.png; SB_S01.jpg",
+                      "from_frame":  1,
+                      "to_frame":  51
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "None: S01 is the first shot of the episode (f1). Assumed to open directly on the action with no fade-in (assumptions[7]). The cow\u0027s line L01 starts at f1 (1.3); the voice is audible from f3 (4.1).",
+                       "to_next":  "Hard cut f51 -\u003e f52 to S02 (f52-86, 35 mm two-shot at shoulder height, camera (-0.70, 3.20, 1.45), pitch -4.4 deg, yaw 16.6 deg). Locked previs for S02: duck in the same place on the stool at screen-left (head 0.34, 0.47); cow standing still at screen-right (head 0.62, 0.37) at (1.4, 3.5), heading 150 deg; mould still upside down on its plate f52-56, lifted f56-64; the duck\u0027s L03 starts f53. So S01 must end with: cow stopped behind and screen-right of the duck, facing camera, muzzle closed; duck in place, bill closed; mould still down on its plate, untouched. S01 must not anticipate the lift, neither in f1-51 nor in the tail. OPEN JUMPS at this cut (not continuous; to be settled in the S02 spec / by the user): (a) SB_S02, the S02 start frame, already shows the mould lifted and tilted in the duck\u0027s wings with the green jelly exposed (ke_hoach_1000_credit.md section 7.2), while S01 ends with it down; (b) the three small jelly plates of SB_S01 become two empty white bowls in SB_S02 (storyboard.md); (c) look changes between the two panels: tray brown wood -\u003e teal, mould fluted aluminium -\u003e smooth steel cup, the duck\u0027s stool orange -\u003e round dark wood; (d) the duck\u0027s wings go from its sides (SB_S01) to holding the mould (SB_S02); (e) the cow\u0027s locked position shifts 0.27 m and 20 deg between the end of S01 (1.5, 3.25 / 170 deg) and S02 (1.4, 3.5 / 150 deg)."
+                   },
+    "tail_rule":  "After f51 (2.125 s) until the generated clip ends (4 s): the cow stays on his end mark facing the camera with the base face and muzzle closed; the duck stays unchanged with bill closed; the mould stays untouched; camera stays locked. No new action, no speech, no cut, fade or transition. Trim: keep the first 51 frames of the 24 fps output (the S10 test output had 97 frames) and discard the rest. Check on the trimmed clip: at f51 the cow is stopped on his end mark, turned to the camera, muzzle closed (1.3); duck and mould unchanged. If the walk or the turn is still running at f51 the take fails: no other trim window and no retiming is chosen silently; the user decides between regenerating and retiming.",
+    "assumptions":  [
+                        {
+                            "item":  "How S01 runs when SB_S01, which shows the END of the walk, is the first frame",
+                            "why_needed":  "The panel puts the cow on his end mark (screen x about 0.61, turned toward camera = previs f46-51). The locked previs starts him at x 0.71, 3.86 m away in the living-room doorway, in profile, and walks him f1-45. A generation started from the panel cannot show the locked entry. The project already lists this as open, ke_hoach_1000_credit.md section 7.1: \"Cần một ảnh khung đầu có Bò còn ở mép phải khung, hoặc chấp nhận shot bắt đầu khi Bò đã gần tới chỗ đứng.\"",
+                            "proposed_default":  "Three options; the user chooses. OPTION 1 (used by motion_beats and prompt_en; prompt_en is valid only if this option is accepted): keep SB_S01 as first frame; the cow turns to screen-left in f1-10 (a bridge that is in no source), then follows the locked previs screen-x timing from f11 (0.59 at f11, 0.46 at f21, directly behind the duck at f30-31, 0.56 at f41, stop on the mark at f45, facing camera by f51). The locked action of 1.2 v5 is shown; only the entry from the doorway is dropped. OPTION 2 (ke_hoach 7.1, first half): a new start frame with the cow still at the right edge of frame as in pv_0001 (doorway, profile, x 0.71), then the full locked path f1-45. Needs a new image and a new prompt. Limits: use it in reference mode, because the first/last-frame mode cannot take the audio file (ke_hoach section 1); SB_S01 cannot serve as the last frame, since a last frame lands at 4.0 s and not at f51, so the prompt would have to bring the cow to the SB_S01 spot by second 2 and hold. OPTION 3 (ke_hoach 7.1, second half): accept that the shot starts with the cow already at his standing spot; from SB_S01 he then only stands and speaks, and the locked walk behind the duck (1.2 v5, 5.1) is not shown."
+                        },
+                        {
+                            "item":  "What the duck does during f1-51",
+                            "why_needed":  "1.2 v5 (locked) says \"Vịt đang làm rau câu\", but no source names a gesture for S01: the previs dummy is static and has no arms, the panel shows the duck idle with wings at its sides looking toward camera, and the mould is first lifted in S02 (f56).",
+                            "proposed_default":  "Hold the panel pose for all 51 frames: on the stool, facing camera, wings at its sides, base face V00, bill closed, no head turn, no reaction, mould untouched; at most barely visible breathing. With this default the locked action \"đang làm rau câu\" is NOT shown (conflicts[3]); the user must approve it. Alternative that needs a new start frame and the user\u0027s decision: the duck with its wings on the upturned mould, as S02 implies (1.2 v5 S02 \"Vịt nhấc khuôn\"; previs lift f56-64; SB_S02 shows the wings holding the mould), still with no added gesture."
+                        },
+                        {
+                            "item":  "Cow\u0027s face, gaze, arms and walking pace",
+                            "why_needed":  "The sources give only the path and its timing. The #2 draft gives B00 \"Mặt gốc\" for S01; the panel shows half-lidded eyes glancing toward the duck and arms hanging. The pace follows from the distance of the chosen default, not from the full previs path.",
+                            "proposed_default":  "Base face B00 unchanged for the whole shot; eyes toward the duck / the mould as in the panel; arms hang at his sides; plain upright two-legged walk, no gesture, no comic gait. Default (panel start): about 0.8-0.9 m to the point behind the duck in f11-30 (about 1.0 m/s) and the same distance back in f31-45 (about 1.3-1.4 m/s). For comparison, the locked previs path from the doorway is about 2.5-2.7 m in 45 frames (about 1.3-1.4 m/s)."
+                        },
+                        {
+                            "item":  "How the cow turns around behind the duck (f24-30)",
+                            "why_needed":  "No text source describes the turn. The previs dummy changes heading over about f24-28 (nose hidden at f24-25, end-on toward camera at f26, pointing screen-right from f28) while still drifting to its leftmost point at f30.",
+                            "proposed_default":  "One plain turn-around on the spot at the point directly behind the duck, f24-30, passing through facing the camera as in the previs, no pause. No lean-in and no peek over the duck\u0027s shoulder (not in 1.2 v5; conflicts[8]); he does not touch the duck, the table or the mould."
+                        },
+                        {
+                            "item":  "{AUDIO} slice and the cow\u0027s mouth at f50-51",
+                            "why_needed":  "1.3 ends L02 at f49 and starts the duck\u0027s L03 at f53, but 4.1 measured voice still present in f50-52 and keeps the real L01/L02/L03 borders as an open question for the user. A reference audio must be 2-30 s long (ke_hoach section 1). In the S10 test the muzzle followed the reference voice and kept moving 5-6 frames after it ended (nhat_ky_render.md).",
+                            "proposed_default":  "{AUDIO} = the locked 4.1 file cut to f1-51 (0-2.125 s, above the 2 s minimum, no padding needed), followed by silence to 4 s. Target per 1.3: muzzle closed from f50 and through the tail; the duck\u0027s bill closed for the whole shot; nothing is spoken after f51. Because f50-51 still carry voice, the muzzle may keep moving in those two frames; if it does, the user decides: accept it, or regenerate with the reference cut at the end of f49 (2.042 s, still above the minimum)."
+                        },
+                        {
+                            "item":  "Seconds convention, whole-second prompt marks and trimming",
+                            "why_needed":  "Beats are closed frame ranges, so to_s needs one fixed meaning. ke_hoach section 1 records that the Seedance prompt takes time marks in whole seconds (the S10 test prompt used whole-second blocks), so the sub-second beats cannot be written into the prompt as time marks.",
+                            "proposed_default":  "from_s = (from_frame - 1)/24 and to_s = to_frame/24 (end of the last frame), so f1-51 = 0.000-2.125 s. prompt_en uses two whole-second blocks: 0-2 s (all of the cow\u0027s action, in order, standing still by second 2) and 2-4 s (hold). The sub-second beats in motion_beats are for the animator and for checking the take; the model may not hit them. Trim and check as in tail_rule."
+                        },
+                        {
+                            "item":  "Flow mark in the start frame",
+                            "why_needed":  "SB_S01 carries the Flow sparkle mark at lower right (about x 0.93, y 0.87). preview_v001.md warns that it follows into a video started from the panel, and the S10 test confirmed it (nhat_ky_render.md).",
+                            "proposed_default":  "Clean or cover the mark before the panel is used as {FRAME} (not done here: read-only task). The prompt also forbids a watermark."
+                        },
+                        {
+                            "item":  "How f1 opens",
+                            "why_needed":  "No source says how the episode opens; 1.2 only states hard cuts between shots (\"Cắt thẳng toàn bộ\").",
+                            "proposed_default":  "Open directly on the action at f1: no fade-in, no title."
+                        },
+                        {
+                            "item":  "Camera roll",
+                            "why_needed":  "The previs camera table lists lens, field of view, height, pitch, yaw and position, but no roll value.",
+                            "proposed_default":  "Roll 0 (level), as the previs frames look (pv_0001: far table edge horizontal)."
+                        }
+                    ],
+    "conflicts":  [
+                      "Camera: the reference clip\u0027s S01 is a medium shot with the camera following A from behind (1.1 analysis: \"Trung cảnh, máy đi theo\"; the keyframe shows A\u0027s back; storyboard v1 did the same). 1.2 v5 says \"Trung cảnh, chính diện hai nhân vật\" and the locked previs camera is static. Used: static frontal camera (1.2 v5 + 5.1).",
+                      "Facing: the #2 expression draft says B00 \"S01 Bò gần như quay lưng máy\" and V00 \"S01 Vịt quay lưng làm rau câu\" (both with their backs to camera, as in the reference clip). 1.2 v5, the 5.1 lock (duck heading 180 deg = facing camera, cow ends at 170 deg) and the v2 panel show both from the front. Used: frontal; only the neutral base faces B00 / V00 are kept from the draft.",
+                      "Start pose: the locked previs (5.1) starts the cow at screen x 0.71, 3.86 m from camera, in the living-room doorway in profile (pv_0001) and walks him f1-45 (x 0.59 / 3.52 m at f11, 0.46 / 3.23 m at f21). The storyboard v2 panel SB_S01, which is the generator\u0027s first frame, shows him already on his end mark. The previs outranks the panel, but the generation starts from the panel. ke_hoach_1000_credit.md section 7.1 keeps this open with two ways out (a start frame with the cow at the right edge of frame, or a start with the cow nearly at his spot). Used: assumptions[0] option 1; motion_beats and prompt_en hold only for that option; the user has to decide.",
+                      "Duck\u0027s action: 1.2 v5 (locked) says \"Bò đi vòng ra sau lưng Vịt đang làm rau câu\"; the panel SB_S01 shows the duck idle (wings at its sides, looking toward camera, mould untouched) and the previs dummy is static. No source names a gesture. Used: hold the panel pose (assumptions[1]); the locked action is not shown; the user must approve.",
+                      "Cow\u0027s expression: the reference analysis (1.1 section 4, Setup) says \"A ngạc nhiên vì B biết làm rau câu\"; the #2 draft gives B00 \"Mặt gốc\" for S01, 1.2 v5 names no expression and the panel shows the half-lidded base face. Used: B00 (the draft outranks the reference clip); no surprise take.",
+                      "End heading: 5.1 [LOCKED] gives the cow 170 deg at the end of S01 (pv_0051 and SB_S01_blockout.png: square to camera). The panel SB_S01 shows his torso about 3/4 toward screen-left (toward the duck) with only the head near frontal, roughly 20-30 deg off by eye (closer to the 150 deg locked for S02). Used: the lock, he ends facing the camera; the panel\u0027s torso angle is listed as a start-frame deviation. If the user prefers the panel pose as end pose, beat f46-51 and prompt_en change to a return to the {FRAME} pose.",
+                      "Speech borders: 1.3 (locked) gives L01 f1-15, L02 f16-49 and a gap at f50-52. 4.1 measured almost continuous voice from f3 to f78 with dips only at f32 and f63, and keeps the real L01/L02/L03 borders as an open question for the user. Used: the 1.3 windows, with lip movement following {AUDIO} inside them; the voice in f50-51 is handled by assumptions[4].",
+                      "Approval of the cow\u0027s path: 5.1 section 4 item 3 still says the S01 path (3.1 floor mark, proposal 3b) is \"người dùng chưa duyệt\", while the 5.1 [LOCKED] block and PROJECT_INDEX (#5 question 1) say previs v001, including this path, was approved as-is. Used: the path as locked.",
+                      "Older wording: the 3.1 draft (3.1_bo_cuc_va_dao_cu_NHAP.md, row MARK_Bo_Duong_Di_S01) still describes S01 as \"Bò đi vòng ra sau lưng Vịt, ngó qua vai\", máy đi theo Bò. 1.2 v5 (locked, newer) has neither the peek over the shoulder nor the follow camera. Used: 1.2 v5, no peek, static camera."
+                  ],
+    "start_frame_deviations":  [
+                                   "Cow\u0027s position: SB_S01 shows the cow at the END of the shot (on his end mark behind and screen-right of the duck, head at about (0.61, 0.30) = previs f46-51 and the storyboard blockout position (1.5, 3.25)). At f1 the locked previs has him at screen x 0.71, 3.86 m from camera in the living-room doorway, in profile walking screen-left (x 0.59 / 3.52 m at f11). The locked entry cannot start from this panel (conflicts[2], assumptions[0]).",
+                                   "Cow\u0027s body orientation: in SB_S01 his torso is turned about 3/4 toward screen-left (toward the duck), head near frontal, eyes glancing down-left, screen-left arm hidden behind the bowl. The lock for the end of S01 is heading 170 deg = square to camera (pv_0051, SB_S01_blockout.png): about 20-30 deg difference by eye (conflicts[5]).",
+                                   "Cow\u0027s mouth: closed in the panel, but L01 \"Duma…\" starts at f1 (voice audible from f3), so the muzzle has to open within the first frames.",
+                                   "Duck\u0027s action: the panel shows the duck idle, wings at its sides, looking toward the camera, mould untouched; 1.2 v5 says \"Vịt đang làm rau câu\". The previs cannot show this either (dummy without arms). Position, facing and the stool match the previs (conflicts[3]).",
+                                   "Prop look: the tray is brown wood in SB_S01 but teal in the blockout / previs and in SB_S02; the bowl right of the tray is a steel bowl here but white ceramic bowls appear in SB_S02; the mould is a fluted aluminium mould here but a smooth steel cup in SB_S02; the duck\u0027s stool looks orange here and round dark wood in SB_S02. Prop positions match the previs (mould on plate on tray in front of the duck, bowl to its right, three small jelly plates: cream, green, pink); the look jumps at the S01 -\u003e S02 cut.",
+                                   "Table runner is red-white gingham in the panel, plain red in the previs blockout (texture only; SB_S02 has the same gingham).",
+                                   "Flow sparkle mark at lower right of the panel (about x 0.93, y 0.87); it is carried into the video if left in (confirmed by the S10 test).",
+                                   "Panel size is 1376 x 768 (1.792:1), slightly wider than 16:9; the #6 preview scaled it to 720 high and cropped 5 px from each side.",
+                                   "Framing: matches the previs camera. Duck\u0027s head at about (0.39, 0.40) against (0.38, 0.40); table end at x~0.60 against 0.61; fridge left, doorway right. The cow\u0027s head sits higher and larger than the dummy\u0027s at f51 (about y 0.30 against 0.35); the dummy height of 1.7 m is provisional. No camera correction needed."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. Cow exactly as {BO_SHEET}. Duckling exactly as {VIT_SHEET}: tiny black bead eyes, no eye whites, no blush. Set, props, lighting as in {FRAME}. Static locked-off camera: frontal medium two-shot, 28mm, slightly high angle, deep focus. No pan, tilt, zoom, dolly or shake.\n0-2 seconds, in this order: the cow, upright on two hind legs, turns to screen-left, walks at a normal pace along the far side of the table until he is directly behind the duckling\u0027s back, turns around, walks back to screen-right, stops on the spot where he stands in {FRAME} and turns to face the camera. By second 2 he stands still.\n2-4 seconds: both hold still, nothing new happens.\nThe duckling stays on its stool, facing the camera, wings at its sides, bill always closed, no reaction. The jelly mould stays upside down on its plate, untouched; all props still.\nOnly the cow speaks, lip-synced to {AUDIO}, within 0-2 seconds: \"Duma…\" then \"Biết làm rau câu luôn.\" After second 2 nobody speaks; his muzzle stays shut. Flat droopy-eyed deadpan face, eyes toward the duckling, arms at his sides, no gestures.\nNo music, no subtitles, no text, no watermark, no extra characters, no cuts."
+}

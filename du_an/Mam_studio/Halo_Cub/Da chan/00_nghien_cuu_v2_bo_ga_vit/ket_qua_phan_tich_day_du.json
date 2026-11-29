@@ -1,0 +1,740 @@
+[
+ {
+  "ma_goc": "KEHOACH",
+  "tom_tat": "Lần thử cũ ở Da chan/06_render/thu_flow_v001 không dùng để đánh giá được. File da_chan_ga_vit_thu_v001_raw.mp4 thực ra là một ảnh bìa JPEG 288×512 (35.792 byte, 1 khung). Theo nhật ký phiên 23/11, lần đó sửa thẳng video chuột trên Flow (Omni 1.2 Flash, Ingredients, 11s, tốn 36 credit) và Flow đã render xong bản 720×1280 dài 10,96s. Lúc tải về thì lấy nhầm ảnh bìa, sau đó người dùng ngắt. Vì vậy chưa biết điệu nhảy có giữ được không. Video vẫn còn trong project Flow 25ddc680… và tải về được, không tốn credit. Ảnh bìa cho thấy bối cảnh giữ y như gốc. Vịt đúng mắt hạt cườm nhưng lông trắng mịn hơn sheet; mỏ Gà vàng cam hơn sheet; hai con giữ đúng cỡ hai con chuột.\n\nClip mới thực chất là một cú máy liền từ 0,00 đến 10,17s (f0–f305). Ba chỗ scdet báo đổi cảnh chỉ là phóng to số khoảng ×2 của chính cú máy đó: Z1 3,57–4,00 (f107–f120), Z2 4,80–5,67 (f144–f170), Z3 8,27–9,23 (f248–f277). Mấu chốt của clip là cú đá văng tô mì: anh áo xám đá trúng tô của anh ba lỗ ở 2,27s (f68), tô văng lên, mì vắt ở miệng anh ba lỗ từ 2,40s (f72), rồi anh áo xám quỳ lạy. Whisper chỉ nghe ra \"Music\", tức là không có lời nói, nên không phải khớp miệng.\n\nĐề xuất (phương án A): chỉ dựng cảnh rộng, chia 3 đoạn bằng Omni 1.2 Flash chế độ Frames, 9:16, 720p, x1: G1 0–3,57 (dựng 4s, có cả khung đầu lẫn khung cuối, vì Bò chưa có mặt trong khung đầu), G2 3,57–5,70 (dựng 3s), G3 5,70–10,20 (dựng 5s). Mối nối đặt đúng chỗ phóng to nên bị che. Phần phóng to và tiếng gốc làm bằng ffmpeg trên máy. Ước tính 36–48 credit, cộng dự phòng thì khoảng 50–70 credit, mất 2–2,5 giờ. Phương án B (sửa video gốc như lần cũ, khoảng 33–36 credit) giữ được nhịp nhưng rủi ro cao: clip có người thật nên dễ bị từ chối; hộp quyền dùng video thì người dùng phải tự quyết; cỡ nhân vật sẽ ra cỡ người, Vịt cao gần bằng Bò. KIE để dự phòng, phải báo giá trước khi dùng.",
+  "bang": [
+   {
+    "moc": "Cấu trúc gốc 0,00–10,17s (f0–f305)",
+    "noi_dung": "Một cú máy cầm tay liền. Ba chỗ scdet báo đổi cảnh là phóng to số khoảng ×2 của chính cú máy đó. Tôi đã kiểm: cắt ×2 khung rộng đứng ngay trước thì trùng khung cận ngay sau. Z1 3,57–4,00 (f107–f120), Z2 4,80–5,67 (f144–f170), Z3 8,27–9,23 (f248–f277). Từ 10,20s (f306) là outro TikTok, bỏ. Vì vậy chỉ cần dựng cảnh RỘNG liên tục dài 10,20s rồi tự phóng to trên máy, không phải dựng riêng các cảnh cận. Vai đề xuất (chờ người dùng chốt): Bò = anh ba lỗ, Gà = anh áo xám, Vịt = chị áo đen (giữ Gà trái, Vịt phải như tập Da chan cũ)."
+   },
+   {
+    "moc": "G1 · 0,00–3,57 (f0–f106) · dựng 4s, dùng 3,57s",
+    "noi_dung": "Hành động: Gà và Vịt đá chân về phía máy từ 0 đến khoảng 2,0s. Bò bưng tô mì đi vào từ tiền cảnh trái (tô lộ ra ở f64, 2,13s). Gà đá trúng tô ở f68 (2,27s). Tô văng lên góc trên phải trong f70–f76 (2,33–2,53s). Mì vắt ở mõm Bò từ f72 (2,40s). Gà đáp đất rồi đứng sững, Vịt đứng sau bên phải, máy lia trái theo Bò. Khung: Start là NB-A, tạo bằng Nano Banana từ khung gốc f0 (Gà và Vịt đúng chỗ hai người, 0 credit). End là NB-B, từ khung gốc f106 (Bò bên trái có mì ở mõm, Gà trước mặt Bò, Vịt xa bên phải, 0 credit). Bắt buộc có End, vì f0 chưa có Bò; thiếu End thì Omni tự vẽ Bò và dễ lệch sheet. Video: Omni 1.2 Flash, Frames (Start + End), 9:16, 720p, x1, Length 4s. Prompt ghi mốc giây cho từng nhịp và ghi rõ chuyển động liên tục tới khung cuối. Khoảng 12–16 credit. Đây là đoạn khó nhất: tô bay và mì dính mõm."
+   },
+   {
+    "moc": "G2 · 3,57–5,70 (f107–f170) · dựng 3s, dùng 2,13s",
+    "noi_dung": "Gà gào vào mặt Bò từ 3,57 đến 4,00. Gà khuỵu rồi quỳ trong f124–f130 (4,13–4,33s). Chắp tay giơ quá đầu trong f140–f147 (4,67–4,90s). Cúi rạp lạy trong f150–f159 (5,00–5,30s). Ngẩng lên chắp tay trước mặt trong f162–f170 (5,40–5,67s). Bò đứng yên, mặt lạnh, mì vẫn ở mõm. Start là khung cuối của G1, xuất trên máy rồi tải lên bằng base64. Hai mối nối 3,57 và 5,70 trùng cú phóng to Z1 vào và Z2 ra nên bị che. Khoảng 9–12 credit; dựng 3s là mức tối thiểu, phần thừa cắt bỏ."
+   },
+   {
+    "moc": "G3 · 5,70–10,20 (f171–f305) · dựng 5s, dùng 4,5s",
+    "noi_dung": "Gà quỳ lạy liên tục, chắp tay van xin, mặt méo khóc (rõ nhất ở 8,27–9,23). Bò đứng nhìn xuống, chậm rãi húp sợi mì, tay để trước bụng. Vịt đứng xa phía sau bên phải. Đoạn này ít biến động nhất nên dễ nhất. Start là khung cuối của G2. Nếu cần chốt tư thế kết thì đặt thêm End là NB-C, tạo từ khung gốc f305. Khoảng 15–20 credit."
+   },
+   {
+    "moc": "Phóng to Z1/Z2/Z3 (ffmpeg, 0 credit)",
+    "noi_dung": "Trên trục 24 fps: Z1 f86–f96, Z2 f115–f136, Z3 f198–f222. Ô cắt đo trên gốc 576×1024 (cỡ 288×512): Z1 (92,176), Z2 (92,200), Z3 khoảng (80,183); trên khung 720×1280 là ô 360×640. Vị trí ô phải đo lại theo chỗ Bò và Gà đứng trong bản dựng. Rủi ro: phóng ×2 từ 720p chỉ còn 360×640 điểm ảnh thật nên hình mềm. Cách xử lý: phóng bằng lanczos kèm unsharp nhẹ, hoặc hạ xuống ×1,6–1,8 (lệch nhẹ so với khung gốc)."
+   },
+   {
+    "moc": "Ghép và tiếng gốc (ffmpeg, 0 credit)",
+    "noi_dung": "Nối G1 (86 khung, f0–f85 @24) + G2 (51 khung) + G3 (108 khung) = 245 khung @24 = 10,21s, xuất 720×1280 24 fps. Tiếng: tách thẳng 0–10,20s từ clip gốc (-vn, pcm_s16le), không xử lý gì, chỉ fade-out 30–50 ms ở cuối để khỏi bị tiếng tách. Giữ mức −15,1 LUFS, peak 0,0 dBFS; nếu muốn đặt limiter −1 dBTP thì hỏi người dùng. Lưu vào Halo_Cub/Da chan/06_render/ban_nhap_bo_ga_vit_v001/ kèm ghi_chu.md, ffprobe và bảng kiểm 12 khung."
+   },
+   {
+    "moc": "PA B · sửa video gốc, dùng làm tham chiếu chuyển động",
+    "noi_dung": "Làm như lần thử cũ: vào trang sửa video của Flow, Omni 1.2 Flash, Ingredients + video, 9:16, 720p, độ dài theo video. Lần cũ đo được 11s = 36 credit, nên clip 10,2s này khoảng 33–36 credit. Ưu điểm: giữ y nhịp, đường máy và các cú phóng to. Rủi ro: (1) Video có 3 người thật, Flow có thể từ chối (ngày 23/11 đã từ chối video có người nói và hoàn credit). Nếu bị từ chối thì dừng, không lách bằng cách làm mờ mặt, cắt hay bỏ tiếng. (2) Hộp 'Rights to use this video': clip này của @longendaxue, người dùng phải tự quyết; lần cũ còn xóa watermark bằng delogo, việc này cũng thuộc câu hỏi quyền. (3) Chế độ sửa giữ cỡ và dáng của vật bị thay, nên Bò, Gà, Vịt sẽ ra cỡ người, chân dài; Vịt cao gần bằng Bò, sai luật Vịt ≈ 1/2 Bò. (4) Nét có thể lệch sheet (xem lần thử cũ)."
+   },
+   {
+    "moc": "PA C · phông xanh + nền trống",
+    "noi_dung": "Không khuyên dùng cho clip này. Ba nhân vật chạm nhau (đá tô, quỳ sát chân) và máy cầm tay có lia, nên tách ghép khó và mất chuyển động máy. Tốn thêm khoảng 36–48 credit. Chỉ cân nhắc nếu người dùng đòi tỉ lệ thật với bối cảnh."
+   },
+   {
+    "moc": "KIE dự phòng",
+    "noi_dung": "Dùng khi Flow từ chối, hoặc khi động tác vẫn lệch nhiều sau 2 lần làm lại. Hai loại model có thể dùng: tạo video từ ảnh có khung đầu và khung cuối, hoặc model nhận video tham chiếu chuyển động. Ngày 23/11 đã liệt kê Seedance 2.x, Kling Omni, Wan, Gemini Omni; danh mục chưa kiểm lại. Chưa tra giá, phải báo giá trước khi chạy. Số dư KIE đọc ngày 23/11 là 346,64 credit (số cũ). Video tham chiếu có người thật cũng có thể bị KIE lọc."
+   },
+   {
+    "moc": "Credit Flow ước tính",
+    "noi_dung": "PA A chia 3 đoạn: 4+3+5 = 12s × 3–4 credit/s = 36–48 credit. Khung đầu và khung cuối làm bằng Nano Banana, 0 credit. Cộng dự phòng làm lại 30–50% thì khoảng 50–70 credit. Nếu chia 2 đoạn 5+6s thì 33–44, cộng dự phòng 45–66, nhưng mỗi lần làm lại tốn hơn và kém kiểm soát hơn. PA B: 33–36, cộng dự phòng 45–54; bị từ chối thì được hoàn. Nếu thử B trước rồi chuyển sang A, mức trần khoảng 36 + 70 ≈ 106 credit."
+   },
+   {
+    "moc": "Thời gian ước tính",
+    "noi_dung": "PA A: chuẩn bị (khung nền f0/f106/f305, ô cắt từ sheet, prompt) 20–30 phút. Tạo NB-A và NB-B (tải lên bằng base64, 1–3 lần, tự soát) 30–40 phút. Dựng G1 → G2 → G3 nối tiếp 40–50 phút (mỗi đoạn render 2–4 phút, cộng tải về và soát khoảng 10 phút). Ghép, phóng to, tiếng, kiểm khoảng 30 phút. Tổng bản v001 khoảng 2–2,5 giờ; mỗi lần làm lại một đoạn thêm 15–20 phút. PA B khoảng 45–75 phút nếu Flow nhận. Lưu ý: tải file từ Flow về giờ phải để người dùng tự chọn thư mục lưu ở mỗi lần tải."
+   },
+   {
+    "moc": "Lần thử cũ Da chan thu_flow_v001 (23/11)",
+    "noi_dung": "Cách làm: sửa video chuột (đã delogo và bỏ tiếng) với 3 ảnh sheet, Omni 1.2 Flash Ingredients, 9:16, 720p, 11s, 36 credit. Flow nhận lệnh và render ra bản 720×1280, 10,96s. File trong thư mục chỉ là ảnh bìa JPEG 288×512, nên không đánh giá được điệu nhảy. Trên ảnh bìa, bối cảnh y như gốc và hai con đứng đúng chỗ, đúng cỡ hai con chuột. Nét nhân vật lệch nhẹ: lông Vịt trắng mịn hơn sheet, mỏ Gà vàng cam hơn sheet. Video thật vẫn còn trong project Flow 25ddc680-0d98-4999-9a72-63d8cbd207d0 (23/11 14:11); nên tải về (0 credit) để xem chế độ sửa video giữ điệu nhảy ra sao trước khi chọn PA B."
+   }
+  ],
+  "phat_hien": [
+   {
+    "tieu_de": "Lần thử cũ chỉ lưu được ảnh bìa, không có video",
+    "chi_tiet": "File da_chan_ga_vit_thu_v001_raw.mp4 thực ra là ảnh JPEG 288×512, chỉ có một khung. Nhật ký phiên 1d191ef4 (23/11) cho thấy: lần đó sửa video trên Flow bằng Omni 1.2 Flash, chế độ Ingredients, với video chuột đã delogo và bỏ tiếng cộng 3 ảnh sheet, 9:16, 720p, 'Length based on ingredient · 11s', 'Generating will use 36 credits'. Flow nhận lệnh và render ra bản 720×1280, 10,959819s. Lệnh tải lấy nhầm ảnh bìa (kiểu image/jpeg, 35.792 byte). Lần sau fetch được video 3.176.470 byte nhưng bước POST về 127.0.0.1 bị chặn, rồi người dùng ngắt. Vì vậy không đánh giá được điệu nhảy. Video vẫn còn trong project Flow 25ddc680-0d98-4999-9a72-63d8cbd207d0.",
+    "bang_chung": "ffprobe: format jpeg_pipe, codec mjpeg 288x512, size 35792; od: FF D8 FF E0 ... 'JFIF'; framemd5 chỉ có 1 khung. Nhật ký C:/Users/PC/.claude/projects/E--MikeVee-Freelancer-Hoat-hinh-AI-Mam-studio/1d191ef4-c58b-4677-8e6e-191768e406e8.jsonl, các dòng 1153, 1196, 1207, 1334, 1343, 1386, 1389."
+   },
+   {
+    "tieu_de": "Ảnh bìa lần cũ: bối cảnh giữ y gốc, nét nhân vật lệch nhẹ, cỡ theo vật bị thay",
+    "chi_tiet": "Thùng rác xanh, rác, tường và vị trí hai con đều trùng khung gốc t=0. Vịt: tóc bát úp xanh than đúng; mắt hạt cườm đen, không lòng trắng, đúng luật; nhưng lông trắng mịn, ít xù hơn màu kem xù của sheet. Gà: mặt đỏ, mí sụp, mào, cổ cam, ngực đen, đuôi xanh, chân đỏ đều đúng; nhưng mỏ vàng cam đậm, trong khi sheet là mỏ kem, và nét hoạt hình cứng hơn. Hai con đứng đúng chỗ và đúng cỡ hai con chuột, cho thấy chế độ sửa video giữ cỡ và dáng của vật bị thay. Áp vào clip mới, nhân vật sẽ ra cỡ người.",
+    "bang_chung": "Tôi tự xem: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_v001_thuc_ra_la_jpeg.jpg và thu_v001_mat_vit.jpg, so với charactor-refs/chot_2_vit_lon.jpg, chot_4_ga.jpg và thu_flow_v001/dau_vao/khung_dau_goc_t0.00s.jpg."
+   },
+   {
+    "tieu_de": "Clip mới là một cú máy liền cộng 3 lần phóng to số khoảng ×2",
+    "chi_tiet": "Cắt ×2 khung rộng ngay trước mỗi mốc scdet thì trùng khung cận ngay sau: người, tòa nhà, hàng cọ, gạch đều khớp. Ô cắt trên 576×1024 là f106→f107 (92,176), f143→f144 (92,200), f247→f248 khoảng (80,183). Hành động liên tục qua các mốc (4,00 cận và 4,03 rộng cùng tư thế; 5,67 và 5,70 cũng vậy). Vì vậy chỉ cần dựng cảnh rộng rồi phóng to trên máy, và đặt mối nối giữa các đoạn dựng đúng vào cú phóng to để che.",
+    "bang_chung": "Tôi tự xem: evidence/KEHOACH/thu_zoom_x2_so_sanh.jpg, thu_zoom_z3.jpg, cat_canh_truoc_sau.jpg (khung trước và sau 3,57 · 4,03 · 4,80 · 5,70 · 8,27 · 9,27 · 10,20)."
+   },
+   {
+    "tieu_de": "Mấu chốt hài là cú đá văng tô mì",
+    "chi_tiet": "Anh ba lỗ bưng tô mì đi vào từ bên trái (tô lộ ra ở f64, 2,13s). Anh áo xám đá trúng tô ở f68 (2,27s). Tô văng lên góc trên phải trong f70–f76 (2,33–2,53s). Mì vắt ở miệng anh ba lỗ từ f72 (2,40s) và vẫn còn về sau (f150, 5,00s, vẫn thấy sợi mì ở miệng). Sau đó anh áo xám quỳ lạy. Prompt và khung End của G1 phải có tô mì, cú đá trúng tô và sợi mì ở mõm Bò. Đây là chỗ AI dễ hỏng nhất, nên dự phòng làm lại G1 nhiều nhất.",
+    "bang_chung": "Tôi tự xem: evidence/KEHOACH/bat_mi_f64-f78.jpg, toc_bo_f150.jpg, nhip_chinh_f60-f170.jpg."
+   },
+   {
+    "tieu_de": "Bò không có trong khung đầu, nên G1 phải có khung cuối",
+    "chi_tiet": "Khung f0 chỉ có anh áo xám và chị; anh ba lỗ vào khung khoảng 2,1s. Nếu Frames chỉ có Start, Omni phải tự vẽ Bò từ chữ và dễ lệch sheet. Giải pháp: đặt End là NB-B, tạo từ khung f106 có đủ 3 con. Lỗi 'đứng im cuối clip' trong ghi chú xảy ra khi End trùng Start; ở đây End khác Start, nhưng prompt vẫn phải ghi chuyển động liên tục tới khung cuối.",
+    "bang_chung": "Bảng 4 hình/giây toan_bo_4fps.jpg (0,00–2,00 không có anh ba lỗ); bat_mi_f64-f78.jpg (tô lộ ra ở f64). Ghi chú bộ nhớ feedback-google-flow-trinh-duyet-app.md, mục khung cuối."
+   },
+   {
+    "tieu_de": "Không có lời nói, không cần khớp miệng",
+    "chi_tiet": "Whisper (tự nhận ngôn ngữ) chạy trên 0–11,3s chỉ ra một dòng 'Music'. Chỉ có cử động miệng trên hình: Gà gào ở 3,57–4,00, khóc van ở 8,27–9,23, và Bò húp mì. Tiếng gốc ghép thẳng vào, không phải dò độ trễ miệng. Chi tiết về nhạc và nhịp do góc AM/NHIP kiểm.",
+    "bang_chung": "evidence/KEHOACH/whisper_auto.srt: '00:00:00,000 --> 00:00:11,300 Music'."
+   },
+   {
+    "tieu_de": "Cách chia 6 đoạn theo cú máy không hợp",
+    "chi_tiet": "Chia 0–2,2 / 2,2–3,5 / 3,5–5,7 / 5,7–8,2 / 8,2–9,3 / 9,3–10,2 thì có 3 đoạn ngắn hơn mức tối thiểu 3s của Omni, phải trả tiền cho phần thừa. Mối nối 2,2s rơi giữa cú đá tô, không có cú cắt nào che. Dựng riêng cảnh cận cũng thừa, vì cận chỉ là phóng to số. Đề xuất 3 đoạn 4+3+5s, nối ở 3,57 và 5,70 (đều trùng cú phóng to), tổng 12s dựng cho 10,2s dùng.",
+    "bang_chung": "Thanh Length của Omni Frames chạy 0…12, tương ứng 3…15s (SKILL.md, bước 3). Các mốc phóng to đã nêu ở phát hiện 3, mốc đá tô ở phát hiện 4."
+   },
+   {
+    "tieu_de": "PA B (sửa video gốc) rủi ro cao với clip này",
+    "chi_tiet": "Ưu điểm: giữ y nhịp và đường máy; giá khoảng 33–36 credit. Rủi ro: (1) video có 3 người thật, Flow có thể từ chối (ngày 23/11 đã từ chối video có người nói và hoàn credit); bị từ chối thì dừng, theo luật skill không được lách. (2) Hộp 'Rights to use this video': clip của @longendaxue, người dùng phải tự quyết; lần cũ còn xóa watermark bằng delogo, cũng là câu hỏi quyền. (3) Chế độ sửa giữ cỡ và dáng người, nên Vịt sẽ to gần bằng Bò, trái luật Vịt ≈ 1/2 Bò, và nhân vật ra chân dài, khó giữ dáng thú bông của series.",
+    "bang_chung": "SKILL.md, mục Luật cứng (từ chối video có tiếng nói, không lách, hỏi trước hộp Rights). Nhật ký 1d191ef4, dòng 1091 (hộp Rights) và 1153 (36 credit). Ảnh bìa thu_v001: nhân vật giữ cỡ hai con chuột."
+   }
+  ],
+  "cau_hoi_cho_nguoi_dung": [
+   "Vai: Bò = anh ba lỗ (bưng tô mì, bị đá văng tô, mì vắt ở mõm, đứng húp), Gà = anh áo xám (đá văng tô rồi quỳ lạy), Vịt = chị áo đen (đá chân đầu clip rồi đứng xa). Giữ Gà trái, Vịt phải như tập Da chan cũ. Bạn đồng ý không?",
+   "Tỉ lệ chiều cao: Vịt khoảng 1/2 Bò; còn Gà bao nhiêu? Tôi đề xuất khoảng 0,75 Bò để cú đá với tới tô mì ngang ngực Bò.",
+   "Chọn cách dựng: A (Frames 3 đoạn, khoảng 50–70 credit kể cả dự phòng, không phải tải video người thật lên) hay thử B trước (sửa thẳng video gốc, khoảng 33–36 credit, có thể bị từ chối, và bạn phải tự xác nhận quyền dùng video của @longendaxue)?",
+   "Có muốn tôi tải về video của lần thử cũ Da chan v001 (720×1280, 10,96s, còn trong project Flow 25ddc680…, 0 credit) để xem chế độ sửa video giữ điệu nhảy ra sao trước khi chọn không?",
+   "Bối cảnh giữ lối đi lát gạch trong công viên khu chung cư, nắng gắt như gốc chứ?",
+   "Giữ đạo cụ tô mì và sợi mì vắt ở mõm Bò như gốc không?",
+   "Gà gốc gào và khóc van xin. Cho phép đổi biểu cảm Gà (há mỏ, mặt méo, mắt rưng) nhưng vẫn giữ mí sụp và nét theo sheet chứ?",
+   "Thành phẩm 9:16, 720×1280, 24 fps, dài 10,20s, bỏ outro TikTok, tiếng cắt ở 10,20s và giữ nguyên mức −15,1 LUFS. Có gắn outro Halo Club phía sau không?",
+   "Ba lần phóng to ×2 cắt từ 720p sẽ hơi mềm. Chấp nhận như vậy, hay hạ xuống ×1,6–1,8?",
+   "Tải video từ Flow về giờ phải để bạn tự chọn thư mục lưu ở mỗi lần tải. Lúc dựng bạn có ngồi máy để bấm lưu không?"
+  ],
+  "file_tao_ra": [
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_v001_thuc_ra_la_jpeg.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_v001_x3.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_v001_mat_vit.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/cat_canh_truoc_sau.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_zoom_f106_f107.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_zoom_x2_so_sanh.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/thu_zoom_z3.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/nhip_chinh_f60-f170.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/bat_mi_f64-f78.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/toc_bo_f150.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/KEHOACH/whisper_auto.srt"
+  ]
+ },
+ {
+  "ma_goc": "VAI",
+  "tom_tat": "Phải sửa nhận định sơ bộ: anh áo ba lỗ (B) không đá ai. B đi vào từ mép trái lúc 2,07s (f62), tay trái bưng tô giấy kraft đựng gỏi. Cú đá chân phải của anh áo xám (A) trúng tô lúc 2,23–2,27s (f67–f68), tô bay lên rồi văng ra góc trên bên phải khung (f69–f75). Từ 2,33s (f70) tới hết, B đứng im mặt lạnh, sợi gỏi vàng cam thòng ở miệng, hai tay rỗng nhưng vẫn giữ tư thế bưng tô. A khóc la, quỳ, chắp tay lạy. Chị áo đen (C) đá về máy lúc đầu clip, sau đó đứng xa phía sau cười che miệng.\nChiều cao đo bằng đường chân trời trên 6 khung: B : A : C ≈ 1,10 : 1 : 0,84, sai số 5–8%. Ống kính góc rộng có thể kéo B cao thêm khoảng 5%. A quỳ cao 0,50–0,61 lần A đứng.\nGhép vai chính: B → Bò Bía (cao nhất, mặt lạnh mí nặng, nhai), A → Gà (vai đá rồi quỳ lạy, cần diễn bằng mặt), C → Vịt Lộn (thấp nhất, phần lớn thời gian ở xa nên mắt Vịt ít bị soi). Cách này giữ đúng thứ tự cao thấp và giữ vị trí Gà trái / Vịt phải như tập Da chan cũ. Phương án phụ: A → Vịt, C → Gà, điểm yếu ghi ở phần phát hiện.\nCỡ đề xuất (tạm): Bò 1,5 m, Gà khoảng 1,15 m tính cả mào, Vịt khoảng 0,75 m. Rủi ro lớn nhất: máy cao khoảng 1,48 m nên chân Vịt cao 0,75 m không với tới ống kính ở cú đá 0,87–1,17s.",
+  "bang": [
+   {
+    "moc": "0,00–0,83s (f0–f25)",
+    "noi_dung": "A (trái) và C (phải) đi tới máy theo trend đá chân: phồng má, mặt hầm hố, tay nắm đánh nhịp. → Gà trái, Vịt phải: dáng hầm hố, mỏ ngậm, Gà ưỡn ngực. Vịt cau mặt bằng lông tơ giữa trán (ô biểu cảm đã khóa), mắt hạt cườm giữ nguyên."
+   },
+   {
+    "moc": "0,87–1,20s (f26–f36)",
+    "noi_dung": "C đá thẳng chân về ống kính, đế giày che giữa khung (rõ nhất f27–f33). → Vịt đá, lòng bàn chân màng màu cam hướng vào ống kính. Rủi ro: máy cao khoảng 1,48 m, Vịt cao 0,75 m nên chân không tới."
+   },
+   {
+    "moc": "1,30–1,90s (f39–f57)",
+    "noi_dung": "C hất tóc quay đi (1,40s, f42) rồi lùi về sau. A tiếp tục bước tới. → Vịt hất đầu quay đi (tóc bát úp lắc theo). Gà tiến tới."
+   },
+   {
+    "moc": "1,93–2,20s (f58–f66)",
+    "noi_dung": "A lao tới, giơ tay phải, há miệng hét. → Gà giơ cánh phải, há mỏ hét, mí vẫn sụp."
+   },
+   {
+    "moc": "2,07–2,23s (f62–f67)",
+    "noi_dung": "B đi vào từ mép trái, tay trái đỡ tô kraft gỏi từ dưới đáy, đang ăn. → Bò Bía bước vào, móng trái ngửa đỡ tô, mắt lờ đờ, mõm đang nhai."
+   },
+   {
+    "moc": "2,23–2,50s (f67–f75)",
+    "noi_dung": "Đế dép chân phải của A đá trúng đáy tô (f67–f68). Tô bay lên, văng ra góc trên phải, gỏi rơi vãi (f69–f75). B không phản ứng, sợi gỏi thòng ở miệng từ f70. → Gà đá cao bằng bàn chân đỏ cam 3 ngón, trúng tô trên móng Bò. Bò đứng im."
+   },
+   {
+    "moc": "2,33–3,50s (f70–f105)",
+    "noi_dung": "A vẫn nhảy, hai tay giơ cao, chưa biết gì. Từ 3,30s (f99) A chậm lại, nhìn B. C nhảy ở xa. B đứng như tượng: tay trái ngửa ngang bụng, tay phải chụm (không thấy đũa). → Gà giơ hai cánh nhảy, rồi khựng lại. Bò giữ móng trái ngửa, móng phải giơ ngang ngực."
+   },
+   {
+    "moc": "3,60–4,03s (f108–f121, cảnh cận)",
+    "noi_dung": "A đứng sát B, khom người, mặt chuyển từ sợ sang khóc la, há to miệng (f117–f120). B nhìn xuống, mặt lạnh. → Gà khom, há mỏ khóc la. Bò mắt lờ đờ, sợi gỏi ở mõm."
+   },
+   {
+    "moc": "4,07–4,90s (f122–f147)",
+    "noi_dung": "A khuỵu xuống quỳ hai gối (f122–f126). Quỳ thẳng lưng, ngửa mặt van xin (f126–f138). Chắp tay giơ cao qua đầu (f141–f147). → Gà quỳ hai gối, cẳng chân áp đất, ngửa mặt há mỏ, rồi chắp hai đầu cánh giơ qua đầu."
+   },
+   {
+    "moc": "5,00–5,60s (f150–f168, cận)",
+    "noi_dung": "A chắp tay trước mặt, cúi đầu (f150). Lạy rạp, hai tay chống đất (f153–f159). Ngẩng lên chắp tay, khóc la (f162–f168). B mắt nhìn xuống, sợi gỏi thòng rõ. → Gà lạy rạp, đầu cánh chống gạch, mào chúc xuống. Bò nhìn xuống."
+   },
+   {
+    "moc": "5,73–8,13s (f172–f244, toàn)",
+    "noi_dung": "A lạy qua đầu (f172–f176), lạy rạp (f180–f188), rồi ngồi lên gót, chắp tay xoa xoa, ngửa mặt khóc (f192–f244). B xoay dần người sang phải khung, về phía A (khoảng f184–f216, chưa đo kỹ), tay vẫn giữ nguyên tư thế. C ở xa cười, tay che miệng (f175–f244). → Vịt lấy cánh che mỏ, người rung, mắt hạt cườm không nhắm."
+   },
+   {
+    "moc": "8,27–9,23s (f248–f277, cận)",
+    "noi_dung": "B quay nghiêng, nhìn sang phải khung, sợi gỏi ở miệng, tay trái ngửa mở. A quỳ ngồi lên gót, chắp tay xoa, khóc ngửa mặt nhìn B. Không thấy C. → Bò nhìn nghiêng, móng trái ngửa. Gà chắp cánh xoa, mắt nhắm chặt khóc."
+   },
+   {
+    "moc": "9,27–10,20s (f278–f305, toàn)",
+    "noi_dung": "A cúi lạy (khoảng f288–f292), ngẩng lên khóc (f296–f305). B đứng im. Không thấy C. 10,20s (f306) vào outro TikTok."
+   }
+  ],
+  "phat_hien": [
+   {
+    "tieu_de": "Sửa câu chuyện: A đá bay tô gỏi của B, B không đá ai",
+    "chi_tiet": "B đi vào từ mép trái lúc 2,07–2,23s (f62–f67), tay trái đỡ tô kraft. Đế dép chân phải của A đá trúng tô lúc 2,23–2,27s (f67–f68). Tô bay ra góc trên phải trong f69–f75. Từ f70, B có sợi gỏi thòng ở miệng. Sau đó A nhận ra (khoảng 3,30s), sợ hãi rồi quỳ lạy xin tha. Cái hài nằm ở chỗ B mặt lạnh, đứng như tượng, còn A van xin quá lố. Mô tả sơ bộ 'anh áo ba lỗ lao vào đá khoảng 2,25s' là sai.",
+    "bang_chung": "Đã tự xem từng khung: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/seq_kick_1.80-2.70.jpg (f54–f80) và C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_to_bay_f62-70.jpg"
+   },
+   {
+    "tieu_de": "Chiều cao tương đối của 3 người (đo pixel)",
+    "chi_tiet": "Cách đo: chiều cao ÷ độ cao máy = (y chân − y đầu) ÷ (y chân − y chân trời). Chân trời lấy ở điểm tụ của lối gạch: y khoảng 300 ở f0, 320 ở f48, 350 ở f90/f105/f135/f210.\n- B: 1,265 (f90), 1,275 (f105), 1,26 (f135), 1,23 (f210), tức khoảng 1,26 lần độ cao máy, tính cả tóc dựng khoảng 2,5%.\n- A đứng thẳng: 1,14–1,16 (f48). Ở f0 (1,09) và f105 (1,11) A đang khom.\n- C: 0,97 (f90), 0,97 (f105), 0,99 (f135), 0,99 (f210), 0,96 (f48).\n- Tỉ lệ: B : A : C ≈ 1,10 : 1 : 0,84. Kiểm chéo bằng f0, nơi A và C đứng gần cùng độ sâu: đo ra 0,76, C đang khom, hiệu chỉnh lên khoảng 0,84.\n- A quỳ thẳng lưng: 0,61 A (f135). A ngồi lên gót: 0,50 A (f210).\n- Nếu A = 1,70 m: máy cao khoảng 1,48 m, B khoảng 1,85 m tính tóc (khoảng 1,80 m không tính), C khoảng 1,43 m.\n- Chưa chắc: ống kính góc rộng kéo dài vật ở mép, B đứng mép trái nên có thể bị đo cao thêm khoảng 5%. Gạch ở chân B (f105, y 740–790) đo được 46–51 × 24 px. Nếu gạch 20×10 cm thì ra khoảng 240 px/m, lệch khoảng 11% so với 270 px/m theo cách đo chân trời. Chưa biết cỡ gạch thật.",
+    "bang_chung": "Khung lưới tự đọc: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/grid/ (g000, g048, g090, g105, g135, g210, gach_f105_y700-820.png). Bảng so tỉ lệ: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/ti_le_nguoi_vs_nhan_vat.jpg"
+   },
+   {
+    "tieu_de": "Mô tả 3 người: dáng, trang phục, biểu cảm, vai",
+    "chi_tiet": "- **A:** nam, tầm trung, tóc xoăn ngang tai. Áo thun xám đen rộng in chữ 'DEGREY / cơm tấm come time', quần jean xanh ống loe có viền tua, dép quai. Biểu cảm: phồng má hầm hố (0–1,9s), hét khi đá (2,0–2,2s), sợ rồi khóc la há to miệng, mắt nhắm chặt (3,7s về sau). Vai: người đá chân theo trend, lỡ đá bay đồ ăn, rồi quỳ lạy.\n- **B:** nam, cao nhất, vai to, tóc đen dựng. Áo ba lỗ đen, quần short đen, dép quai ngang đen, vòng tay bạc tay trái, dây chuyền. Biểu cảm: mặt lạnh suốt clip, mí nặng nửa nhắm, nhìn xuống hoặc nhìn ngang, không phản ứng. Vai: nạn nhân và 'đại ca' im lặng.\n- **C:** nữ, thấp nhất, tóc nâu dài. Áo thun đen phối trắng có 3 sọc tay, quần ống rộng trắng, giày kem. Biểu cảm: chu môi phồng má, lườm (0–1,9s); cười che miệng (5,8–8,1s). Vai: bạn diễn trend đá chân, sau làm khán giả nền. Không có mặt từ 8,27s.",
+    "bang_chung": "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/sheet_a.jpg … sheet_d.jpg, seq_0-1.8.jpg, seq_2.7-5.67.jpg, seq_5.7-10.2.jpg, z_C_mat_dau.jpg, z_C_hau_canh.jpg, z_cuoi_9.27-10.2.jpg (cùng thư mục evidence/VAI)"
+   },
+   {
+    "tieu_de": "Đạo cụ: B bưng tô gỏi, sau cú đá tay rỗng nhưng vẫn giữ tư thế",
+    "chi_tiet": "Tô giấy kraft tròn, có rau xanh, ớt đỏ và sợi vàng cam. Món giống bánh tráng trộn hoặc gỏi xoài, chưa chắc. B đỡ tô bằng tay trái từ dưới đáy (f65–f66). Không thấy đũa hay nĩa. Sau cú đá, hai tay rỗng, giữ nguyên tư thế: tay trái ngửa ngang bụng, tay phải chụm ngón như cầm gì đó (f150–f262). Ở 8,27s, tay trái ngửa mở ra. Sợi gỏi vàng cam thòng ở miệng từ f70 đến hết; có nhai hay không thì chưa chắc.\nVới Bò Bía: đặt tô lên móng trái ngửa, giống cách B đỡ từ dưới. Sau cú đá, móng trái giữ ngửa, móng phải giơ ngang ngực. Không thêm đũa vì gốc không thấy. Sợi gỏi giữ đúng màu vàng cam ở mõm hồng tím, không đổi thành cỏ. Đề xuất này ghép rất tự nhiên với con bò đang nhai.",
+    "bang_chung": "Ảnh cắt cận tự xem: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_dao_cu.jpg (tô f66, miệng f150/f165/f262) và z_tay_B.jpg (tay rỗng ở f150, f165, f248)"
+   },
+   {
+    "tieu_de": "Ghép vai chính: B → Bò Bía, A → Gà, C → Vịt Lộn",
+    "chi_tiet": "- **Thứ tự cao thấp khớp:** B > A > C tương ứng Bò > Gà > Vịt.\n- **Bò Bía cho B:** mắt lờ đờ mí nặng của Bò chính là mặt lạnh nửa nhắm của B. Bò đứng im nhai với sợi gỏi thòng mõm rất hợp.\n- **Gà cho A:** A là vai diễn nhiều nhất (đá cao, hét, khóc, quỳ, lạy rạp). Gà có chân dài để đá cao, mặt da đỏ, mỏ há được. Mí sụp có thể nhắm chặt khi khóc mà không phá nét.\n- **Vịt cho C:** C thấp nhất. Từ 2,3s C chỉ ở xa, và từ 8,27s không có mặt, nên mắt hạt cườm của Vịt ít bị soi cận. Đoạn khó nhất của Vịt chỉ là trung cảnh 0–1,9s.\n- **Nhất quán tập trước:** đầu clip A đứng trái, C đứng phải, giống tập Da chan cũ (Gà trái, Vịt phải).",
+    "bang_chung": "Ảnh ghép người và nhân vật, đã tự xem: C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/so_sanh_nguoi_nhan_vat.jpg. Báo cáo cũ (mục 3) ghi Gà trái / Vịt phải: E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Da chan/00_nghien_cuu/bao_cao_clip_goc.md"
+   },
+   {
+    "tieu_de": "Phương án phụ: B → Bò, A → Vịt, C → Gà (không khuyên dùng)",
+    "chi_tiet": "Ưu điểm: Vịt nhỏ tròn quỳ lạy trước Bò to nhất là tương phản cỡ mạnh nhất. Gà khi đó chỉ ở nền nên ít rủi ro nét Gà.\nNhược điểm:\n- A có 3 đoạn cận cần diễn khóc bằng mắt (3,60–4,03, 5,00–5,60, 8,27–9,23s). Vịt không được nhắm, nheo hay có mí, nên chỉ còn há mỏ, và Flow rất dễ vẽ mắt người.\n- Vịt chân ngắn phải đá cao tới móng Bò.\n- Đảo thứ tự cao thấp (A cao hơn C nhưng Vịt thấp hơn Gà).\n- Lệch vị trí Gà trái / Vịt phải của tập trước.",
+    "bang_chung": "Cùng các bảng khung ở trên (seq_2.7-5.67.jpg, sheet_d.jpg) và khóa mắt Vịt trong bộ nhớ feedback-anh-nhom-giu-nguyen-nhan-vat.md"
+   },
+   {
+    "tieu_de": "Chi tiết nhận diện phải giữ (đã xem sheet chốt)",
+    "chi_tiet": "- **Bò Bía** (bo_ref_01_4_goc.jpg): lông xù trắng kem đốm đen. Mặt trắng kem, đỉnh đầu xám đen có chỏm lông giữa hai sừng, mảng xám bao quanh hai mắt chạy xuống má, sọc trắng giữa trán xuống mõm. Mõm hồng tím, mắt lờ đờ mí nặng. Sừng kem ngắn cong, tai ngoài xám trong hồng. Vòng cổ da nâu có chuông đồng. Bầu vú hồng lớn 4 núm. Móng tay chân tròn màu đen xám, không ngón. Đuôi có chùm đen. Đốm đen to không đối xứng: nhìn chính diện có mảng lớn ở hông, bụng bên trái người xem, mảng ở ngực bên phải người xem, đốm ở bắp tay và cẳng chân. Sau lưng có mảng lớn giữa lưng.\n- **Gà** (chot_4_ga.jpg): mặt da đỏ, mào đỏ sần, mí trên sụp nặng có quầng đỏ, mỏ vàng kem. Cổ lông cam đồng, vai và cánh nâu đỏ, ngực và thân đen. Đuôi cong xanh đen ánh. Chân đỏ cam, 3 ngón trước.\n- **Vịt Lộn** (chot_2_vit_lon.jpg): lông tơ kem, tóc bát úp đen ánh xanh có mái. Mắt hạt cườm đen đặc, tròn, một chấm sáng; không lòng trắng, không mí, không lông mày. Mỏ cam dẹt. Cánh cụt hai bên, đuôi chỏm lông, chân cam có màng.",
+    "bang_chung": "Đã tự xem: E:/MikeVee/Freelancer/Hoat hinh AI/Mam Studio/Halo Club/charactor-refs/bo_ref_01_4_goc.jpg (ảnh phóng mặt trước: evidence/VAI/tmp/bo_front_zoom.png), chot_4_ga.jpg, chot_2_vit_lon.jpg. Sheet biểu cảm: E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Rau_cau/02_nhan_vat/bieu_cam/bo_bia_bieu_cam_sheet_v2.jpg và E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/Da chan/06_render/thu_flow_v001/dau_vao/vit_bieu_cam_sheet.jpg"
+   },
+   {
+    "tieu_de": "Thư viện tư thế và biểu cảm: Bò Bía (vai B)",
+    "chi_tiet": "1. Bước vào từ trái khung, móng trái ngửa đỡ tô, mõm nhai, mắt lờ đờ (2,07–2,23s).\n2. Bị đá bay tô vẫn bất động, sợi gỏi vàng cam thòng ở mõm (2,27s về sau).\n3. Đứng như tượng: móng trái ngửa ngang bụng, móng phải giơ ngang ngực, nhìn xuống (3,6–5,6s). Thú bông không có ngón nên không chụm được; giơ móng hơi nghiêng là đủ.\n4. Xoay chậm sang phải khung, về phía Gà (khoảng 6,1–7,2s).\n5. Quay nghiêng nhìn sang phải, móng trái ngửa mở (8,27–9,23s).\nBiểu cảm duy nhất là mặt lạnh mí nặng, ô B00 của sheet biểu cảm. Không mở to mắt: lần sửa mắt mở to ở tập Uong-oi-e là yêu cầu riêng của tập đó.",
+    "bang_chung": "seq_2.7-5.67.jpg, seq_5.7-10.2.jpg, z_tay_B.jpg, sheet_d.jpg trong C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/"
+   },
+   {
+    "tieu_de": "Thư viện tư thế và biểu cảm: Gà (vai A)",
+    "chi_tiet": "1. Đi tới máy, ưỡn ngực, mỏ ngậm (mặt phồng má hầm hố), cánh khép đánh nhịp (0–1,9s).\n2. Lao tới, giơ cánh phải, há mỏ hét (1,93–2,20s).\n3. Đá chân phải cao, lòng bàn chân 3 ngón hướng về phía máy, trúng tô (2,23–2,27s).\n4. Hai cánh giơ cao, co một chân nhảy (2,33–3,30s), rồi khựng lại nhìn Bò.\n5. Khom người, há mỏ khóc la, mắt nhắm chặt nhưng mí vẫn sụp (3,60–4,03s).\n6. Quỳ hai gối, cẳng chân áp đất (4,07–4,20s).\n7. Quỳ thẳng lưng, ngửa mặt van xin.\n8. Chắp hai đầu cánh giơ qua đầu lạy (4,70–4,90s và 5,73–5,87s).\n9. Chắp cánh trước mặt, cúi đầu (5,00s).\n10. Lạy rạp, đầu cánh chống gạch, mào chúc xuống (5,10–5,30s và 6,00–6,27s).\n11. Ngồi lên gót, chắp cánh xoa xoa, ngửa mặt khóc (6,40–8,13s và 8,27–9,23s).\n12. Cúi lạy rồi ngẩng lên khóc (9,27–10,20s).\nGiới hạn: cánh không có ngón, chắp tay thành áp hai đầu cánh. Không thêm nước mắt, vì gốc không thấy nước mắt.",
+    "bang_chung": "seq_0-1.8.jpg, seq_kick_1.80-2.70.jpg, seq_2.7-5.67.jpg, seq_5.7-10.2.jpg, z_cuoi_9.27-10.2.jpg (evidence/VAI)"
+   },
+   {
+    "tieu_de": "Thư viện tư thế và biểu cảm: Vịt Lộn (vai C)",
+    "chi_tiet": "1. Đi tới máy, mỏ ngậm chặt, má lông phồng, cau mày bằng lông tơ giữa trán theo ô dưới giữa của sheet biểu cảm Vịt (0–0,83s).\n2. Đá thẳng chân về ống kính, lòng bàn chân màng cam (0,87–1,20s).\n3. Hất đầu quay đi, tóc bát úp lắc theo, rồi đi lùi về sau (1,30–2,30s).\n4. Ở nền: nhún nhảy, đi qua lại, đứng nhìn (2,3–5,7s).\n5. Cười: một cánh che mỏ, người rung (5,83–8,13s).\nGiới hạn: mắt hạt cườm suốt clip, không chớp, không liếc. Không dùng 2 ô 'cười nhắm mắt' (mắt cong) và ô 'nheo' trong sheet biểu cảm vì trái khóa mắt Vịt. Cánh Vịt ngắn, có thể không với tới mỏ: chỉ giơ cánh sát mỏ, không kéo dài cánh. Vịt vẫn cử động bình thường, không bắt đứng yên.",
+    "bang_chung": "z_C_mat_dau.jpg (f0–f51), z_C_hau_canh.jpg (f100–f244) trong evidence/VAI. Khóa mắt Vịt: C:/Users/PC/.claude/projects/E--MikeVee-Freelancer-Hoat-hinh-AI-Mam-Studio/memory/feedback-anh-nhom-giu-nguyen-nhan-vat.md"
+   },
+   {
+    "tieu_de": "Cỡ thật đề xuất khi đặt vào cảnh này",
+    "chi_tiet": "- **Đề xuất (tạm):** Bò Bía 1,50 m, theo cách đã chốt ở bản v003 tập Uong-oi-e. Gà khoảng 1,15 m tính cả mào, tức khoảng 0,77 Bò: prompt lineup ghi 2/3 Bò, lineup v2 thực tế ra khoảng 4/5. Vịt khoảng 0,75 m (1/2 Bò).\n- **Gà quỳ:** 0,58–0,70 m, tức 0,40–0,47 Bò, gần tỉ lệ A quỳ so với B ở gốc (0,46–0,55).\n- **So với người cao khoảng 1,7 m:** Bò bằng 0,81 cỡ B, Gà 0,68 cỡ A, Vịt 0,52 cỡ C.\n- **Pixel ước tính trên khung gốc 576×1024** (px/m = (y chân − y chân trời) ÷ 1,48):\n  - f105: Bò 405 px (B 505 px), Gà 219 px (A 314 px), Vịt 110 px (C 211 px).\n  - f210: Bò 426 px, Gà quỳ 130 px (A quỳ 162 px), Vịt 101 px.\n  - f0: Gà 291 px (A 410 px), Vịt 188 px.\n- **Phương án khác:** Bò 1,7 m (số tạm của Rau_cau), kéo theo Gà khoảng 1,3 m, Vịt khoảng 0,85–0,9 m.\n- **Lưu ý khung cận:** 3 đoạn cận (3,60–4,03, 5,00–5,60, 8,27–9,23s) đang lấy khung trên mặt B ở độ cao khoảng 1,75 m. Với Bò 1,5 m, phải hạ khung hoặc phóng to lại, nếu không đầu Bò sẽ thấp.\n- **Theo quy trình đã chốt:** Flow tự đặt nhân vật thì thường to quá khổ, nên tách phông xanh rồi ghép theo số này.",
+    "bang_chung": "Số đo lưới ở các khung g000, g105, g135, g210. Quy trình tỉ lệ thật: C:/Users/PC/.claude/skills/thay-nhan-vat-clip-goc/references/quy_trinh_day_du.md (mục 6.3, 12). Chiều cao tạm: E:/MikeVee/Freelancer/Hoat hinh AI/Mam_studio/Halo_Cub/suc-vat-team/02_character_sheet/lineup/lineup.md (dòng 22, 48)"
+   },
+   {
+    "tieu_de": "Rủi ro diễn: chân Vịt không tới ống kính, Gà quỳ sát bầu vú Bò",
+    "chi_tiet": "(a) Ở 0,87–1,20s, đế giày C che giữa khung vì máy cao khoảng 1,48 m và chân C đá tới gần độ cao đó. Vịt cao 0,75 m nên đá hết cỡ cũng chỉ tới khoảng 0,5–0,6 m. Muốn giống gốc phải chọn một trong ba: cho Vịt bật nhảy lên đá (thêm cử động, cần người dùng duyệt), hạ máy cho riêng nhịp này, hoặc chấp nhận chân không che kín khung.\n(b) Cú đá của Gà chỉ cần tới móng Bò cầm tô, khoảng 0,5–0,65 m với Bò 1,5 m: khả thi.\n(c) Ở cảnh cận 8,27–9,23s, mặt Gà quỳ (0,6–0,7 m) ngang khoảng bầu vú Bò (khoảng 0,22–0,59 m tính từ đất). Nên giữ khoảng lệch ngang như gốc (A quỳ chếch phải phía trước B) để khỏi gợi hình khó coi.",
+    "bang_chung": "Đế giày che khung ở f27–f33 trong seq_0-1.8.jpg. Bầu vú Bò nằm ở khoảng y 250–305 trên sheet cao 338 px: E:/MikeVee/Freelancer/Hoat hinh AI/Mam Studio/Halo Club/charactor-refs/bo_ref_01_4_goc.jpg"
+   },
+   {
+    "tieu_de": "Rủi ro nét nhân vật khi làm video AI",
+    "chi_tiet": "- **Vịt:** Flow dễ vẽ mắt người có lòng trắng và mí ở nhịp lườm (0–1,9s) và nhịp cười (5,8–8,1s). Mỗi lệnh phải ghi khóa mắt và 'không chớp, không liếc'. Gắn chot_2_vit_lon.jpg cùng ô biểu cảm trung tính hoặc cau mày lông tơ, không gắn ô mắt cong. Tóc bát úp có thể biến mất hoặc thành mũ khi đá.\n- **Bò:** đốm đen bị xáo hoặc lật trái phải giữa các cảnh; mảng xám quanh mắt bị đổi. Có thể mất bầu vú: tập Uong-oi-e đã gặp khung đầu thiếu bầu vú. Có thể mất chuông hoặc sừng, mí bị mở to, sợi gỏi bị xóa hoặc thành cỏ. Móng có thể mọc ngón người khi cầm tô.\n- **Gà:** khi chắp tay lạy dễ mọc bàn tay người. Mí sụp dễ bị mở to khi hét hay khóc. Mào và mặt đỏ có thể đổi hình. Khi quỳ, AI có thể cho Gà ngồi ụ như gà mái thay vì quỳ hai gối. Đuôi xanh đen có thể đổi màu.\n- **Chung:** cảnh có 3 con cùng lúc dễ lẫn nét giữa các con. Nên gắn từng sheet riêng và ghi rõ ai đứng đâu: đầu clip Gà trái, Vịt phải; Bò vào từ mép trái.",
+    "bang_chung": "Bài học trong C:/Users/PC/.claude/skills/thay-nhan-vat-clip-goc/references/quy_trinh_day_du.md (mục 3 dòng 95, mục 12). Bộ nhớ C:/Users/PC/.claude/projects/E--MikeVee-Freelancer-Hoat-hinh-AI-Mam-Studio/memory/feedback-anh-nhom-giu-nguyen-nhan-vat.md (mắt Vịt bị sai ngày 21 và 23/11)"
+   },
+   {
+    "tieu_de": "Các điểm đổi cỡ cảnh mà scdet báo là đổi cỡ thật",
+    "chi_tiet": "Đã xem khung hai bên mỗi mốc. Cả 6 mốc đều là đổi cỡ cảnh đột ngột, tư thế người liền mạch (giống phóng to cắt trong dựng):\n- 3,57s (f107): toàn sang cận\n- 4,03s (f121): cận sang toàn\n- 4,80s (f144): toàn sang cận\n- 5,70s (f171): cận sang toàn\n- 8,27s (f248): toàn sang cận\n- 9,27s (f278): cận sang toàn\nNhân vật phải liền tư thế qua các mốc này.",
+    "bang_chung": "Các cặp khung f105/f108, f120/f123, f141/f144, f168/f172, f244/f248, f276/f280 trong seq_2.7-5.67.jpg và seq_5.7-10.2.jpg (evidence/VAI)"
+   }
+  ],
+  "cau_hoi_cho_nguoi_dung": [
+   "Bạn chốt cách ghép vai B (áo ba lỗ) → Bò Bía, A (áo xám, người đá và quỳ lạy) → Gà, C (chị áo đen) → Vịt Lộn không? Hay muốn A → Vịt, C → Gà để Vịt quỳ trước Bò cho tương phản cỡ mạnh hơn?",
+   "Cỡ thật trong cảnh: Bò 1,5 m (như Uong-oi-e), Gà khoảng 1,15 m tính cả mào, Vịt khoảng 0,75 m, được không? Chiều cao Gà chưa có số khóa.",
+   "Ở cú đá 0,87–1,20s, Vịt cao 0,75 m nên chân không với tới ống kính đặt cao khoảng 1,5 m. Bạn chọn cho Vịt bật nhảy lên đá, hạ máy riêng nhịp này, hay chấp nhận chân không che kín khung?",
+   "Món của Bò giữ đúng tô giấy kraft gỏi sợi vàng cam, không thêm đũa (gốc không thấy đũa), đúng ý bạn chứ?",
+   "Lúc Vịt cười che mỏ (5,8–8,1s), giữ mắt hạt cườm mở suốt, không dùng ô 'cười nhắm mắt' trong sheet biểu cảm, đúng không?"
+  ],
+  "file_tao_ra": [
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/so_sanh_nguoi_nhan_vat.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/ti_le_nguoi_vs_nhan_vat.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/seq_kick_1.80-2.70.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_to_bay_f62-70.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_dao_cu.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_tay_B.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_C_mat_dau.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_C_hau_canh.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/z_cuoi_9.27-10.2.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/seq_0-1.8.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/seq_2.7-5.67.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/seq_5.7-10.2.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/sheet_a.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/sheet_b.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/sheet_c.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/sheet_d.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/grid/",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/VAI/fr/"
+  ]
+ },
+ {
+  "ma_goc": "NHIP",
+  "tom_tat": "Nội dung thật chạy từ f0 đến f305 (0,00–10,17s), tổng 306 khung = 10,20s. Khung f306 (10,20s) màu đen, mở đầu outro TikTok, kèm jingle to (RMS −3,6 dB), phải cắt bỏ cả hình lẫn tiếng. Clip quay đúng 30fps, không có khung lặp. Toàn bộ là MỘT cú máy liền: ống siêu rộng, cầm tay ngang vai (~1,4–1,5m), chúc nhẹ xuống. 6 mốc scdet trong phần nội dung là cú cắt punch-in số (crop ×1,85–1,89 ngay trên cảnh toàn, không nhảy thời gian), không phải máy giật hay zoom động. Mốc thứ 7 (f306) là outro.\n\nSửa bản sơ bộ: B (áo ba lỗ) KHÔNG đá. Diễn biến đúng như sau. C đá vào máy lúc f25–35. A lao tới đá cao, chân chạm f68 (2,27s), hất văng bát mì B đang cầm (B đứng sẵn bên trái, lọt khung khi máy lùi qua). B vẫn ngậm mì, tay đơ, từ f212 chìa tay ngửa đòi. A khóc, quỳ (gối chạm đất f127), lạy rạp 2 lần (đáy ở f157–159 và f183–187), chống tay van tới hết. Các động tác lạy rơi đúng phách nhạc (onset cách nhau ~7 khung). Clip không có lời thoại (whisper chỉ ra *music*).\n\nĐề xuất 3 đoạn dựng: D1 f0–106 (3,57s, máy lùi), D2 f107–170 (2,13s), D3 f171–305 (4,47s, máy đứng yên). Mối nối giữa các đoạn nằm đúng chỗ cắt thật. Cận thì crop từ bản toàn như gốc.",
+  "bang": [
+   {
+    "moc": "0,00–0,24s · f0–f7",
+    "noi_dung": "[D1 · TOÀN RỘNG, máy cầm tay lùi từ ~f3] A ở trái (x≈0,24–0,47, cao ≈46% khung), C ở phải (x≈0,52–0,77), sóng vai bước nhanh về máy, mặt nghiêm, nhìn thẳng ống kính. B chưa vào khung. Âm im tới f7."
+   },
+   {
+    "moc": "0,27–0,70s · f8–f21",
+    "noi_dung": "Nhạc vào ở f8 (0,27s). A và C tiếp tục tiến, máy lùi đều (mặt đất trôi lên ~3px/khung ở cỡ 144×256). A vung tay; C sải lên trước A."
+   },
+   {
+    "moc": "0,73–1,17s · f22–f35",
+    "noi_dung": "C lấy đà ở f22–24. C ĐÁ chân phải thẳng vào ống kính, đế giày to kín giữa khung, đỉnh ở f27–28 (0,90–0,93s), thu chân f32–35. A ở sau-trái chỉ vung tay, không đá."
+   },
+   {
+    "moc": "1,20–1,83s · f36–f55",
+    "noi_dung": "C đáp chân ở f36, quay người hất tóc (nghiêng/lưng về máy f38–44), rồi quay lại nhìn máy ở f48–52. A bước lên, tay vung/chỉ về phía C (f40–46), rồi đứng giữa-trái. Máy gần dừng ở f36–47, rồi nhích tiến/ngóc ở f45–59 (chưa chắc là tiến hay ngóc)."
+   },
+   {
+    "moc": "1,87–2,17s · f56–f65",
+    "noi_dung": "A khuỵu thủ thế ở f56, rồi LAO về máy, nắm đấm phải giơ cao, há miệng hét (f58–65). Bát mì giấy ló ở mép trái từ f62 (B còn ngoài khung, đang cầm). C dừng ở sau-phải. Máy lùi nhanh lại (f60–69)."
+   },
+   {
+    "moc": "2,20–2,47s · f66–f74",
+    "noi_dung": "B lọt vào tiền cảnh trái sát máy (f66–69), miệng ngậm mì. A đá cao chân phải, CHẠM BÁT ở ~f68 (2,27s). Bát và mì văng lên, bay ra mép trên-phải ở ~f74. C đứng xa ở giữa-phải nhìn."
+   },
+   {
+    "moc": "2,50–3,00s · f75–f90",
+    "noi_dung": "A hạ chân dần, hai tay giơ cao, rồi đứng sau B, nghiêng hoặc quay lưng về máy, một tay giơ cao như ăn mừng (f80–90). B đứng trái khung, quay nghiêng nhìn sang phải, nhai, tay đơ ở tư thế cầm bát. C giật mình ở f76, đưa tay lên mặt (f82–88). Máy lùi chậm dần. Nhạc lặng ở f82–90."
+   },
+   {
+    "moc": "3,03–3,53s · f91–f106",
+    "noi_dung": "A hạ tay, quay lại, đứng khựng bên phải B và nhìn B. B toàn thân ở trái khung (đầu y≈0,23, chân y≈0,79). C đi sang phải rồi ngoái lại. Máy dừng hẳn ở ~f96 (3,20s)."
+   },
+   {
+    "moc": "3,57–4,00s · f107–f120",
+    "noi_dung": "[D2 · CẮT CẬN, crop ×1,85 cùng cảnh] B ở trái, khung từ đầu tới đùi, quay nghiêng, nhai mì, tay đơ. A ở phải, khung cả người: quay mặt ra, mếu, há miệng khóc to từ ~f111–113 (3,70–3,77s), khuỵu gối."
+   },
+   {
+    "moc": "4,03–4,77s · f121–f143",
+    "noi_dung": "[TOÀN, máy lia phải rất nhẹ ~12px] A sụp xuống, gối chạm đất ở f127 (4,23s), ngửa mặt khóc, hai tay buông. Ở f140–143 A chắp tay giơ quá đầu. B đứng cúi nhìn. C ở xa mép phải, che miệng, quay đi ở f143."
+   },
+   {
+    "moc": "4,80–5,67s · f144–f170",
+    "noi_dung": "[CẬN, crop ×1,89] A chắp tay trên đầu khóc (f144–147), hạ tay về mặt ở f149, cúi ở f151, rồi LẠY RẠP lần 1: trán sát đất, hai bàn tay úp đất, sâu nhất ở f157–159 (5,23–5,30s). A ngóc dậy ở f163–165, chắp tay trước ngực, ngửa nhìn B van (f169). B cúi nhìn, mì thòng ở miệng. Watermark nhảy xuống góc dưới-phải từ f150."
+   },
+   {
+    "moc": "5,70–6,57s · f171–f197",
+    "noi_dung": "[D3 · TOÀN, máy đứng yên tuyệt đối, đo 0px lệch] A chắp tay giơ cao (f171–175), hạ về mặt ở f177. A LẠY RẠP lần 2, tay úp đất, sâu nhất ở f183–187 (6,10–6,23s). A ngóc dậy, chắp tay trước ngực ở f195. C ở xa bên phải đi sang phải, che miệng cười."
+   },
+   {
+    "moc": "6,60–7,67s · f198–f230",
+    "noi_dung": "A chắp tay giơ cao (f198–204), hạ về mặt ở f207–209. Từ f210 A chồm tới, chống hai tay xuống đất (tư thế bò), ngửa mặt van. Từ f212 (7,07s) B chìa tay phải ngửa lòng về phía A và giữ tới hết. Đầu B quay nhẹ ở f217–244. C đứng ở mép phải, che miệng."
+   },
+   {
+    "moc": "7,70–8,23s · f231–f247",
+    "noi_dung": "A ngồi lùi lên gót ở f231, chắp tay trước ngực vái liên tục (f237–246). B vẫn chìa tay, cúi nhìn. C dịch ra sát mép phải và ra khỏi khung đâu đó trong f248–277."
+   },
+   {
+    "moc": "8,27–9,23s · f248–f277",
+    "noi_dung": "[CẬN, crop ×1,89] B ở trái, quay nghiêng, tay phải ngửa chìa về A, môi động (nhai, không có lời). A quỳ chắp tay vái, khóc ngày càng to (há miệng to ở f258–276). Nhạc lặng dần ở f274–277."
+   },
+   {
+    "moc": "9,27–10,17s · f278–f305",
+    "noi_dung": "[TOÀN] A chắp tay khóc, ngửa mặt (f278–284), cúi xuống (f287), rồi chống hai tay xuống đất từ ~f290, ngửa mặt van tới hết. B đứng yên chìa tay. C không còn trong khung. f305 (10,17s) là KHUNG NỘI DUNG CUỐI, dừng giữa động tác."
+   },
+   {
+    "moc": "10,20–14,23s · f306–f426",
+    "noi_dung": "OUTRO TIKTOK: khung đen, logo, ô tìm @longendaxue, kèm jingle to từ f306 (−3,6 dB RMS) tới ~f338. Cắt bỏ cả hình lẫn tiếng."
+   }
+  ],
+  "phat_hien": [
+   {
+    "tieu_de": "Điểm kết thúc nội dung: f305 (10,17s); outro từ f306 (10,20s)",
+    "chi_tiet": "Phần nội dung là f0–f305 (306 khung = 10,20s). f306 là khung đen chỉ còn watermark, sau đó là logo TikTok. Âm của nội dung bắt đầu ở f8 (0,27s) và tắt dần ở f304–305 (−38 rồi −49 dB). Jingle outro bắt đầu ngay f306. Vậy cắt hình và tiếng tại đúng 10,20s: dùng âm gốc 0,00–10,20s (có tiếng 0,27–10,17s). Mốc 11,28s trong số đo cũ là đuôi của jingle outro, không thuộc nội dung.",
+    "bang_chung": "Sai khác tblend YAVG ở f306 = 117,9 (cao nhất clip). Ảnh cat7_f306.jpg cho thấy f305 còn cảnh, f306 đen. RMS theo khung: f304 = −38, f305 = −49, f306 = −3,6 dB (metrics/rms30.txt)."
+   },
+   {
+    "tieu_de": "30fps thật, không khung lặp trong nội dung",
+    "chi_tiet": "pts đều 512/15360 (33,3ms) cho cả 426 bước. Trong f0–f305 không có cặp khung nào trùng. mpdecimate chỉ bỏ khung từ f306 trở đi, tức toàn bộ phần bỏ nằm trong outro tĩnh. Cần dựng lại đủ 306 khung theo nhịp 30fps.",
+    "bang_chung": "Sai khác trung bình nhỏ nhất trong nội dung là 1,107 (f279), kế đến 1,201 (f188). Mọi cặp khung có YMAX ≥ 187. mpdecimate bỏ 50 khung, khung bỏ đầu tiên là f308; trong outro có 46/120 cặp gần trùng (<0,01). File: metrics/diff_list.txt, metrics/mpdec_kept.txt."
+   },
+   {
+    "tieu_de": "7 mốc scdet: 6 là cắt punch-in số trong MỘT cú máy liền, 1 là outro",
+    "chi_tiet": "Các mốc f107 (3,57s), f121 (4,03s), f144 (4,80s), f171 (5,70s), f248 (8,27s), f278 (9,27s) đều là cắt cứng 1 khung, luân phiên giữa toàn và cận. Cận chỉ là crop phóng to ngay trên cảnh toàn, không phải máy thứ hai hay lần quay khác. Thời gian không bị nhảy: động tác nối liền qua mọi điểm cắt. Watermark TikTok không bị phóng theo, nghĩa là zoom làm trong khâu dựng, trước khi đăng. Không có zoom động trong từng đoạn cận (tỉ lệ crop ở khung đầu và khung cuối của đoạn như nhau). f306 là cắt sang outro.",
+    "bang_chung": "Sai khác ở các mốc là 65,2–67,2, trong khi khung kề chỉ 1–10. So khớp NCC giữa khung cận và crop của khung toàn kề bên đạt 0,935 (f106/107), 0,927 (f121/120), 0,908 (f143/144), 0,931 (f171/170), 0,930 (f247/248), 0,937 (f278/277), ở tỉ lệ 1,85–1,89. Ảnh bang_chung_punchin_f106_f107.jpg (crop f106 trùng f107), cat1…cat6_*.jpg."
+   },
+   {
+    "tieu_de": "Thông số crop cận để dựng lại y gốc (trên khung 576×1024)",
+    "chi_tiet": "Đoạn cận 1 (f107–120): ×1,85, hộp x=80 y=168 w=312 h=554 (tâm ≈ 236;445). Đoạn cận 2 (f144–170): ×1,89, hộp x=64 y=164 w=304 h=541 (tâm ≈ 216;434). Đoạn cận 3 (f248–277): ×1,89, hộp x=64 y=160 w=304 h=541 (tâm ≈ 216;430). Khung cận lệch trái (tâm x≈38–41%, y≈42–43%), ôm B từ đầu tới đùi cùng A bên phải. Sai số khoảng ±4px và ±3% tỉ lệ.",
+    "bang_chung": "Kết quả tm.js (bước dò 2px ở cỡ 288×512): f107/f120 khớp ở (40,84) cỡ 156 → ×1,85; f144/f170 khớp ở (32,82) cỡ 152 → ×1,89; f248/f277 khớp ở (32,80) cỡ 152 → ×1,89."
+   },
+   {
+    "tieu_de": "Máy: ống siêu rộng, cầm tay ngang vai, lùi ở D1 rồi đứng yên",
+    "chi_tiet": "Ống góc siêu rộng (kiểu 0.5x điện thoại; suy từ méo thùng ở mép, tòa nhà cong nghiêng; chưa đo tiêu cự). Cao độ khoảng 1,4–1,5m, ngang vai người đứng, chúc nhẹ xuống: đường chân trời ở y≈0,30–0,34. Chuyển động máy: f0–2 đứng; f3–35 lùi đều trong lúc A và C tiến; f36–47 gần dừng; f45–59 nhích tiến hoặc ngóc (chưa chắc); f60–93 lùi nhanh rồi chậm dần (máy lùi ngang qua B nên B lọt khung từ mép trái); dừng ~f96 (3,20s). f121–170 lia phải rất nhẹ (~12px). Từ f171 tới f305 máy đứng yên tuyệt đối, đo được 0px, có thể do gimbal hoặc chống rung (chưa chắc). Cỡ cảnh: D1 toàn rộng, cả người A và C cao ≈46% khung; ở f66–79 B là tiền cảnh sát máy; f84–106 toàn 3 người. Các đoạn toàn sau đó: B cao ≈56% khung, đứng trái (x≈0,16–0,42); A quỳ ở giữa (x≈0,43–0,60, đầu y≈0,46); lối đi chạy dọc giữa-phải, bãi cỏ bên trái, xe đậu bên phải, tòa chung cư phía sau.",
+    "bang_chung": "Dò mảng mặt đất (track.js): f3–24 trôi lên −8px mỗi 3 khung; f36–45 chỉ −1..0; f45–57 trôi xuống +4..+6; f63–69 trôi lên −12/−13; f96–105 đứng 0. Mảng tòa nhà: f121–142 lệch −3px (ở cỡ 144), f171–305 lệch 0px; vidstab cho |dx| trung bình 0,02px ở f171–305. Ảnh do_cao_may_luoi64px.jpg (lưới 64px)."
+   },
+   {
+    "tieu_de": "Sửa bản sơ bộ: người đá là A, B bị đá văng bát mì",
+    "chi_tiet": "Đầu clip chỉ C đá vào máy (f25–35, đỉnh f27–28); A đi kèm, vung tay. Cú đá thứ hai là của A: lao từ f56, đá cao, chạm bát ở ~f68 (2,27s). B không lao vào đá: B đứng bên trái cầm bát mì giấy, lọt khung khi máy lùi qua (bát ló mép trái từ f62, người B vào khung f66–69). Sau khi mất bát, B giữ nguyên tay ở tư thế cầm bát (tay không), sợi mì thòng ở miệng suốt clip, môi động là nhai. Từ f212 B chìa tay ngửa đòi. Clip không có lời thoại.",
+    "bang_chung": "Ảnh da_f062-073_zoom.jpg: chân mặc jean của A chạm bát ở f67–68, bát bay lên ở f69–73. Ảnh B_tay_mieng_zoom.jpg (f72, f115, f160, f262): mì ở miệng, tay không. Ảnh B_tay_f204-221.jpg: tay ngửa từ f212. Whisper large-v3-turbo trên đoạn 0–10,2s chỉ trả về '*music*'."
+   },
+   {
+    "tieu_de": "Động tác lạy của A rơi đúng phách nhạc",
+    "chi_tiet": "Âm có onset đều ~7 khung (0,233s), tương đương ~128,6 BPM nốt móc đơn, gần nhịp 130 BPM của âm trend tập cũ. Chưa xác nhận có cùng bài không; việc đó để góc âm thanh. Các động tác chính của A trùng onset: giơ tay quá đầu f140–143 (onset f140), tay về mặt f149 (f147), cúi rạp f153–155 (f154), chắp tay trước ngực f167–169 (f168), lạy lần 2 f181–183 (f182), ngóc dậy chắp tay f195 (f195), giơ cao f198–204 (f202), chống tay bò f210 (f209–210). Khi dựng lại, đặt mỗi động tác đúng các khung này để khớp nhạc gốc. Các quãng nhạc lặng: f82–90, f108–111, f179–180, f206–208, f219–222, f274–284.",
+    "bang_chung": "Onset đo từ RMS mỗi 1/30s (metrics/rms30.txt): f8, 15, 22, 50, 64, 71, 78, 91, 99, 105, 112, 124, 140, 147, 154, 161, 168, 182, 188, 195, 202, 209–210, 216, 223–224, 237, 243, 285–286, 293, 299–300. Ảnh A_quy_f121-132.jpg, A_lay1_f145-169.jpg, A_lay2_f171-197.jpg."
+   },
+   {
+    "tieu_de": "C: đá xong lui về nền phải, ra khỏi khung trong đoạn cận cuối",
+    "chi_tiet": "C đá ở f25–35, quay hất tóc ở f38–52. Sau đó C đứng sau-phải nhìn; giật mình ở f76, che miệng ở f82–88; đi sang phải rồi ngoái lại ở f96–104. C đứng ở mép phải che miệng ở f121–143 và f186–228, đi ra mép phải ở f240–247. C không còn trong khung từ f278. Thời điểm C ra khỏi khung bị che bởi đoạn cận f248–277 nên không thấy được.",
+    "bang_chung": "Ảnh C_nen_phai.jpg (crop nền phải ở f76, 82, 88, 96, 104, 121, 133, 143, 171, 186, 200, 215, 228, 240, 247, 280)."
+   },
+   {
+    "tieu_de": "Watermark đổi chỗ ở f150",
+    "chi_tiet": "Watermark TikTok @longendaxua nằm giữa-trái ở f0–f149, chuyển xuống góc dưới-phải từ f150 (5,00s) tới f305. Khi trích khung gốc làm tham chiếu cho Flow, cần tránh hoặc cắt hai vùng này.",
+    "bang_chung": "Ảnh watermark_doi_cho.jpg (f146–153)."
+   },
+   {
+    "tieu_de": "Đề xuất chia đoạn dựng (mỗi đoạn ≤ 8s, mối nối giấu ở cú cắt thật)",
+    "chi_tiet": "D1 f0–f106 (0,00–3,53s, 107 khung, 3,57s): toàn rộng, máy cầm tay lùi. A và C tiến, C đá vào máy, A lao tới đá văng bát của B, rồi A ăn mừng và đứng khựng. Nếu Flow không giữ nổi, tách thành D1a f0–f55 và D1b f56–f106 tại tư thế A khuỵu thủ thế (f56, 1,87s). D2 f107–f170 (3,57–5,67s, 64 khung, 2,13s): render bản TOÀN liền với máy đứng yên (A khóc, quỳ, giơ tay, lạy rạp lần 1, ngóc dậy), rồi khi dựng thì crop f107–120 ×1,85 và f144–170 ×1,89, giữ f121–143 ở toàn. D3 f171–f305 (5,70–10,17s, 135 khung, 4,47s): toàn, máy khóa (lạy, lạy rạp lần 2, giơ tay, bò van, B chìa tay, ngồi vái, bò van), crop f248–277 ×1,89. Mối nối D1|D2 nằm ở cắt toàn sang cận (f106/107), mối nối D2|D3 nằm ở cắt cận sang toàn (f170/171), nên lệch nhỏ sẽ bị che. Phương án gộp D2+D3 thành 6,63s (≤8s) thì ít mối nối hơn nhưng dễ trôi diễn.",
+    "bang_chung": "Các điểm cắt đã xác nhận ở trên; máy đứng yên từ f96 (lệch 0px từ f171). Ảnh tổng hợp khoanh_khac_chinh.jpg (20 khung chính, f0→f305); file mốc nhip_dong_tac.srt (27 dòng)."
+   }
+  ],
+  "cau_hoi_cho_nguoi_dung": [
+   "Gán vai: B (người cao, cầm bát mì bị đá văng, đứng nhai rồi chìa tay đòi) là Bò Bía, con cao nhất? A (đá văng bát rồi khóc, quỳ lạy) là Gà hay Vịt? C (đá vào máy rồi đứng xa che miệng cười) là con còn lại?",
+   "3 đoạn cận gốc chỉ là crop ×1,85–1,89 trên cảnh toàn. Làm y gốc bằng cách crop từ bản toàn khi dựng (đỡ tốn credit, khớp gốc, nét hơi mềm) hay render riêng bản cận?"
+  ],
+  "file_tao_ra": [
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/nhip_dong_tac.srt",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/khoanh_khac_chinh.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/bang_chung_punchin_f106_f107.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat1_f107.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat2_f121.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat3_f144.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat4_f171.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat5_f248.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat6_f278.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cat7_f306.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_f000-071.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_C_f020-037.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_f038-056.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_f056-079.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_f062-073_zoom.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/da_f080-106.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/quy_f107-170.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/lay_f171-247.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/cuoi_f248-305.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/A_quy_f121-132.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/A_lay1_f145-169.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/A_lay2_f171-197.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/A_cuoi_f222-305.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/B_tay_mieng_zoom.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/B_tay_f204-221.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/B_dau_f196-246.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/C_nen_phai.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/watermark_doi_cho.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/NHIP/do_cao_may_luoi64px.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/metrics/diff_list.txt",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/metrics/rms30.txt",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/metrics/mpdec_kept.txt",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/metrics/global_motions.trf",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/metrics/whisper_auto.srt"
+  ]
+ },
+ {
+  "ma_goc": "AM",
+  "tom_tat": "Tiếng của clip này đúng là bản âm \"som original - Mirella\" của tập cũ, cùng một bản thu. Tương quan dạng sóng r = 0,98–0,997. Tiếng mới sớm hơn file cũ 46,4 ms và to hơn 7,75 dB. Tốc độ và cao độ giống hệt. Có một điểm nối lặp: khoảng 9,33s nhạc lùi về 16 phách (7,398s), nối mờ 8,85–9,50s. Vì vậy không dùng được file âm của tập cũ, phải dùng âm tách từ clip này. Nhạc tắt ở 10,171s (f305), không phải 11,28s. Đoạn 10,20–11,63s là tiếng hiệu ứng outro TikTok (−8,9 LUFS, đỉnh 0 dBFS) và đã bỏ. Đã tách am_thanh_goc.wav từ 0 đến 10,200s (449.820 mẫu, PCM 16-bit 44,1 kHz stereo, không xử lý): −17,0 LUFS, đỉnh −6,9 dBFS. Clip không có lời nói, hát hay tiếng hô. Whisper chỉ ra câu bịa hoặc \"*music*\". Clip cũng không có tiếng động hiện trường: phần còn lại sau khi trừ nhạc thấp hơn nhạc 15,5 dB và không có sự kiện riêng. Nhạc 130 BPM (đo 129,9), phách 0,4619s, lưới bắt đầu B0 = 0,276s (f8). Các cú cắt hình không bám phách. Vài động tác trùng nửa phách (đá thấp 0,50s, quỳ 4,20s, chắp tay 4,67s, lạy 5,10s), nhưng cú đá hất hộp 2,27s lệch phách. Làm lại chỉ cần giữ đúng từng khung của hình gốc thì quan hệ hình–tiếng giữ nguyên. Quy ước khung: số khung @30 = floor(t×30), đếm từ 0.",
+  "bang": [
+   {
+    "moc": "0,00–0,28s (f0–f7)",
+    "noi_dung": "Im: nhiễu nền −53 dB, nằm sẵn trong file âm Mirella (phần dư so với file cũ −59 dB). Hình: hai người bước về phía máy."
+   },
+   {
+    "moc": "0,281s (f8) = B0",
+    "noi_dung": "Nhạc vào. Cú 'bing' mạnh nhất clip (onset 5,13 lần mức p90). Lưới 130 BPM bắt đầu ở đây."
+   },
+   {
+    "moc": "0,50–0,53s (f15–f16) ≈ B0& 0,507s",
+    "noi_dung": "Chị đá thấp về phía máy, trúng nửa phách."
+   },
+   {
+    "moc": "0,90s (f27); B1& 0,969s (f29)",
+    "noi_dung": "Chị đá cao, đế giày sát ống kính (bắt đầu nhấc chân f24, hạ chân f34). Sớm hơn nửa phách 2 khung."
+   },
+   {
+    "moc": "2,07–2,10s (f62–f63) ≈ B4 2,124s (f63)",
+    "noi_dung": "Anh áo xám giơ nắm đấm, há miệng hét, trúng B4 (phách mạnh có tiếng trống, onset 3,83)."
+   },
+   {
+    "moc": "2,27s (f68)",
+    "noi_dung": "Anh áo xám đá hất hộp đồ ăn trên tay anh áo ba lỗ: chân chạm hộp f68, hộp bay f69–f75, máy lia f68–f71 (chênh lệch khung 31–34, không phải cú cắt). Không trúng phách: trễ 143 ms sau B4, sớm 88 ms trước B4& 2,355s (f70). Không có tiếng đá."
+   },
+   {
+    "moc": "3,567s (f107) · 4,033s (f121)",
+    "noi_dung": "Hai cú cắt cứng (cận rồi về toàn), đều trễ khoảng 2 khung (57–61 ms) sau B7 3,510s và B8 3,972s."
+   },
+   {
+    "moc": "4,17–4,20s (f125–f126) = B8& 4,203s",
+    "noi_dung": "Anh áo xám quỳ, gối chạm đất, trúng nửa phách."
+   },
+   {
+    "moc": "4,67–4,77s (f140–f143) ≈ B9& 4,664s",
+    "noi_dung": "Chắp tay giơ lên đầu, trúng nửa phách. Cắt cận ở 4,800s (f144), sớm 95 ms trước B10 4,895s."
+   },
+   {
+    "moc": "5,00–5,13s (f150–f154) ≈ B10& 5,126s",
+    "noi_dung": "Lạy rạp, đầu chạm đất, trúng nửa phách. Ngẩng lên chắp tay ở f166 (5,53s), gần B11& 5,588s. Anh áo ba lỗ ngậm sợi mì f156–f170."
+   },
+   {
+    "moc": "5,700s (f171) cắt; 5,87–6,10s (f176–f183)",
+    "noi_dung": "Cắt về toàn, nằm giữa B11& và B12 (lệch khoảng 115 ms). Lạy lần 2, chạm đất khoảng B12& 6,050s."
+   },
+   {
+    "moc": "6,05–7,21s (B12&–B15)",
+    "noi_dung": "Cụm phách mạnh nhất giữa bài: B12& 6,05 · B13 6,28 · B14 6,74 · B15 7,21 (onset 3,6–3,95). Hình: quỳ, ngẩng nhìn, không có động tác lớn."
+   },
+   {
+    "moc": "8,267s (f248)",
+    "noi_dung": "Cắt cận, sớm 93 ms trước B17& 8,360s (lệch phách). Cận anh áo xám quỳ, chắp tay run, mếu (f259–f277)."
+   },
+   {
+    "moc": "8,85–9,50s (f265–f285)",
+    "noi_dung": "Điểm nối nhạc: đoạn chạy liền tắt dần (hệ số 2,26 về 0 lúc khoảng 9,40s), đoạn lặp lùi 16 phách vào dần từ 9,28s. Đáy −44 dB ở 9,22–9,30s. Cú cắt về toàn f278 (9,267s) nằm trong đáy này, trùng B19& 9,284s."
+   },
+   {
+    "moc": "9,521s (f285) = B20 · 9,983s (f299) = B21",
+    "noi_dung": "Hai phách mạnh sau điểm nối (onset 3,51 / 3,14), tương ứng B4/B5 của âm gốc. Lưới chỉ trôi thêm khoảng 7 ms."
+   },
+   {
+    "moc": "10,171s (f305)",
+    "noi_dung": "Nhạc tắt cứng: từ −39 dB rơi xuống −78 dB trong khoảng 20 ms (mẫu cuối trên 0,001 ở 10,191s). Hết nội dung."
+   },
+   {
+    "moc": "10,200s (f306) → 11,63s",
+    "noi_dung": "Hình sang outro TikTok. Tiếng hiệu ứng outro bắt đầu đúng 10,200s: ù trầm dưới 300 Hz đến 10,55s, rồi tông 400 lên 600 Hz có tiếng tách ở 10,57/10,70/10,77s, tắt hẳn ở 11,63s. Đo −8,9 LUFS, đỉnh 0,0 dBFS. Không phải nhạc, đã bỏ."
+   }
+  ],
+  "phat_hien": [
+   {
+    "tieu_de": "Cùng bản âm Mirella của tập cũ, cùng bản thu",
+    "chi_tiet": "Tiếng clip mới khớp file am_thanh_goc_0-11.051s.wav của tập cũ. Tiếng mới sớm hơn 46,4 ms: nhạc vào 0,281s so với 0,328s. Tốc độ và cao độ y hệt, lệch thời gian không trôi trong 9s. Tiếng mới to hơn +7,75 dB.",
+    "bang_chung": "Tương quan dạng sóng ở 44,1 kHz, đoạn 1–3s: r = 0,982 tại lệch −2048 mẫu (−0,04644s). Cửa sổ 1s từ 0,3 đến 9,0s: r = 0,976–0,997, lệch cố định −0,0464s. Hệ số mức theo bình phương tối thiểu 2,44 (+7,75 dB). ebur128: mới −17,0 LUFS, cũ −25,0 LUFS. Tempo cả hai 129,9 BPM. Phổ chồng 3 tầng: evidence/AM/so_pho_moi_cu_phandu_luoi_phach.png."
+   },
+   {
+    "tieu_de": "Có điểm nối lặp nhạc khoảng 9,33s, không dùng được file âm tập cũ",
+    "chi_tiet": "Từ khoảng 9,3s, tiếng mới không còn khớp file cũ cùng thời điểm mà khớp đoạn 1,95s của file cũ. Tức là nhạc lùi 7,398s = 16,03 phách (4 ô nhịp). Đoạn nối mờ chạy 8,85–9,50s. Chưa rõ người đăng tự dựng hay dùng một bản âm khác. Hệ quả: phải dùng âm tách từ chính clip này. Lưới phách vẫn liền mạch (trôi khoảng 7 ms).",
+    "bang_chung": "Tương quan tìm khắp file cũ: đoạn mới 9,50–10,15s khớp file cũ ở 2,149s, r = 0,955. Đoạn 9,75–10,15s cho r = 0,972. Đoạn 8,80–9,20s vẫn khớp ở lệch −0,046s, r = 0,977. Hồi quy hai nguồn từng 20 ms: hệ số đoạn liền 2,26 (8,80s), 0,64 (9,30s), về 0 (9,40s); hệ số đoạn lặp 0,07 (9,28s), 1,07 (9,36s), 2,3 (9,50s)."
+   },
+   {
+    "tieu_de": "Nhạc dừng 10,171s; đoạn 10,20–11,63s là tiếng outro TikTok",
+    "chi_tiet": "Mốc 11,28s trước đây là ngưỡng đo, không phải chỗ nhạc dừng. Nhạc tắt ở 10,171s (f305), sau đó gần im 30 ms. Tiếng outro TikTok vào đúng khung hình outro f306 (10,200s). Số đo −15,1 LUFS và đỉnh 0 dBFS trước đây là do tiếng outro. Nhạc thật −17,0 LUFS, đỉnh −6,9 dBFS. Tiếng không chạy quá điểm cắt hình.",
+    "bang_chung": "RMS 10 ms: 10,16s −39,5 dB; 10,17s −53,6; 10,18s −78,2; 10,20s −6,2 dB (đỉnh −0,2). Chênh độ sáng khung: f305 YAVG 119,3, f306 YAVG 16,7. Đoạn outro 10,2–11,64s: −8,9 LUFS, đỉnh 0,0 dBFS. silencedetect −60 dB: im từ 11,631s. Phổ: evidence/AM/pho_zoom_9.6-11.8s_outro.png."
+   },
+   {
+    "tieu_de": "Không có lời nói, hát hay tiếng hô",
+    "chi_tiet": "Whisper (large-v3-turbo) không ra câu thật nào. Mọi kết quả đều là câu bịa hoặc nhãn nhạc. Ở cả 4 lần chạy với ngôn ngữ vi, kết quả là câu bịa quen thuộc 'Hãy subscribe cho kênh Ghiền Mì Gõ…'. Với auto/en, kết quả là '*music*', '*Ominous music*', và 'Thank you.' ở đoạn 7,67–10,2s (câu bịa quen thuộc trên đoạn nhạc).",
+    "bang_chung": "Đã chạy toàn bài và 3 đoạn (0–3,97 / 3,97–7,67 / 7,67–10,2s) với vi, auto, en. Phần còn lại sau khi trừ nhạc, dải giọng 300–3400 Hz: −39,6 dB, so với tín hiệu −21,7 dB (thấp hơn 18 dB). Theo từng 50 ms, phần còn lại luôn thấp hơn tín hiệu 5–35 dB, chỗ sát nhất nằm ở các quãng nhạc lặng. Whisper trên phần còn lại (+12 dB) ra 'Music.' hoặc câu bịa."
+   },
+   {
+    "tieu_de": "Không có tiếng động hiện trường",
+    "chi_tiet": "Tiếng thu tại chỗ đã bị thay hoàn toàn bằng nhạc. Không có tiếng bước chân, tiếng đá trúng hộp, tiếng ăn hay tiếng xe. Không có tiếng nào khớp cú đá 2,27s. Nếu có tiếng rất nhỏ dưới khoảng −35 dB thì không loại trừ được, nhưng không nghe thấy.",
+    "bang_chung": "Phần còn lại (âm mới trừ âm cũ đã canh lệch, hệ số theo từng 0,1s): −35,8 dB RMS, so với nhạc −20,3 dB. Các ô có phần còn lại sát nhạc (trên −8 dB) đều rơi vào chỗ nhạc lặng và lặp theo cùng vị trí trong câu nhạc: 2,16–2,32 với 3,10–3,26; 6,88–6,96. So phổ zoom quanh cú đá (1,95–2,65s) với đoạn đối chứng (2,85–3,55s): giống hệt. Xem evidence/AM/pho_zoom_cu_da_bat_vs_doi_chung.png."
+   },
+   {
+    "tieu_de": "Nhịp 130 BPM, lưới phách và phách mạnh",
+    "chi_tiet": "Phách 0,4619s, nửa phách 0,2310s. Lưới: B0 = 0,276s (f8), Bn = 0,2763 + n×0,46191, đến B21 = 9,983s (f299). Phách mạnh nhất theo độ mạnh onset (lần p90): B0 0,28s (f8) 5,13 · B13 6,28s (f188) 3,95 · B4 2,12s (f63) 3,83 · B14 6,74s (f202) 3,78 · B15 7,21s (f216) 3,67 · B12& 6,05s (f181) 3,63 · B10 4,90s (f146) 3,62 · B20 9,52s (f285) 3,51 · B7& 3,74s (f112) 3,20 · B21 9,98s (f299) 3,14 · B6 3,05s (f91) 3,11. Quãng lặng: B1& 0,97 · B3& 1,89 · B5& 2,82 · B17& 8,36 · B19& 9,28s. Bảng đủ (kèm khung @24) ở luoi_phach_130bpm.csv.",
+    "bang_chung": "Tự tương quan dòng onset: đỉnh ở 46×10 ms (130,4 BPM). Hồi quy 36 onset (0,27–9,30s) lên lưới nửa phách: 129,89 BPM, gốc 0,2763s, sai số 5,1 ms. File cũ: 129,95 BPM, gốc 0,3238 (trừ 0,0464 thành 0,2774, khớp). Các onset đo được: 0,274 · 0,502 · 0,732 · 1,201 · 1,662 · 2,124 · 2,585 · 3,044 · 3,509 · 3,744 · 3,972 … 9,521 · 9,983s."
+   },
+   {
+    "tieu_de": "Hình không dựng theo nhạc; chỉ vài động tác tình cờ trùng nửa phách",
+    "chi_tiet": "Có 6 cú cắt cứng: 3,567 · 4,033 · 4,800 · 5,700 · 8,267 · 9,267s. Chỉ cú 9,267s trúng nửa phách (B19&, cũng là đáy chỗ nối nhạc). Cú 3,567 và 4,033 trễ 2 khung sau phách. Các cú còn lại lệch 90–120 ms. Động tác trúng nửa phách: chị đá thấp 0,50s (B0&), quỳ chạm gối 4,20s (B8&), chắp tay 4,67s (B9&), lạy chạm đất 5,10s (B10&). Động tác lệch: chị đá cao 0,90s (sớm 2 khung trước B1&) và cú đá hất hộp 2,27s (lệch 88–143 ms). Kết luận cho dựng: giữ nguyên từng khung theo hình gốc và đặt am_thanh_goc.wav từ 0s là khớp như bản gốc. Không cần nắn động tác theo phách. Nếu muốn cú đá 2,27s nổ trên phách thì phải dời động tác, mà quy tắc bám gốc không cho tự đổi, nên phải hỏi trước.",
+    "bang_chung": "Chênh lệch khung trong metrics/diff_list.txt: các cú cắt có giá trị 65,2–67,2 (f107, f121, f144, f171, f248, f278), outro f306 là 117,9; mọi khung khác đều dưới 35 (máy lia f68–f71: 31–34). Khung đã tự xem: evidence/AM/khung_f012-035.jpg, khung_f063-070_cu_da_to.jpg, khung_f108-131.jpg, khung_f132-155.jpg, khung_f156-205.jpg, khung_f256-305.jpg."
+   },
+   {
+    "tieu_de": "Sửa mô tả sơ bộ ở mốc khoảng 2,25s",
+    "chi_tiet": "Không phải anh áo ba lỗ lao vào đá. Anh áo ba lỗ cầm hộp đồ ăn đi vào từ mép trái (hộp xuất hiện f62, tay và người lộ ra f66–f68). Anh áo xám (đang hét, giơ nắm đấm) đá hất hộp: chân chạm f68, hộp bay lên f69–f75, anh áo xám giơ hai tay f72–f74. Sau đó anh áo ba lỗ đứng nhai, sợi mì ở miệng f156–f170. Anh áo xám quỳ, lạy xin. Góc hình/kịch bản nên kiểm lại.",
+    "bang_chung": "evidence/AM/khung_f063-070_cu_da_to.jpg (8 khung 288×512), evidence/AM/khung_f060-083.jpg, evidence/AM/khung_f156-205.jpg."
+   }
+  ],
+  "cau_hoi_cho_nguoi_dung": [
+   "Bỏ tiếng outro TikTok (10,20–11,63s) và dùng am_thanh_goc.wav từ 0 đến 10,20s (306 khung @30) như tập trước, bạn đồng ý không?",
+   "Giữ nguyên mức tiếng gốc −17,0 LUFS hay để #4 chỉ chuẩn hóa độ to khi xuất (không đổi nội dung)?"
+  ],
+  "file_tao_ra": [
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/am_thanh_goc.wav",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/am_thanh_goc_0-11.28s_kem_outro_tiktok.wav",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/am/luoi_phach_130bpm.csv",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/am/resid2.wav",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/so_pho_moi_cu_phandu_luoi_phach.png",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/pho_toan_clip_0-14.2s.png",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/pho_am_cu_mirella_0-11.05s.png",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/pho_zoom_9.6-11.8s_outro.png",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/pho_zoom_cu_da_bat_vs_doi_chung.png",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f000-059.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f012-035.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f060-083.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f063-070_cu_da_to.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f084-107.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f108-131.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f132-155.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f156-205.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f206-255.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/AM/khung_f256-305.jpg"
+  ]
+ },
+ {
+  "ma_goc": "CANH",
+  "tom_tat": "Toàn bộ clip quay ở một điểm, bằng ống siêu rộng của điện thoại. Ống này ước khoảng 14–17 mm tương đương; f khoảng 400–480 px trên cạnh dài 1024; góc nhìn dọc khoảng 95–105°. Máy cao khoảng 1,6 m và chúc xuống khoảng 20–25°.\n- 0,00–3,20s (f0–96): cầm tay, người quay đi lùi khoảng 0,8–1 m/s theo hai người đá chân tiến tới. Khoảng 2,23–2,50s máy lia trái nhanh khoảng 13°.\n- Từ khoảng 3,20s tới 10,17s (f96–305): máy gần như khóa cứng.\n- Các lần \"đổi cảnh\" ở 3,57 / 4,80 / 8,27s đều là phóng to số ×1,86–1,92 cắt từ cùng khung rộng. Các mốc 4,03 / 5,70 / 9,27s là trở về khung rộng. Như vậy cả clip chỉ cần 2 nền: nền động 0–3,53s và một nền tĩnh duy nhất 3,57–10,17s.\n\nÁnh sáng là nắng gần trưa, mặt trời cao, chếch sau lưng máy, nên người được chiếu thuận. Tiền cảnh nằm trong bóng râm lốm đốm của hàng cây bên phải, còn bãi cỏ và các tòa nhà ở xa nằm trong nắng gắt.\n\nCách làm nền đề xuất (lai):\n- 0–3,53s: dựng trọn cảnh bằng Flow, có nhân vật luôn (cách a), vì máy động và nền gạch trôi mạnh.\n- 3,57–10,17s: theo quy trình studio, gồm nền trống tĩnh, nhân vật phông xanh đặt đúng tỉ lệ, phóng to số làm trong hậu kỳ (cách c).\n- Bỏ cách b.\n\nVề ánh sáng: giữ trời nắng đẹp để nhận ra bối cảnh, nhưng làm mềm ánh sáng trên nhân vật. Nhân vật đứng trong bóng râm mở, đèn mềm ấm chiếu từ trước bên phải.",
+  "bang": [
+   {
+    "moc": "0,00–2,20s (f0–66)",
+    "noi_dung": "Cảnh rộng, cầm tay, người quay đi lùi.\n- Hai người đá chân hiện toàn thân, cao khoảng 47–52% khung; đầu ở y≈265–290, chân ở y≈700–830.\n- Máy cao khoảng 1,6 m, chúc khoảng 25°; chân trời ở y≈305.\n- Rung dọc tối đa 11 px/khung, rung nhỏ (rms) khoảng 0,4–0,6 px.\n- Khoảng 1,50–1,97s (f45–59) máy nhích tới hoặc khựng: dòng chảy của nền gạch đảo chiều.\n- Nền: lối gạch xương cá chạy tới điểm tụ ở giữa, lệch phải. Bãi cỏ bên trái; hàng cây có cọc chống và xe đậu bên phải; hai tòa chung cư ở trên."
+   },
+   {
+    "moc": "2,23–3,20s (f67–96)",
+    "noi_dung": "Anh cao lao vào tiền cảnh bên trái. Cú đá đi sát ống kính ở 2,27s (f68), dép chiếm khoảng 1/4 bề ngang khung.\n- Máy lia trái khoảng 105 px (≈13°), nhanh nhất khoảng 9 px/khung lúc 2,30–2,40s, và nghiêng (roll) vài độ (đo bị trôi, chưa chắc).\n- Nền: tòa cao dời vào giữa khung, bãi cỏ chiếm nhiều hơn, khối xe bên phải nhỏ lại.\n- Máy chậm dần và đứng yên từ khoảng 3,20s."
+   },
+   {
+    "moc": "3,20–3,53s (f96–106)",
+    "noi_dung": "Đứng yên ở khung rộng. Đây là khung rộng của toàn bộ phần sau."
+   },
+   {
+    "moc": "3,57–4,00s (f107–120)",
+    "noi_dung": "Phóng to số ×1,86: cắt vùng 311×552 tại (x81, y167) của khung rộng rồi phóng lên. Trung cảnh anh cao và anh áo xám. Nền chỉ còn tòa cao, hàng cọ, bãi cỏ; không thấy xe. Hình mềm hơn vì là ảnh cắt rồi phóng."
+   },
+   {
+    "moc": "4,03–4,77s (f121–143)",
+    "noi_dung": "Cảnh rộng tĩnh, thấy toàn thân cả 3 người. Khung trôi chậm khoảng 1 px/khung; so với khung từ 5,70s lệch khoảng 17 px ngang, 8 px dọc."
+   },
+   {
+    "moc": "4,80–5,67s (f144–170)",
+    "noi_dung": "Phóng to số ×1,87: vùng 307×546 tại (x64, y163). Anh cao thấy từ đầu tới đùi, anh quỳ thấy toàn thân. Chị ra ngoài khung."
+   },
+   {
+    "moc": "5,70–8,23s (f171–247)",
+    "noi_dung": "Cảnh rộng KHÓA, trôi tối đa 3 px trong 2,5s. Đây là khung nền chính (f180).\n- Chân trời ở y≈339.\n- Khoảng cách tới máy: anh cao khoảng 1,1–1,4 m, đầu gối người quỳ khoảng 1,9–2,3 m, chị khoảng 3–3,6 m."
+   },
+   {
+    "moc": "8,27–9,23s (f248–277)",
+    "noi_dung": "Phóng to số ×1,92: vùng 301×535 tại (x66, y160). Trung cảnh."
+   },
+   {
+    "moc": "9,27–10,17s (f278–305)",
+    "noi_dung": "Cảnh rộng khóa, cùng bố cục với 5,70s (lệch tối đa 4 px). Khung nội dung cuối là f305."
+   },
+   {
+    "moc": "10,20–14,23s (f306–426)",
+    "noi_dung": "Outro TikTok trên nền đen. Bỏ đoạn này."
+   },
+   {
+    "moc": "Toàn clip – ánh sáng",
+    "noi_dung": "Nắng gần trưa, mặt trời cao chếch sau lưng máy, nên người được chiếu thuận. Bóng người rất ngắn, dồn dưới chân.\n- Tiền cảnh 0–1,5 m nằm trong bóng râm lốm đốm.\n- Bãi cỏ và các tòa nhà nằm trong nắng gắt.\n- Trời xanh đậm, có mây tích trắng.\n- HDR của điện thoại đã nén tương phản: chỉ 0,16–0,19% điểm ảnh cháy sáng, bầu trời không cháy.\n- Phơi sáng ổn định: độ sáng trung bình (YAVG) các đoạn rộng 116–119."
+   },
+   {
+    "moc": "Toàn clip – ống kính",
+    "noi_dung": "Ống siêu rộng của điện thoại, ước 14–17 mm tương đương (f≈400–480 px trên cạnh 1024). Góc nhìn dọc khoảng 95–105°, ngang khoảng 62–72°. Khi phóng to số ×1,86 thì tương đương khoảng 28 mm.\n- Phối cảnh rất mạnh: viên gạch sát đáy khung rộng khoảng 69 px, ở y≈700 chỉ khoảng 44 px.\n- Đường thẳng gần như thẳng, tức là đã được hiệu chỉnh méo."
+   }
+  ],
+  "phat_hien": [
+   {
+    "tieu_de": "Bối cảnh: lối gạch xương cá trong công viên khu chung cư",
+    "chi_tiet": "Lối đi rộng ước ≥3 m, lát gạch block chữ nhật tỉ lệ 1:2 (có thể 10×20 cm).\n- Kiểu xếp xương cá: cạnh viên gạch song song hoặc vuông góc với lối đi, đường zigzag chạy chéo khung.\n- Gạch phối các tông xám tro, hồng đất (mauve) nhạt, xám than, be. Mạch gạch có cỏ dại, rêu, rải rác lá khô màu cam.\n- Bên trái: bãi cỏ phẳng rộng, màu xanh ngả vàng, có lá rụng gần mép; mép cỏ giáp gạch, không có bó vỉa cao.\n- Bên phải: hàng cây non có cọc chống 3 chân, bồn cây bụi thấp, tán cây bóng mát lớn phủ phía phải và phía gần máy. Phía sau là bãi đậu xe: SUV trắng, sedan đen, sedan bạc biển số VN, một xe phủ bạt xanh dương.\n- Phía xa: một tòa chung cư cao tầng mặt trắng xám, ban công kính, điểm nhấn cam (giữa, phía trên). Một tòa rộng hơn màu trắng, đỉnh mái cam vàng (bên trái). Hàng cọ dọc bãi cỏ, một bảng trắng ở cuối bãi cỏ, sảnh kính ở tầng trệt.\n- Trời xanh đậm, mây tích trắng lớn.\n- Khi máy lia (2,23–2,50s): tòa cao từ bên trái dời vào giữa, bãi cỏ rộng ra, xe nhỏ lại.\n- Từ 3,20s bố cục cố định: tòa cao ở giữa trên, tòa rộng ở trái trên, bãi cỏ bên trái, lối đi chéo từ dưới trái lên giữa phải, cây và xe bên phải.",
+    "bang_chung": "Đã tự xem khung đầy đủ f000, f060, f068, f075, f105, f107, f121, f144, f171, f180, f240, f249, f290 và ảnh cắt cận z000_bottom, z171_feet, zPalm144.\n- Tòa cao nằm ở x≈105–330 trong f000, x≈230–430 trong f075, x≈183–390 trong f180.\n- Màu gạch đo trong f180: vùng bóng râm R/G/B = 109/100/96; gạch nắng trong f000 = 206/186/168.\n- Cỏ nắng: 148/166/79 trong f180, 177/182/76 trong f000.\n- Ảnh: CANH_01, CANH_03."
+   },
+   {
+    "tieu_de": "Các lần 'đổi cảnh' là phóng to số từ cùng một máy, không phải cảnh khác",
+    "chi_tiet": "Các mốc 3,57s (f107), 4,80s (f144), 8,27s (f248) là phóng to.\n- Hệ số và vùng cắt: ×1,855 tại (81, 167), ×1,875 tại (63,5, 163), ×1,915 tại (65,5, 159,5).\n- Vùng cắt khoảng 301–311 × 535–552 px, nằm ở góc trên trái giữa khung rộng, nên mất chị và phần gạch phía dưới.\n- Các mốc 4,03s (f121), 5,70s (f171), 9,27s (f278) là trở về khung rộng.\n- Hệ quả: chỉ cần một nền rộng cho cả 3,57–10,17s. Các lần phóng to làm trong hậu kỳ bằng crop hoặc zoompan theo đúng tọa độ này. Nên ghép ở 1440×2560 để vùng crop ×1,9 vẫn nét.",
+    "bang_chung": "Script zoomfit.mjs khớp khung phóng to với khung rộng kề bên trên vùng nền tĩnh (x 300–576, y 0–260). Sai lệch trung bình 10,65–11,91 mức xám sau khi khớp, so với 78,6–88,3 khi không khớp.\n- Cặp f106→f107 cho s=1,855, cặp f121→f120 cho s=1,855: cùng một vùng cắt.\n- Cặp f143→f144: 1,875. Cặp f247→f248 và f278→f277: 1,915.\n- vidstab báo nhảy đúng tại các khung f107, f121, f144, f171, f248, f278."
+   },
+   {
+    "tieu_de": "Máy 0–3,20s: cầm tay, đi lùi, lia trái khi anh cao lao vào",
+    "chi_tiet": "Gạch sát máy trôi lên so với nền xa, tức là máy lùi ra xa.\n- Tốc độ ước khoảng 0,8–1 m/s ở f1–44 và f60–90.\n- Khoảng f45–59 (1,50–1,97s) máy nhích tới hoặc khựng.\n- Từ f91–106 máy dừng hẳn.\n- Lia trái tổng khoảng 105 px (≈13°) tới khoảng 2,50s, nhanh nhất khoảng 9 px/khung (≈35°/s) lúc 2,30–2,40s, kèm nghiêng vài độ (chưa chắc).\n- Rung nhỏ: rms 0,41 px ngang, 0,62 px dọc. Nhún dọc tối đa 11 px/khung.",
+    "bang_chung": "Chạy vidstabdetect, đọc tệp TRF nhị phân bằng trf.mjs và trf_regions.mjs.\n- Cách đo dòng gạch: lấy trung vị độ trôi dọc của vùng gạch sát đáy (y>900) trừ đi vùng nền xa (y<230). Kết quả +13,1 ở f1–44, −8,2 ở f45–59, +13,6 ở f60–90, +1,3 ở f91–106.\n- Đã hiệu chỉnh dấu: lúc f68–75 trị số đo là −7 px/khung, tương ứng tòa cao thật sự dời sang phải khoảng 45 px.\n- Số liệu trong m/regions.tsv và m/motion.tsv."
+   },
+   {
+    "tieu_de": "Máy gần như khóa từ khoảng 3,20s tới 10,17s",
+    "chi_tiet": "- 3,57–5,67s: trôi chậm khoảng 1 px/khung theo chiều ngang. Có thể do tay hoặc chân máy lún nhẹ.\n- 5,70–10,17s: đứng yên, trôi tối đa 4 px.\n- Có thể là chân máy, máy được kê, hoặc cầm rất chắc kèm chống rung (chưa chắc).\n- Đoạn này chiếm 6,6s trên tổng 10,2s nội dung, rất hợp với quy trình nền tĩnh + phông xanh của studio.",
+    "bang_chung": "- vidstab báo nền xa và gạch đều 0 px/khung ở toàn bộ f172–247, f249–277, f279–305.\n- Khớp ảnh nguyên px: f180 so với f240 lệch (2, 3); so với f290 lệch (2, 2); so với f305 lệch (4, 0).\n- f135 so với f180 lệch (−17, −8)."
+   },
+   {
+    "tieu_de": "Ống kính siêu rộng, máy cao khoảng 1,6 m, chúc khoảng 20–25°",
+    "chi_tiet": "Ước tính:\n- f≈400–480 px trên cạnh 1024, tương đương khoảng 14–17 mm. Đây là ống siêu rộng 0.5x của điện thoại, đã bị cắt bớt do chống rung.\n- Góc nhìn dọc khoảng 95–105°, ngang khoảng 62–72°.\n- Chân trời ở y≈339 trong đoạn tĩnh (máy chúc khoảng 21°) và y≈305 ở f000 (chúc khoảng 25°).\n- Máy cao khoảng 1,6 m, tức ngang ngực đến cằm người lớn.\n\nĐộ tin cậy: trung bình. Con số f chỉ dựa vào giả định viên gạch có tỉ lệ 1:2. Con số chiều cao 1,6 m dựa vào giả định gạch dài 20 cm và chị cao khoảng 1,55–1,6 m.",
+    "bang_chung": "Đo tỉ lệ gạch trên ảnh cắt cận có lưới zR700 và zR900:\n- Cạnh ngang của viên gạch: khoảng 220 px/m ở y≈690–700 và 345 px/m ở y≈905–917.\n- Ngoại suy về 0 cho chân trời ở y≈339. Từ đó cao máy = (905−339)/345 ≈ 1,64 m.\n\nTính f từ tỉ lệ cạnh sâu trên cạnh ngang của cùng một viên gạch (f = (y − y_chân trời) ÷ tỉ lệ):\n- Viên ở y≈917 rộng 69×42 px, tỉ lệ 1,22, cho f≈475.\n- Ở y≈690 tỉ lệ khoảng 0,93, cho f≈380.\n- Điểm tụ cạnh gạch (vp.mjs) cho f = 407–461.\n\nKiểm chéo:\n- Mô hình f=440, cao máy 1,62 m, người cao 1,80 m đặt đỉnh đầu anh cao ở y≈261; đo được y≈252.\n- Cạnh trái tòa cao lệch khoảng 7 px trên 130 dòng; f≈440 dự đoán khoảng 9 px, f≈700 dự đoán khoảng 4 px.\n- Ở f180, đỉnh đầu chị nằm đúng chân trời, nên cao máy ≈ chiều cao chị.\n- Ở f000, anh áo xám cho cao máy khoảng 1,6 m."
+   },
+   {
+    "tieu_de": "Ánh sáng: nắng gần trưa, chiếu thuận, tiền cảnh trong bóng râm lốm đốm",
+    "chi_tiet": "- Mặt trời cao, chếch sau lưng máy. Mặt và phía trước người sáng đều, không có bóng ngang gắt. Mặt tòa nhà quay về phía máy được chiếu sáng. Không thấy bóng cọ đổ về phía máy.\n- Bóng người rất ngắn, dồn dưới chân hoặc khuất sau người.\n- Giờ ước khoảng 10h30–13h30 (chưa chắc). Hướng lệch trái hay phải chưa chắc, vì bóng quá ngắn để đo.\n- Tán cây hàng bên phải phủ bóng lốm đốm mềm lên nửa phải lối đi và vùng tiền cảnh 0–1,5 m. Anh cao đứng trong bóng râm mở nên mặt sáng mềm.\n- Bãi cỏ, hàng cọ, các tòa nhà và trời nằm trong nắng gắt.\n- Tương phản: gạch bóng râm có độ sáng trung vị (Y) khoảng 100, gạch nắng khoảng 199, tức khoảng 2 stop tuyến tính. Cỏ nắng 157–177, cỏ bóng 95.\n- HDR điện thoại đã nén tương phản: 0,16–0,19% điểm ảnh cháy sáng (Y≥250), 3,4–4,6% điểm ảnh tối kịt (Y≤12, chủ yếu là áo đen).\n- Trời không cháy: Y khoảng 159–178, R/G/B khoảng 119–149 / 174–185 / 222–227.\n- Tông màu ấm, đậm, cỏ xanh ngả vàng.\n\nCâu mô tả ánh sáng cho prompt (bản gốc): \"Harsh bright tropical late-morning sun high behind the camera, deep blue sky with big white cumulus clouds, lawn, palms and high-rise towers in full sun, the paved path near the camera in soft dappled shade from roadside trees on the right, very short shadows under the feet, punchy saturated colors.\"",
+    "bang_chung": "Đã tự xem ảnh cắt cận zPeople000, zKW (người quỳ và chị trong f180), zTall (chân anh cao ở f075, mặt anh cao ở f249), z171_feet, zPalm144.\n- Số đo vùng (node trên khung RGB thô f180 và f000): bầu trời, mây, tòa nhà, cỏ nắng, cỏ bóng, gạch tiền cảnh, gạch nắng.\n- Độ sáng trung bình (signalstats YAVG) theo đoạn: rộng 116,4–119,1; phóng to 103–110 (do áo đen chiếm nhiều diện tích hơn).\n- Ảnh: CANH_05_anh_sang_bong_ngan_cat_can.jpg."
+   },
+   {
+    "tieu_de": "Làm nền cho bản thú bông: so sánh 3 cách, kết luận dùng cách lai",
+    "chi_tiet": "(a) Dựng lại toàn cảnh bằng AI: Nano Banana làm khung đầu có sẵn nhân vật, rồi Flow dựng video.\n- Ưu: máy động và thị sai nền gạch do Flow tự sinh; nhân vật ăn ánh sáng, chạm đất tự nhiên; tương tác (cú đá khoảng 2,25–2,50s) nằm chung một lần dựng.\n- Nhược: lệch mốc khoảng ±0,3–0,5s; tỉ lệ Bò/Gà/Vịt khó kiểm; nếu tách nhiều lần dựng thì nền dễ trôi giữa các lần cắt.\n\n(b) Giữ nền thật, xóa người: loại.\n- Anh cao đứng một chỗ suốt 3,20–10,17s và chiếm khoảng 20% khung rộng, nên phần nền sau lưng anh không bao giờ lộ ra.\n- Đoạn 0–3,20s có máy động, hai người che khoảng 25% khung, phải xóa người từng khung.\n- Tốn công nhất mà vẫn phải dựng bù bằng AI.\n\n(c) Nền trống AI + nhân vật phông xanh:\n- Cần máy tĩnh. Đoạn 3,57–10,17s đúng là máy khóa. Riêng đoạn 3,20–5,67s trôi tổng khoảng 30 px, có thể bỏ qua hoặc dời nền theo.\n- Một tấm nền duy nhất nên không trôi. Đặt nhân vật đúng điểm chân gốc: anh cao khoảng (165, 775), đầu gối người quỳ khoảng (285, 640), chị khoảng (510, 548).\n- Tỉ lệ thật kiểm được. Phóng to số làm bằng crop theo đúng tọa độ đã đo.\n- Đoạn 0–3,53s thì không hợp: gạch trôi khoảng 13 px/khung so với nền xa; đặt phông xanh lên ảnh tĩnh rồi giả chuyển động bằng zoom hoặc pan 2D sẽ thiếu thị sai, chân bị trượt. Chỉ để dự phòng.\n\nKẾT LUẬN: dùng cách lai.\n- 0,00–3,53s (f0–106): dùng (a). Dựng trọn cảnh bằng Flow từ khung đầu Nano Banana làm trên f000. Prompt máy: cầm tay, siêu rộng, cao 1,6 m, chúc khoảng 25°, lùi khoảng 1 m/s; khoảng 2,2s lia trái khoảng 13° khi Bò lao vào sát ống kính; dừng ở khoảng 3,2s.\n- 3,57–10,17s (f107–305): dùng (c) theo quy trình studio. Nền trống tĩnh làm bằng Nano Banana từ khung f180, giữ đúng bố cục, xóa 3 người và watermark TikTok. Nhân vật dựng Flow rồi chuyển sang phông xanh, ghép đúng tỉ lệ. Phóng to ×1,86–1,92 làm trong hậu kỳ theo mốc.\n- Phương án rẻ hơn cho đoạn này: một lần Flow khoảng 7s ở khung rộng, rồi phóng to số trong hậu kỳ. Bỏ được bước phông xanh nhưng tỉ lệ khó kiểm.\n- Watermark cần xóa khi làm nền: 0–5,67s nằm ở trái giữa (x≈10–125, y≈470–555); từ 5,70s nằm ở phải dưới (x≈455–570, y≈775–865).",
+    "bang_chung": "- Máy động và máy khóa: xem các phát hiện về máy ở trên (vidstab, khớp ảnh).\n- Phóng to là cắt số: kết quả zoomfit.\n- Diện tích người che: ước trên f180 (anh cao chiếm khoảng x40–235, y240–800) và f000 (hai người chiếm khoảng x135–440, y265–750).\n- Vị trí watermark: đã xem f000–f165 và f171–f305.\n- Cách (c) và giá Omni khoảng 3 credit/giây: lấy từ quy trình đầy đủ trong skill thay-nhan-vat-clip-goc, mục 4 và 6. Chưa chạy gì tốn credit."
+   },
+   {
+    "tieu_de": "Xung đột giữa nắng gắt của gốc và style thú bông của series: đề xuất giữ nắng, làm mềm trên nhân vật",
+    "chi_tiet": "Gốc: nắng đỉnh đầu, chiếu thuận, bóng ngắn, lốm đốm lá, tương phản cao.\nSeries (design system): 3D thú bông, đèn mềm ấm từ phải, bóng sàn dài đổ sang trái, đen than không đen tuyền, kem ngà.\n\nRủi ro nếu giữ nắng gắt:\n- Vịt: mắt hạt cườm đen nằm dưới tóc bát úp đen sẽ chìm trong bóng tóc, mất mắt. Vi phạm quy tắc mắt Vịt.\n- Gà: mí sụp có thêm bóng hốc mắt, trông u ám.\n- Bò: mặt trắng kem dễ cháy sáng.\n- Đốm nắng chạy trên lông dễ nhấp nháy hoặc loang khi AI dựng video.\n\nĐề xuất (cần người dùng chốt):\n- GIỮ trời nắng đẹp: trời xanh, mây tích, cỏ và tòa nhà sáng. Đây là phần giúp nhận ra bối cảnh.\n- LÀM MỀM trên nhân vật: nhân vật đứng trong bóng râm mở của hàng cây. Bản gốc vốn đã như vậy ở tiền cảnh.\n- Đèn chính mềm, ấm, từ trước bên phải: sau lưng máy lệch phải khoảng 30–45°, cao khoảng 45–55°. Khớp chuẩn \"đèn từ phải\" của series mà vẫn gần hướng chiếu thuận của gốc.\n- Bóng ngắn vừa, đổ ra sau bên trái.\n- Đốm lá mờ và chỉ nằm trên nền gạch, không rơi lên mặt.\n- Nâng vùng tối, không đen kịt, không cháy sáng.\n- Không đổi sang chiều tà: lệch gốc và mất nhận diện.\n\nCâu prompt đề xuất:\n\"Bright sunny late morning in a tropical apartment park: deep blue sky with big white cumulus clouds; the lawn, palm trees and high-rise towers in full sun. The characters stand in the soft open shade of the roadside trees on the right, lit by soft warm daylight from the front-right, the sun high behind the camera and slightly to the right. Soft-edged leaf dapples on the paving only, short soft shadows falling back-left, lifted shadows, no harsh black shadows, no blown highlights, no light spots on the faces.\"\n\nCâu máy cho đoạn tĩnh:\n\"Vertical 9:16 smartphone shot, ultra-wide lens (about 16 mm equivalent), static locked-off camera at chest height (about 1.6 m), tilted down about 20 degrees, horizon in the upper third.\"",
+    "bang_chung": "- Chuẩn đèn của series: mô tả skill mam-studio-design-system (\"Đèn mềm ấm từ phải, bóng sàn dài đổ sang trái\").\n- Quy tắc mắt Vịt: lấy từ bộ nhớ studio.\n- Nhân vật gốc ở tiền cảnh đứng trong bóng râm: ảnh cắt zTall, độ sáng gạch tiền cảnh Y≈100 so với gạch nắng Y≈199.\n- Tương phản sáng/tối và ánh sáng: các số đo trong phát hiện \"Ánh sáng\" ở trên."
+   }
+  ],
+  "cau_hoi_cho_nguoi_dung": [
+   "Bạn có chốt cách lai không: 0–3,53s dựng trọn bằng Flow (máy động), còn 3,57–10,17s dùng nền tĩnh + phông xanh + phóng to số trong hậu kỳ? Phương án rẻ hơn là một lần Flow khoảng 7s cho đoạn sau, nhưng tỉ lệ khó kiểm.",
+   "Ánh sáng bạn chọn cách nào: giữ nắng trưa nhưng làm mềm trên nhân vật (bóng râm mở, đèn mềm từ trước bên phải, tôi khuyên cách này), giữ nguyên nắng gắt như gốc, hay đổi hẳn theo chuẩn sheet (đèn mềm ấm từ phải, bóng dài sang trái)?",
+   "Nền làm từ chính khung gốc f180 (Nano Banana xóa người, sát gốc nhất), hay dựng một bối cảnh mới tương tự để không dùng nguyên cảnh thật trong video của người khác?"
+  ],
+  "file_tao_ra": [
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_bang_nen_dai_dien.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_01_t0.00_f000_cam_tay_di_lui.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_02_t2.50_f075_lia_trai.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_03_t6.00_f180_tinh_rong_chu_thich.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_04_t8.30_f249_phong_to_so.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/CANH_05_anh_sang_bong_ngan_cat_can.jpg",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/m/motion.tsv",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/m/regions.tsv",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/m/canh.trf",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/CANH/f/",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2_scripts/trf.mjs",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2_scripts/trf_regions.mjs",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2_scripts/zoomfit.mjs",
+   "C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2_scripts/vp.mjs"
+  ]
+ },
+ {
+  "xac_nhan": [
+   "Điểm hết nội dung đúng: f305 (10,17s) là khung cảnh cuối, f306 (10,20s) đen, vào outro. Âm do lại theo từng 10–20 ms: nhạc vào ở 0,28s (f8), mức nhảy từ −52 lên −13 dB; tắt ở 10,17s (−54,8 dB ở 10,17s, −78,6 dB ở 10,18s); tiếng outro bật ở 10,20s (−6,3 dB). Vậy cắt cả hình lẫn tiếng tại 10,200s, giữ 306 khung. Ảnh: W/evidence/SOAT/cuts.jpg.",
+   "6 mốc scdet là cắt thật: f107, f121, f144, f171, f248, f278 đều chuyển cứng giữa toàn và cận, tư thế liền qua mỗi cú cắt (cuts.jpg). Cận là crop phóng to số trên chính cảnh toàn. Tôi dò lại trên nền tĩnh (nhà, cây) bằng W/soat_tmp/zoomfit.js và zoomfit2.js: f106→f107 ra ×1,87, hộp x82 y168 w308 h548, NCC 0,93; f171→f170 ra ×1,87 (NCC 0,949); f247→f248 ra ×1,92 (NCC 0,936). Khớp số của NHIP (×1,85–1,89) trong khoảng ±3%. Watermark không bị phóng theo. Mốc thứ 7 (f306) là outro.",
+   "Cú đá đầu clip là của C (chị): nhấc chân ở f24, đế giày to nhất ở f26–29 (0,87–0,97s), hạ chân ở f34. A chỉ đi kèm và vung tay. Ảnh: evidence/SOAT/kickC_f12-35.jpg.",
+   "Phần sửa bản sơ bộ của cả 4 góc là đúng: B (áo ba lỗ) không đá. A lao tới (giơ nắm đấm, hét ở f58–63), chân chạm tô của B ở f67–68 (2,23–2,27s), tô bay ra góc trên phải ở f69–74. Tô ló ở mép trái từ khoảng f62–63. Sợi đồ ăn ở miệng B thấy từ f72 tới hết. Ảnh: kickA_f56-79.jpg, B_tay_mieng_can.jpg.",
+   "Các mốc động tác của A: gối chạm đất ở f127 (4,23s), trong đó f124 còn khom, f126 sát đất (A_quy_zoom_f121-128.jpg). Lạy lần 1: chắp tay giơ qua đầu f142–148, tay về mặt f149–150, tay chạm đất khoảng f154, đầu thấp nhất f156–160, ngóc lên f164–166 (lay1_f146-169.jpg). Lạy lần 2: tay qua đầu f172–176, tay chạm đất f181–182, rạp sâu nhất f183–189, ngóc lên f190–192 (lay2_f172-195.jpg). Watermark chuyển xuống góc dưới phải đúng ở f150.",
+   "Tay B: sau cú đá hai tay rỗng nhưng vẫn giữ thế cầm (f110, f150, f160). Chìa tay ngửa lòng từ khoảng f211–212 và giữ tới f300 (B_tay_can.jpg, B_tay_toan.jpg). Khớp mốc f212 của NHIP.",
+   "Âm đúng là bản thu 'som original - Mirella' của tập cũ. Tương quan dạng sóng (W/soat_tmp/xc.js): r = 0,987 ở 1–3s, 0,994 ở 4–5s, 0,993 ở 7–8s, 0,977 ở 8,8–9,2s. Lệch cố định 46,4 ms (file cũ trễ hơn); tiếng mới to hơn +7,8 dB. Đoạn 9,6–10,1s khớp file cũ ở 2,249s (r = 0,961), trong khi so cùng thời điểm chỉ được r = 0,29. Vậy có một điểm nối lùi khoảng 7,40s (16 phách). Kết luận của AM đúng: phải dùng âm tách từ chính clip này (am_thanh_goc.wav, 0–10,200s), không dùng file cũ.",
+   "Không có lời nói: nhạc khớp file cũ với r ≈ 0,99 nên phần dư chỉ thấp hơn nhạc khoảng 17 dB, không đủ chỗ cho giọng nói rõ. Khớp với whisper của NHIP và AM (chỉ ra *music* hoặc câu bịa).",
+   "Ghép vai hợp lý với hình: B cao nhất, mặt lạnh, đứng yên nhai → Bò Bía; A diễn nhiều nhất (đá, hét, khóc, quỳ, lạy) → Gà; C thấp nhất, từ khoảng 2,3s chỉ ở xa → Vịt Lộn. Thêm một điểm có lợi: cả 3 hộp crop cận (x khoảng 62–374) chỉ ôm B và A, C không lọt vào, nên mắt Vịt chỉ lộ ở cảnh toàn, cỡ nhỏ. Vẫn chờ người dùng chốt.",
+   "Lần thử cũ thu_flow_v001/da_chan_ga_vit_thu_v001_raw.mp4 thực ra là JPEG: header FFD8 FFE0 'JFIF', 35.792 byte. Đúng như KEHOACH nói, file này không dùng để đánh giá được.",
+   "Độ dài và credit theo ghi chú Flow của studio: chế độ Frames cho Length 3–15s, khoảng 3–4 credit/giây; Nano Banana 0 credit. G1 4s + G2 3s + G3 5s = 12s, tức 36–48 credit, là khớp. Đoạn 3s vẫn dựng được trong app (giới hạn 4–10s là của MCP google-flow, không áp dụng ở đây). Chia đoạn có mối nối nằm đúng cú cắt f106/107 và f170/171: hợp lý."
+  ],
+  "sai_va_sua": [
+   "KEHOACH: hệ số phóng to cận ghi '×2' là sai. Đo lại ra ×1,87 (cận 1, cận 2) và ×1,92 (cận 3). Ở ×2, NCC tụt còn 0,69–0,72 so với 0,93–0,95 ở hệ số đúng. Sửa: dùng hộp crop của NHIP (×1,85–1,89, sai số ±4px) hoặc hộp vừa đo: cận 1 x82 y168 w308; cận 2 x62 y162 w308; cận 3 x66 y159 w300.",
+   "AM ghi gối chạm đất ở 4,17–4,20s (f125–126); VAI ghi quỳ ở f122–126. Sửa: khuỵu f124–126, gối chạm đất f127 (4,23s), tức trễ khoảng 1 khung sau nửa phách B8& (4,203s).",
+   "AM ghi lạy rạp, đầu chạm đất ở 5,00–5,13s (f150–154). Sai: ở f150, A mới chắp tay trước mặt. Sửa: tay chạm đất khoảng f154 (5,13s), đầu thấp nhất f156–160 (5,20–5,33s).",
+   "VAI ghi cảnh cận 1 là 'f108–f121'. Sửa: f107–f120. Cú cắt nằm ở f107, còn f121 đã là cảnh toàn.",
+   "KEHOACH dùng cả Start lẫn End cho G1 (f0 và f106). Không phạm đúng chữ 'khung cuối trùng khung đầu' vì hai khung khác nhau. Nhưng ghi chú Flow của studio dặn 'chỉ đặt khung đầu, ghi chuyển động liên tục tới khung cuối', vì có End thì model về tư thế cuối sớm rồi đứng im (lỗi outro ngày 23/11). Sửa: phải hỏi người dùng trước khi dùng End. Nếu được dùng: render vừa đủ dài (4s cho 3,57s), lệnh ghi Bò, Gà, Vịt vẫn cử động tới khung cuối, và kiểm đoạn cuối có bị đứng im không trước khi ghép.",
+   "Cắt cận từ bản 720p sẽ mềm hơn gốc rõ rệt, không chỉ 'hơi mềm'. Đo độ nét (gradient trung bình vùng nền): khung cận gốc f107 đạt 25,8; crop ×1,87 từ f106 phóng lại chỉ đạt 17,0, kém khoảng 34%. Tức người đăng đã zoom trên nguồn độ phân giải cao. Với bản Flow 720×1280, crop ×1,87 chỉ còn khoảng 385×685 px. Sửa: báo rõ cho người dùng (gắn với câu hỏi của NHIP); muốn giữ nét thì render riêng cảnh cận hoặc dùng bản độ phân giải cao hơn (sẽ tốn thêm credit, phải báo giá).",
+   "Phông xanh và tỉ lệ thật (cách studio đã chốt): G1 quay bằng máy cầm tay vừa lùi vừa lia, nên tách phông rồi ghép theo cỡ thật sẽ cần dò chuyển động máy, ffmpeg thường không làm nổi. Sửa: ở G1, tỉ lệ (Bò 1,5m, Gà khoảng 1,15m, Vịt khoảng 0,75m) phải chốt ngay trong khung Nano Banana. Phông xanh chỉ hợp G2–G3 (máy đứng yên từ khoảng f96). Nếu làm phông xanh G2–G3 thì tốn thêm khoảng 3 credit/s × khoảng 8s ≈ 20–25 credit; phải cộng vào báo giá nếu chưa tính.",
+   "Nhịp khung: Flow xuất 24fps (skill kiểm 24 fps). Các mốc cắt tính theo 30fps (3,567 · 4,033 · 4,800 · 5,700 · 8,267 · 9,267s) không rơi đúng khung 24fps, nên lệch tối đa 1 khung @24 (≤42 ms). Sửa: bảng dựng cần thêm cột @24 (AM đã có trong luoi_phach_130bpm.csv), hoặc chốt xuất 30fps."
+  ],
+  "chua_ro": [
+   "B đứng sẵn rồi máy lùi qua (NHIP) hay B tự đi vào (VAI, KEHOACH)? Ở f62–72 chỉ thấy tô và tay ở mép trái trước khi B thành tiền cảnh; nền dịch phải khoảng 15px trên khung rộng 192, nên máy có lia trái. Chưa tách được người đi hay máy lùi. Prompt nên tả trung tính: 'Bò ở tiền cảnh trái, lọt vào khung khi máy lùi'.",
+   "Món ăn: tô giấy kraft có rau xanh, ớt đỏ, sợi màu cam đỏ ở miệng B (B_tay_mieng_can.jpg). Là mì cay hay gỏi/bánh tráng thì chưa chắc; NHIP và KEHOACH ghi 'mì', VAI ghi 'gỏi'. Cần chốt một tên dùng thống nhất trong mọi prompt.",
+   "Tay B chìa ra: NHIP ghi tay phải, VAI ghi tay trái (và ghi vòng tay ở tay trái). Tôi chưa xác định được. Bò không có ngón nên chỉ cần chìa đúng phía khung (sang phải, về phía Gà).",
+   "AM ghi chị 'đá thấp ở 0,50s (f15–16)'. Ở f14–19 hình giống bước dồn chân phải ra trước, bàn chân sát đất. Chưa chắc đó là cú đá.",
+   "Video Flow của lần thử cũ còn trong project 25ddc680… và tải về miễn phí: chưa kiểm. Theo ghi chú, tài khoản Flow trong trình duyệt app khác tài khoản MCP cũ.",
+   "Phương án B (sửa thẳng video gốc có người thật, không lời): Flow có từ chối không thì chưa thử. Ghi chú studio chỉ ghi vụ từ chối video có tiếng nói (khi đó đã hoàn credit).",
+   "Máy đứng yên tuyệt đối từ f171 (0px): tôi không đo lại. Xem lay2_f172-195.jpg không thấy lệch rõ.",
+   "KEHOACH bị cắt cụt giữa phần G1 nên phần G2, G3, rủi ro và báo giá chi tiết không soát được. Mấy điểm trên về khung End, phông xanh và 24fps cần đối chiếu với bản đầy đủ.",
+   "Toàn bộ ảnh và script soát của tôi nằm ở C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/evidence/SOAT/ (cuts.jpg, kickC_f12-35.jpg, kickA_f56-79.jpg, quy_f118-133.jpg, A_quy_zoom_f121-128.jpg, lay1_f146-169.jpg, lay2_f172-195.jpg, B_tay_mieng_can.jpg, B_tay_can.jpg, B_tay_toan.jpg) và C:/Users/PC/AppData/Local/Temp/claude/8d50c2f30429163e/04e1153d-2beb-48ee-90b5-166396a355c5/scratchpad/dachan2/soat_tmp/ (zoomfit.js, zoomfit2.js, xc.js)."
+  ]
+ }
+]

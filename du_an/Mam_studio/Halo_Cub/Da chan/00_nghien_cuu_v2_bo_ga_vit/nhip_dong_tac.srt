@@ -1,0 +1,108 @@
+1
+00:00:00,000 --> 00:00:00,267
+f0–f7 · [D1 · TOÀN RỘNG · máy cầm tay lùi] A (trái) + C (phải) sóng vai bước nhanh về máy, mặt nghiêm, nhìn thẳng ống kính. Âm im f0–f7.
+
+2
+00:00:00,267 --> 00:00:00,733
+f8–f21 · Nhạc vào f8 (0,27s). A, C tiếp tục tiến; máy lùi đều (từ ~f3). A vung tay, C sải lên trước A.
+
+3
+00:00:00,733 --> 00:00:00,833
+f22–f24 · C lấy đà: bước chân trụ, chân phải ra sau.
+
+4
+00:00:00,833 --> 00:00:01,200
+f25–f35 · C ĐÁ chân phải thẳng vào ống kính, đế giày kín giữa khung; đỉnh f27–28 (0,90–0,93s), thu chân f32–35. A sau-trái vung tay.
+
+5
+00:00:01,200 --> 00:00:01,600
+f36–f47 · C đáp chân f36, quay người hất tóc (nghiêng/lưng về máy f38–44). A bước lên, tay vung/chỉ về phía C (f40–46). Máy gần dừng.
+
+6
+00:00:01,600 --> 00:00:01,867
+f48–f55 · C quay lại nhìn máy. A đứng giữa-trái, tay trước ngực. Máy nhích tiến.
+
+7
+00:00:01,867 --> 00:00:02,200
+f56–f65 · A khuỵu thủ thế f56 rồi LAO về máy, nắm đấm phải giơ cao, há miệng hét (f58–65). Bát mì giấy ló mép trái từ f62 (B ngoài khung cầm). C dừng sau-phải. Máy lùi nhanh.
+
+8
+00:00:02,200 --> 00:00:02,500
+f66–f74 · B lọt tiền cảnh trái sát máy (f66–69), ngậm mì. A đá cao chân phải: CHẠM BÁT f68 (2,27s); bát + mì văng lên, ra mép trên-phải ~f74.
+
+9
+00:00:02,500 --> 00:00:02,667
+f75–f79 · A hạ chân dần, hai tay giơ cao. B đứng nghiêng nhìn phải, nhai, tay đơ tư thế cầm bát.
+
+10
+00:00:02,667 --> 00:00:03,033
+f80–f90 · A sau B, nghiêng/lưng về máy, một tay giơ cao như ăn mừng. C xa sau-phải giật mình, đưa tay lên mặt. Máy lùi chậm dần. Nhạc lặng f82–90.
+
+11
+00:00:03,033 --> 00:00:03,567
+f91–f106 · A hạ tay, quay lại, đứng khựng bên phải B, nhìn B. B toàn thân trái khung, nhai. C lùi về phải. Máy dừng hẳn ~f96 (3,20s).
+
+12
+00:00:03,567 --> 00:00:04,033
+f107–f120 · [D2 · CẮT CẬN · crop x1,85 cùng cảnh] A quay mặt ra, mếu, há miệng khóc to từ ~f112 (3,73s), khuỵu gối. B nghiêng, nhai mì, tay đơ.
+
+13
+00:00:04,033 --> 00:00:04,667
+f121–f139 · [TOÀN] A sụp xuống, gối chạm đất f127 (4,23s), ngửa mặt khóc. C xa mép phải che miệng.
+
+14
+00:00:04,667 --> 00:00:04,800
+f140–f143 · A chắp tay giơ quá đầu (f140–143).
+
+15
+00:00:04,800 --> 00:00:05,100
+f144–f152 · [CẬN · crop x1,89] A chắp tay trên đầu khóc (f144–147), hạ tay về mặt f149, cúi f151. Watermark nhảy xuống góc dưới-phải từ f150.
+
+16
+00:00:05,100 --> 00:00:05,433
+f153–f162 · A LẠY RẠP lần 1: trán sát đất, hai bàn tay úp đất, sâu nhất f157–159 (5,23–5,30s). B cúi nhìn, mì thòng miệng.
+
+17
+00:00:05,433 --> 00:00:05,700
+f163–f170 · A ngóc dậy f163–165, chắp tay trước ngực, ngửa nhìn B van (f169).
+
+18
+00:00:05,700 --> 00:00:06,000
+f171–f179 · [D3 · TOÀN · máy đứng yên hẳn] A chắp tay giơ cao f171–175, hạ về mặt f177. C xa phải đi sang phải, che miệng.
+
+19
+00:00:06,000 --> 00:00:06,367
+f180–f190 · A LẠY RẠP lần 2, tay úp đất, sâu nhất f183–187 (6,10–6,23s).
+
+20
+00:00:06,367 --> 00:00:06,600
+f191–f197 · A ngóc dậy, chắp tay trước ngực f195.
+
+21
+00:00:06,600 --> 00:00:07,000
+f198–f209 · A chắp tay giơ cao f198–204, hạ về mặt f207–209. B cúi nhìn A, quay đầu nhẹ.
+
+22
+00:00:07,000 --> 00:00:07,700
+f210–f230 · A chồm tới chống hai tay xuống đất (tư thế bò), ngửa mặt van. B chìa tay phải ngửa lòng về A từ f212 (7,07s), giữ tới hết. C đứng mép phải che miệng.
+
+23
+00:00:07,700 --> 00:00:08,267
+f231–f247 · A ngồi lùi lên gót f231, chắp tay trước ngực vái liên tục f237–246. C dịch ra mép phải.
+
+24
+00:00:08,267 --> 00:00:09,267
+f248–f277 · [CẬN · crop x1,89] B nghiêng, tay phải ngửa chìa về A, nhai; A quỳ chắp tay vái, khóc ngày càng to (há to f258–276). Nhạc lặng dần f274–277.
+
+25
+00:00:09,267 --> 00:00:09,567
+f278–f286 · [TOÀN] A chắp tay khóc, ngửa mặt. C đã ra khỏi khung bên phải. Nhạc lặng f274–284.
+
+26
+00:00:09,567 --> 00:00:10,200
+f287–f305 · A cúi xuống chống hai tay đất (~f290), ngửa mặt van; B vẫn chìa tay. KHUNG NỘI DUNG CUỐI f305 (10,17s).
+
+27
+00:00:10,200 --> 00:00:14,233
+f306–f426 · OUTRO TIKTOK (f306 đen + logo + ô tìm @longendaxue) kèm jingle to — CẮT BỎ cả hình lẫn tiếng từ 10,20s.
+

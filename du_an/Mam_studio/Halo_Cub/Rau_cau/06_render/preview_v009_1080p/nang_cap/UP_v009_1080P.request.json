@@ -1,0 +1,7 @@
+{
+    "model":  "video/upscale",
+    "input":  {
+                  "video_url":  "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/upscale/hinh_goc_480p_f001-395.mp4",
+                  "resolution":  "1080P"
+              }
+}

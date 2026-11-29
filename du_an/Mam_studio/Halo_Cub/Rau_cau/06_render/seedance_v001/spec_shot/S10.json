@@ -1,0 +1,247 @@
+{
+    "shot":  "S10",
+    "frame_start":  332,
+    "frame_end":  395,
+    "duration_frames":  64,
+    "duration_s":  2.667,
+    "camera":  {
+                   "framing":  "Close-up of the cow, single character, chest-up, seated (1.2 v5: \"Cận Bò, cúi\"). The duck is not in frame at any time. For the Seedance take the framing is exactly that of the start frame SB_S10 and does not change.",
+                   "lens_mm":  42,
+                   "height_m":  1.5,
+                   "angle":  "Locked previs camera CAM_PV_S10 (authoritative for the animator / 5.2; a storyboard camera, not yet the official 3.3 camera): slight high angle, camera pitched down 7.4 degrees (pitch -7.4), yaw 167.6, horizontal FOV 46.4 degrees, position (0.72, 3.72, 1.50), 1.06 m from the cow\u0027s head. Near-frontal: the cow faces 0 degrees, so the lens sits about 12 degrees off the cow\u0027s facing axis (derived from these numbers). The \"cúi\" of the shotlist is this downward camera pitch, not an extra bow of the character (5.1 lock). Generation (authoritative for the Seedance take): camera angle and lens exactly as the start frame shows them. The panel reads closer to eye level than the previs (see start_frame_deviations), so the prompt names no degrees and no lens and only says \"as in the first frame\", to avoid a re-tilt.",
+                   "movement":  "None. Locked-off static camera for all 64 frames (previs camera CAM_PV_S10 has no keyframes): no pan, tilt, zoom, dolly, handheld shake or rack focus. Hard cut in at f332 (1.2 v5: all shots are straight cuts).",
+                   "composition":  "16:9, unchanged during the shot. Generation framing (start frame SB_S10): cow centred horizontally; whole head with horns and hair tuft inside the frame with headroom, eyes at about 0.33 of frame height, muzzle about 0.55, cowbell about 0.80, chest filling the bottom edge; brick wall behind, wooden slat screen at left, teal shelves with pots at upper right, blue towel at far right, soft foreground leaves in both lower corners. Previs framing (for the animator, until 3.3 decides): head centre at screen (0.51, 0.45), top of the dummy\u0027s head touching the top edge (5.1 pending point 4). In both, table and jelly are outside the frame and the face (eyes and muzzle) stays inside the central 9:16 crop band (31.6 percent of the width).",
+                   "focus":  "Fixed on the cow\u0027s face. Previs has DOF off; the start frame shows soft foreground leaves. Keep the start frame\u0027s look, no focus pull.",
+                   "sources":  [
+                                   "01_kich_ban/1.2_phan_canh_shotlist.md (v5, S10 row: Cận Bò, cúi; convention: Cắt thẳng toàn bộ)",
+                                   "05_blender/5.1_bang_dung_blender.md (CAM_PV_S10 42 mm, chúc xuống, đứng yên; lock: cúi = camera pitch; pending point 4: head touches top edge; cameras are storyboard cameras, not yet 3.3)",
+                                   "06_render/seedance_v001/previs_camera_chuyen_dong.md (S10 row: 42 mm, 46.4 deg, 1.50 m, pitch -7.4, yaw 167.6, position, head at (0.51, 0.45), 1.06 m; all cameras static, no DOF)",
+                                   "05_blender/5.1_previs_render/frames/pv_0332.png, pv_0361.png, pv_0363.png, pv_0395.png (identical image; only the label changes, to \"S10 Punch2\" at f361)",
+                                   "03_moi_truong/storyboard/flow_v2_bep_that/SB_S10.jpg (start frame = generation framing)"
+                               ]
+               },
+    "characters":  [
+                       {
+                           "name":  "Bò Bía (cow, role A)",
+                           "presence":  "on_screen",
+                           "position_and_pose":  "Seated at (-0.33, 3.95, 0.69), facing 0 degrees (+X) toward the duck across the table; does not change place or posture in this shot (5.1 lock, previs static). On screen: centred, chest-up, near-frontal. Start-frame pose (SB_S10): torso upright, head lowered slightly (muzzle over the collar) with downcast gaze, upper arms hanging down and leaving the frame at the bottom (no hooves visible), collar and cowbell on the chest. This pose is held for all 64 frames: no further bowing, no head lift, no nod. The lowered head itself is a start-frame deviation from 5.1 (see start_frame_deviations and continuity).",
+                           "expression":  "Eyes, all 64 frames: heavy half-lidded lids with downcast pupils, exactly as in the start frame SB_S10 (the resting eye design of the locked character sheet v1a). No locked text states the S10 eye state; 1.2 v5 gives \"mắt lờ đờ\" only for S09 (see assumptions). Mouth, locked target = Variant A (1.2 v5 \"Bò im lặng, rồi mỉm cười\"; needs a corrected start frame): f332-360 resting closed muzzle, no smile (as on the character sheet, cell B00 and SB_S09); from f361 a small restrained closed smile, kept to f395; the muzzle opens only for the words of L12. Mouth with the current panel = Variant B (fallback; prompt_en is written for this): the first-frame face, which already carries a small closed smile (deviation from 1.2 v5), is held f332-360; at f361-364 the same smile becomes slightly clearer, never wider than a small smile; kept to f395. Acting understated, as in the reference clip (bieu_cam_theo_kich_ban.md: \"Clip ref diễn tiết chế, mặt nhẹ\").",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  332,
+                                                    "to_frame":  360,
+                                                    "from_s":  0,
+                                                    "to_s":  1.208,
+                                                    "action":  "Silent hold. The cow sits motionless, muzzle closed: head angle, gaze, eyes and body exactly as in the start frame. Mouth: Variant A (locked target) = resting closed mouth, no smile; Variant B (current SB_S10) = the start frame\u0027s mouth unchanged, which already is a small closed smile. No nod, no blink, no gesture. (Time convention for every beat: from_s = start of from_frame, to_s = end of to_frame.)",
+                                                    "source":  "1.2 v5 S10 (\"Bò im lặng\"; beat Khoảng lặng f287-360); 1.3 (silence f281-364); 5.1 (S10 \"đứng yên\"); pv_0332, pv_0361, pv_0363 identical; SB_S10.jpg (start-frame mouth, Variant B)"
+                                                },
+                                                {
+                                                    "from_frame":  361,
+                                                    "to_frame":  364,
+                                                    "from_s":  1.208,
+                                                    "to_s":  1.375,
+                                                    "action":  "Variant A: a small closed smile forms (the mouth corners lift a little), muzzle closed. Variant B: the existing small smile becomes slightly clearer, never wider than a small smile, muzzle closed. Nothing else moves.",
+                                                    "source":  "1.2 v5 S10 (\"rồi mỉm cười\"; no frame given). The start at f361 and the 4-frame ramp are assumptions, anchored on the 1.2 v5 Punch 2 boundary (f361-395) and the previs label change at pv_0361; the #2 draft B07 would put the smile at f365-383 with L12 (see assumptions)"
+                                                },
+                                                {
+                                                    "from_frame":  365,
+                                                    "to_frame":  378,
+                                                    "from_s":  1.375,
+                                                    "to_s":  1.958,
+                                                    "action":  "Says L12 \"Lát cho miếng nha.\" while keeping the small smile. Only the muzzle moves, lip-synced to the voice; head, gaze, eyes, ears and body stay still.",
+                                                    "source":  "1.3 L12 (f365-383); 4.1 (voice audible f365-378); 1.2 v5 S10; #2 draft B07 (\"Mỉm cười\")"
+                                                },
+                                                {
+                                                    "from_frame":  379,
+                                                    "to_frame":  383,
+                                                    "from_s":  1.958,
+                                                    "to_s":  2.167,
+                                                    "action":  "Line is over: muzzle closed, small smile held, no other movement (rest of the 1.3 window of L12; no voice here per 4.1).",
+                                                    "source":  "1.3 L12 window f365-383; 4.1 (voice ends f378)"
+                                                },
+                                                {
+                                                    "from_frame":  384,
+                                                    "to_frame":  395,
+                                                    "from_s":  2.167,
+                                                    "to_s":  2.667,
+                                                    "action":  "Holds the final pose while the duck says \"Ok.\" off screen: small smile, muzzle closed, no reaction, no nod, no look toward the duck.",
+                                                    "source":  "1.2 v5 S10 (\"Ok.\" = Vịt, ngoài khung); 1.3 L13 (f384-395); hard rule 5; the hold with no reaction is an assumption (sources list no action here)"
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L12",
+                                              "text":  "Lát cho miếng nha.",
+                                              "from_frame":  365,
+                                              "to_frame":  383,
+                                              "from_s":  1.375,
+                                              "to_s":  2.167
+                                          }
+                                      ],
+                           "mouth_rule":  "Muzzle closed f332-364 (no speech; the audio there only has short non-speech clicks at f341, f345, f360 per 4.1: no reaction to them). Muzzle moves only for L12: window f365-383 from 1.3 (1.375-2.167 s); 4.1 measured the voice in f365-378 (1.375-1.958 s), so lip movement sits in f365-378 and the muzzle is closed from f379 (1.958 s; prompt wording: \"closed from about 2 s\"). Muzzle stays closed f384-395 while the duck\u0027s off-screen \"Ok.\" plays (L13; voice audible f386-388 and f393-395 per 4.1), and through the trimmed tail."
+                       },
+                       {
+                           "name":  "Vịt Lộn (duckling, role B)",
+                           "presence":  "off_screen",
+                           "position_and_pose":  "Seated on its stool at (0.95, 3.97, 0.69), facing 180 degrees, across the table from the cow (5.1 lock). Relative to this camera it is behind the lens, slightly to camera right (derived from the previs coordinates), so no part of it (head, hair, wing) is in frame for the whole shot.",
+                           "expression":  "None needed: speaks off screen (bieu_cam_theo_kich_ban.md: end of S10, L13, no expression required).",
+                           "motion_beats":  [
+                                                {
+                                                    "from_frame":  332,
+                                                    "to_frame":  395,
+                                                    "from_s":  0,
+                                                    "to_s":  2.667,
+                                                    "action":  "Off screen for the whole shot; nothing of the duck enters the frame.",
+                                                    "source":  "1.2 v5 S10 (\"Vịt, ngoài khung\"); previs_camera_chuyen_dong.md S10 (\"Vịt ngoài khung\"); pv_0332, pv_0361, pv_0363, pv_0395"
+                                                }
+                                            ],
+                           "speech":  [
+                                          {
+                                              "line_id":  "L13",
+                                              "text":  "Ok.",
+                                              "from_frame":  384,
+                                              "to_frame":  395,
+                                              "from_s":  2.167,
+                                              "to_s":  2.667
+                                          }
+                                      ],
+                           "mouth_rule":  "Not visible, so no mouth to animate. \"Ok.\" is heard only (voice audible f386-388 and f393-395 per 4.1); it comes from the locked voice track laid over in post. The line must not be lip-synced by the cow."
+                       }
+                   ],
+    "props":  [
+                  {
+                      "name":  "Cow\u0027s seat (stool)",
+                      "state_or_motion":  "Static, mostly hidden behind the cow. Set 3.1 and 5.1: backless stool, seat height 0.69 m. The start frame shows a chair with a backrest instead (see start_frame_deviations).",
+                      "source":  "03_moi_truong/3.1_bo_cuc_va_dao_cu_NHAP.md (SM_BA_Ghe_Dau, cao 0.69); 5.1 lock (seated position); SB_S10.jpg",
+                      "from_frame":  332,
+                      "to_frame":  395
+                  },
+                  {
+                      "name":  "Collar and cowbell",
+                      "state_or_motion":  "On the cow\u0027s chest, hanging still. No swing or ringing, because the cow\u0027s body does not move.",
+                      "source":  "02_nhan_vat/2.1_Bo_bia/character_sheet/bo_bia_character_sheet_v1a.jpg; 5.1 (S10 static); SB_S10.jpg",
+                      "from_frame":  332,
+                      "to_frame":  395
+                  },
+                  {
+                      "name":  "Rau câu (jelly block on plate, lifted mould, small jelly plates)",
+                      "state_or_motion":  "Set state unchanged since S02 (block out of the mould, mould set aside), static. Not visible in this framing; must not be brought into frame.",
+                      "source":  "5.1 table (S10: \"như trên\"); pv_0332-0395 (none visible); SB_S10.jpg (none visible)",
+                      "from_frame":  332,
+                      "to_frame":  395
+                  },
+                  {
+                      "name":  "Dining table",
+                      "state_or_motion":  "Static, below the bottom edge of the frame; not visible.",
+                      "source":  "pv_0332-0395; SB_S10.jpg",
+                      "from_frame":  332,
+                      "to_frame":  395
+                  },
+                  {
+                      "name":  "Background (brick wall, slat screen, teal shelves with pots, towel, foreground leaves)",
+                      "state_or_motion":  "Static, exactly as in the start frame; no moving leaves or cloth, no light change (motionless = assumption, sources list no background action).",
+                      "source":  "SB_S10.jpg; pv_0332-0395 (static)",
+                      "from_frame":  332,
+                      "to_frame":  395
+                  }
+              ],
+    "continuity":  {
+                       "from_previous":  "S09 (f287-331, 1.88 s, silent): over the duck\u0027s shoulder, 32 mm, camera (1.35, 4.18, 1.18), pitch +4; the cow sits across the table, drowsy-eyed (1.2 v5), nods twice (f287-305, f305-323), comes back upright and is still f323-331 (previs; pv_0331 upright). Hard cut f331/f332 to this close-up: same cow, same seat (-0.33, 3.95, 0.69), muzzle closed, the silence continues (1.3: silence f281-364). The cut is NOT pose-matched. Caveats for the user: (1) Eyes: if the user chooses the B05 lock for S09 (wide round eyes) instead of 1.2 v5, the cut goes from wide eyes to half-lidded eyes. (2) Seat and arms: SB_S09 shows a backless stool and hooves on the table edge; SB_S10 shows a chair back and arms hanging down out of frame. (3) Axis: the S09 camera is on the other side of the cow-duck axis (Y 4.18 against 3.72): in S09 the duck is at frame left, in S10 the off-screen duck is behind camera right. Both cameras are locked in previs v001 and are not changed here; in S10 the gaze is downcast, so there is no eyeline to match. (4) Head and face: S09 ends (f323-331, SB_S09) with the head level, gaze toward the duck and a flat mouth; SB_S10 starts with the head lowered (muzzle over the collar), gaze down and, in Variant B, a small smile. 5.1 locks that the character does not bow further in S10, so S09 does not hand this lowered head over (in the reference clip the man bows at the end of its S09, 1.1 table; 1.2 v5 replaced that with the nod). User\u0027s choice: accept the jump (the reference clip\u0027s S10 also shows the head bowed, keyframes_S01-S10.jpg) or redo SB_S10 with the head level so that \"cúi\" comes from the camera pitch only.",
+                       "to_next":  "S10 is the last 3D shot. It is followed by the end card f396-431 (Halo_Cub logo and \"Tập 1: Rau câu\", made in #6, no voice). No locked source states the transition into the end card (\"Cắt thẳng toàn bộ\" in 1.2 covers the 10 shots); it is decided in #6, and preview v001 joins it with a straight cut (06_render/scripts/6_preview_ghep.sh). The last frame f395 must show the cow motionless with the small closed-mouth smile; the voice file ends at f395 with the tail of \"Ok.\" still sounding (4.1), so no fade and no extra action inside the shot."
+                   },
+    "tail_rule":  "The generated clip is 4.0 s (96 frames at 24 fps); the shot needs 64 frames. Default trim: clip frames 1-64 (0.000-2.667 s = f332-395). From 2.667 s to 4.000 s (clip frames 65-96) the cow holds the f395 pose unchanged: small closed-mouth smile, muzzle closed, same head angle and gaze, body still; camera stays locked off. No new action, no speech, no blink or nod, no cut, no fade, no zoom. This tail is trimmed away. Slip in the edit (06_render/seedance_v001/ke_hoach_1000_credit.md, sections 3 and 6): if the generated muzzle movement starts later than clip time 1.375 s, take a later 64-frame window (window start no later than clip frame 33) so that the movement lands on f365-378; this is safe only because the opening hold (f332-360, 29 frames) and the tail hold (32 frames) are both static. The window cannot start before clip frame 1, so a take whose muzzle movement starts earlier than 1.375 s cannot be slipped into place. Conform to 24 fps first if the generator outputs another rate.",
+    "assumptions":  [
+                        {
+                            "item":  "Frame where the smile starts and how long it takes",
+                            "why_needed":  "1.2 v5 gives only the order (\"Bò im lặng, rồi mỉm cười\") and the beat boundary (Punch 2 f361-395); it names no frame for the smile. The only frame-specific source is the #2 draft B07 (smile f365-383, with L12). 1.1 puts Punch 2 at about 15.0 s (= f361) and the previs label switches to \"S10 Punch2\" at pv_0361.",
+                            "proposed_default":  "Smile change over f361-364 (1.208-1.375 s), complete when L12 starts at f365. Alternative for the user: no separate smile beat, the smile comes with the line at f365 (B07)."
+                        },
+                        {
+                            "item":  "Start frame already shows the smile: Variant A or Variant B",
+                            "why_needed":  "SB_S10 shows a small closed-mouth smile at frame 1, but 1.2 v5 wants silence first and the smile after it; the resting mouth on the character sheet, in cell B00 and in SB_S09 is flat or slightly downturned. An image-to-video take starts from this panel, so it cannot show \"no smile\" at f332 without an un-smile motion.",
+                            "proposed_default":  "Recommended (Variant A, locked target): the user has the SB_S10 mouth redone as the resting closed muzzle; then f332-360 = no smile and the smile forms at f361-364; in prompt_en replace \"his small closed smile becomes slightly clearer\" with \"his mouth corners lift into a small closed smile\". Until then (Variant B, fallback; prompt_en is written for this): the first-frame mouth is held f332-360 and the same small smile only becomes slightly clearer at f361-364, never wider than a small smile, muzzle closed."
+                        },
+                        {
+                            "item":  "Eyes in S10",
+                            "why_needed":  "No locked text states the S10 eye state: 1.2 v5 gives \"mắt lờ đờ\" only for S09 and S10 reads \"Bò im lặng, rồi mỉm cười\". The half-lidded eyes come from the start frame SB_S10 and the resting eye design of the locked character sheet v1a.",
+                            "proposed_default":  "Hold the start frame\u0027s heavy half-lidded eyes with downcast pupils for all 64 frames, unchanged by the smile; no blink, no eye movement. The open S09 decision (B05 wide eyes) affects only the incoming cut, not S10."
+                        },
+                        {
+                            "item":  "Head angle and gaze during the shot",
+                            "why_needed":  "5.1 locks that the cow does not bow further (\"cúi\" is the camera pitch) and no source says where the cow looks; the start frame has the head lowered and the gaze down.",
+                            "proposed_default":  "Hold the start frame\u0027s head angle and downcast gaze for all 64 frames, also during L12: no head lift, no look up at the duck, no nod."
+                        },
+                        {
+                            "item":  "Pose jump at the cut S09/S10",
+                            "why_needed":  "No source hands the lowered head over: S09 ends upright and level (previs f323-331, SB_S09: gaze toward the duck, flat mouth, hooves on the table) and 5.1 locks that the cow does not bow further in S10; SB_S10 nevertheless starts with head lowered, gaze down, arms down.",
+                            "proposed_default":  "Accept the jump for the Seedance take (the panel is the start frame; the reference clip\u0027s S10 also shows the head bowed). Alternative for the user: redo SB_S10 with the head level so that \"cúi\" comes from the camera pitch only, as 5.1 locks."
+                        },
+                        {
+                            "item":  "Behaviour after the cow\u0027s line (f379-395) while the duck says \"Ok.\"",
+                            "why_needed":  "No source lists an action for these frames.",
+                            "proposed_default":  "Muzzle closed, small smile held, no reaction."
+                        },
+                        {
+                            "item":  "Idle behaviour (blink, ears, bell, breathing, background)",
+                            "why_needed":  "Sources are silent and a video model invents idle motion unless told.",
+                            "proposed_default":  "No blink, no ear flick, bell still, at most barely visible breathing; leaves, towel and light do not change."
+                        },
+                        {
+                            "item":  "Lip-sync span of L12",
+                            "why_needed":  "1.3 gives the window f365-383 (subtitle timing); 4.1 measured the voice in f365-378.",
+                            "proposed_default":  "Muzzle moves f365-378 (1.375-1.958 s), closed from f379; never outside f365-383."
+                        },
+                        {
+                            "item":  "Off-screen \"Ok.\" inside {AUDIO}",
+                            "why_needed":  "Earlier tests (02_nhan_vat/2.1_Bo_bia/flow_test/bo_bia_S05-S07_nghi_ngo_boc_me_4s.md, Lần 2) showed the model moving the cow\u0027s muzzle on off-screen lines even when told to keep it shut; here the cow is the only character on screen. The recorded remedy there was to remove the off-screen line from the prompt.",
+                            "proposed_default":  "Default (as planned for the first S10 test, ke_hoach_1000_credit.md section 5): {AUDIO} is the full slice f332-395 and the prompt says \"Ok.\" is a different off-screen voice that the cow does not mouth. Retake if a take still mouths \"Ok.\": mute {AUDIO} from f384 (2.167 s) and replace the sentence \u0027A different voice off screen answers \"Ok.\"; the cow does not mouth it and does not react.\u0027 with \u0027Silence; the cow does not react.\u0027 (no quoted \"Ok.\" in the prompt). The locked track with \"Ok.\" is laid over afterwards anyway."
+                        },
+                        {
+                            "item":  "Reference inputs and which image wins on look",
+                            "why_needed":  "The duck is off screen for the whole shot; a duck sheet could make the model add it. The labelled cow sheet carries header and label text. Sheet and panel differ in muzzle colour (sheet dusty mauve-grey, panel bright pink), so two \"exactly as\" instructions would let the colour drift during the shot.",
+                            "proposed_default":  "Supply only {FRAME}, {BO_SHEET} and {AUDIO}; no {VIT_SHEET}. For {BO_SHEET} use the unlabelled bo_bia_character_sheet_v1a_raw.jpg named in the lock log. In the prompt {BO_SHEET} is a design reference only and colours and look stay as in the first frame for the whole shot. Alternative for the user: have the panel\u0027s muzzle colour corrected to the locked sheet before generation."
+                        },
+                        {
+                            "item":  "Framing follows the start frame, not the tighter previs crop",
+                            "why_needed":  "In the previs the head touches the top edge (5.1 pending point 4, left to 3.3) and the camera is pitched down 7.4 degrees; the panel has the whole head in frame, reads closer to eye level, and fixes the framing of an image-to-video take.",
+                            "proposed_default":  "Generation: keep the panel\u0027s framing and angle, static, for the whole shot; the prompt names no degrees and no lens. Animator / 5.2: use the previs numbers in the camera fields until 3.3 locks the official camera."
+                        },
+                        {
+                            "item":  "Focus and depth of field",
+                            "why_needed":  "Previs has DOF off; the panel has soft foreground leaves; no source sets focus.",
+                            "proposed_default":  "Focus stays on the cow\u0027s face with the start frame\u0027s look; no focus change."
+                        },
+                        {
+                            "item":  "Generation mode and timing precision",
+                            "why_needed":  "ke_hoach_1000_credit.md: Seedance prompts take time marks in whole seconds; a first-frame image cannot be combined with an audio file (in reference mode the panel is an image reference designated as the first frame); no official source confirms frame-exact lip sync to the audio file (the test take is meant to answer this).",
+                            "proposed_default":  "The frames in this spec are the targets; the prompt uses whole-second blocks with \"about\" marks. Main mode = reference mode with {FRAME}, {BO_SHEET} and {AUDIO} (the S10 slice is 2.667 s, above the 2 s minimum). Fallback = first-frame mode: only {FRAME} is attached, {AUDIO} and {BO_SHEET} are not, the line is read from the prompt and the generated sound is muted. In both modes the frame-exact sync is made in the edit by slipping the clip against the locked voice (see tail_rule)."
+                        }
+                    ],
+    "conflicts":  [
+                      "S09 (previous shot, affects the incoming cut): #2 lock B05 says wide round eyes, small pupils, muzzle shut, frozen; 1.2 v5 and storyboard v2 (edited later) say drowsy half-lidded eyes and nodding, wide eyes moved to S07. User undecided. Used 1.2 v5: S10 is cut in from drowsy half-lidded eyes.",
+                      "Nod: #2 draft B06 lists \"Gật đầu\" over S09-S10 until f364 and marks it as confirmed by the user from the reference clip on 2026-11-17, the same date as 1.2 v5 (it also notes \"1.2 ghi cúi xuống\", which is no longer in 1.2 v5; PROJECT_INDEX open point 16 still asks about B06). 1.2 v5 puts \"gật gù\" only in S09 and gives S10 as \"Bò im lặng, rồi mỉm cười\"; 5.1 keyframes the nod only in f287-323 and keeps S10 static. Used 1.2 v5 and 5.1 by the precedence order: no nod in S10. User to confirm that the nod ends in S09 (f323) and S10 has none.",
+                      "\"Cúi\": 1.2 v5 framing says \"Cận Bò, cúi\" and the reference keyframe S10 shows the man\u0027s head bowed; 5.1 locks that \"cúi\" is the camera pitch only and the character does not bow further; the storyboard v2 panel shows the cow\u0027s head lowered with downcast gaze, while S09 ends with the head level. Used 5.1 for motion (no bowing movement inside S10); the lowered head of the start frame is held because the panel is the first frame, which leaves a pose jump at the cut f331/f332 (see continuity).",
+                      "Smile timing: 1.2 v5 gives only the order (\"im lặng, rồi mỉm cười\") and the Punch 2 boundary f361-395, no frame for the smile; the #2 draft B07 gives the smile for f365-383 (with L12). f361 as smile start is an assumption anchored on the Punch 2 boundary, not a 1.2 v5 fact; left to the user in assumptions.",
+                      "Start-frame mouth: the storyboard v2 panel SB_S10 already shows the small closed smile at the first frame; 1.2 v5 (higher authority) has the cow silent first and smiling afterwards. The locked target (Variant A) needs a corrected panel; prompt_en is written for the current panel (Variant B) and is labelled as a fallback.",
+                      "Speech position: 1.3 gives L12 f365-383 and L13 f384-395; 4.1 measured the voice at f365-378 (L12) and f386-388 plus f393-395 (L13). Not contradictory (inside the windows); 1.3 windows kept, lip movement limited to the measured span.",
+                      "Framing and angle: previs v001 has the cow\u0027s head touching the top edge with the camera pitched down 7.4 degrees (5.1 pending point 4); the storyboard panel shows the whole head with headroom and reads closer to eye level. The panel is the start frame, so its framing is used for the generation and the prompt does not state the previs angle; the previs numbers stay in the camera fields for the animator.",
+                      "Seat: set 3.1 / 5.1 and panel SB_S09 have a backless stool; panel SB_S10 shows a chair with a backrest.",
+                      "Muzzle colour: dusty mauve-grey on the locked character sheet v1a; bright pink in panel SB_S10. For the take the first frame wins (no colour drift inside the shot), so the generated cow deviates from the locked sheet unless the panel is corrected first.",
+                      "Character sheet status: the header printed on bo_bia_character_sheet_v1a.jpg reads \"nháp, chưa khóa\"; PROJECT_INDEX lock log says v1a was locked 2026-11-17. Lock log followed.",
+                      "Outside the listed sources, flagged only: 06_render/seedance_v001/G7_S10 already holds a take t1 (prompt, request, input files; the submit file reports success with a task id, the result file shows state \"waiting\" and 0 credits consumed), while PROJECT_INDEX says the test take still waits for the user\u0027s approval. Its prompt differs from this spec: it states \"slight high angle\", puts the line at \"1-2 seconds\" and uses a cow-only audio slice f332-383 padded to 4 s with no \"Ok.\", whereas plan section 5 wants the off-screen \"Ok.\" tested. Not used as a source here; the user decides which prompt runs."
+                  ],
+    "start_frame_deviations":  [
+                                   "Mouth: the panel already shows a small closed-mouth smile (the shot\u0027s end state). 1.2 v5: the cow is silent first (f332-360) and smiles afterwards (Punch 2 from f361). This is why the spec carries Variant A (corrected panel) and Variant B (current panel).",
+                                   "Head pose: the head is lowered (muzzle over the collar) with a downcast gaze. 5.1 lock: \"cúi\" comes from the camera pitch only, the character does not bow further; the previs dummy sits upright, and S09 ends with the head level.",
+                                   "Facing: the panel is almost frontal and symmetrical. In the previs the dummy\u0027s muzzle points slightly to screen right (cow faces 0 degrees, lens about 12 degrees off its axis).",
+                                   "Framing: the panel keeps the whole head, horns and hair tuft in frame with headroom (eyes about 0.33, muzzle about 0.55 of frame height) and reads closer to eye level. Previs: head centre (0.51, 0.45), head top touching the top edge, camera pitched down 7.4 degrees.",
+                                   "Seat: a wooden chair with a backrest is visible behind the shoulders. Set 3.1 / 5.1: backless stool (0.69 m); SB_S09 also shows a backless stool.",
+                                   "Arms: upper arms hang straight down and leave the frame; no hooves visible. In SB_S09 the hooves rest on the table edge (the previs dummy has no arms, so there is no lock on this).",
+                                   "Background: wooden slat screen at left of centre, glass-roof corner with foliage at top left, hanging planter at left, teal cubby shelves with pots at upper right, blue towel at far right. Previs frame: plain brick wall, one teal shelf at left, one teal shelf behind the head, purple cloth at the right edge, green bushes at lower left and right.",
+                                   "Depth of field: foreground leaves are blurred; previs has DOF off.",
+                                   "Muzzle colour: bright pink in the panel; dusty mauve-grey on the locked character sheet v1a. The prompt keeps the first frame\u0027s colour for the whole shot.",
+                                   "Flow watermark (four-point sparkle) at the lower right, about (0.93, 0.87) of the frame; it will be carried into the video (noted in 06_render/preview_v001/preview_v001.md).",
+                                   "Image size 1376x768 (about 1.79:1), not exact 16:9: needs a crop of about 5 px per side before use (as done for preview v001)."
+                               ],
+    "prompt_en":  "First frame: {FRAME}. {BO_SHEET} is a design reference for the cow only; colours and look stay as in the first frame. Voice track: {AUDIO}.\nOne continuous 4-second shot, no cuts. Keep the 3D cow and the real brick kitchen garden unchanged.\nCAMERA: locked-off static close-up; framing, camera angle and lens exactly as in the first frame. No zoom, pan, tilt, dolly, shake or focus change.\nACTION, understated:\n0-1 seconds: the seated cow is silent and motionless, muzzle closed; mouth, half-lidded downcast eyes and head exactly as in the first frame.\n1-2 seconds: at about 1.2 s his small closed smile becomes slightly clearer, never wider than a small smile; from about 1.4 s he says in Vietnamese: \"Lát cho miếng nha.\" His muzzle is closed from about 2 s.\n2-4 seconds: muzzle shut, small smile held, still. A different voice off screen answers \"Ok.\"; the cow does not mouth it and does not react. Nothing new happens.\nOnly his muzzle moves, and only during his own line. No nod, no head or eye movement, no blink, no gesture; ears, bell and background stay still.\nNo other character, nothing enters the frame. No music, no subtitles, no on-screen text, no logos."
+}

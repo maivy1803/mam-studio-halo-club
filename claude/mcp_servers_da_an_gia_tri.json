@@ -1,0 +1,49 @@
+{
+  "blender": {
+    "type": "stdio",
+    "command": "C:\\Users\\PC\\.local\\bin\\uvx.exe",
+    "args": [
+      "blender-mcp"
+    ],
+    "env": {}
+  },
+  "flow-studio": {
+    "type": "stdio",
+    "command": "node",
+    "args": [
+      "C:\\Users\\PC\\.mcp-servers\\mcp-google-flow-main\\dist\\main.js"
+    ],
+    "env": {}
+  },
+  "google-flow": {
+    "type": "stdio",
+    "command": "C:\\Users\\PC\\.local\\bin\\uv.exe",
+    "args": [
+      "run",
+      "--directory",
+      "C:\\Users\\PC\\tools\\google-flow-mcp",
+      "--no-sync",
+      "video",
+      "mcp",
+      "run"
+    ],
+    "env": {
+      "GFLOW_CLI_LOG_LEVEL": "<dat lai tren Mac>"
+    }
+  },
+  "voicestudio": {
+    "type": "http",
+    "url": "http://localhost:3900/mcp/",
+    "headers": {
+      "X-OmniVoice-Client-Id": "<dat lai tren Mac>"
+    }
+  },
+  "gemini-image": {
+    "type": "stdio",
+    "command": "node",
+    "args": [
+      "C:/Users/PC/.mcp-servers/gemini-image/server.mjs"
+    ],
+    "env": {}
+  }
+}

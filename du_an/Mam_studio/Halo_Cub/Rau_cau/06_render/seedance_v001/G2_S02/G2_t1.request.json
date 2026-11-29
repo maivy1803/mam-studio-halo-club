@@ -1,0 +1,20 @@
+{
+    "model":  "bytedance/seedance-2-5-flash",
+    "input":  {
+                  "prompt":  "@Image 1 is the first frame. @Image 2 is the character design sheet of the duckling and @Image 3 the design sheet of the cow: use them only for the characters\u0027 appearance. @Image 4 shows the same scene a moment later, with the mould lifted and the green jelly revealed on the plate: use it only for how the jelly looks once uncovered. @Audio 1 is the duckling\u0027s own voice speaking his line.\n\nOne continuous shot, 4 seconds, no cuts. Locked-off static camera: two-shot at shoulder height; framing and angle exactly as in the first frame. No zoom, pan, tilt, dolly, shake or focus change.\n\n0-1 seconds: the duckling lifts the metal mould straight up off the plate with both wings, revealing a glossy green jelly dome on the plate. He looks up at the cow with a proud smile and says in Vietnamese, short and quick: {Khi dễ tao mạy.}\n1-2 seconds: he carries the mould out to the left and sets it down on the table. His bill is closed.\n2-4 seconds: both hold still. Nothing new happens.\n\nThe cow stands beside him, silent, muzzle closed, heavy half-lidded eyes looking at the duckling at eye level. He does not speak and does not move. Understated acting.\n\nThe background is alive with gentle natural motion: the soft daylight on the wall shifts a little. Slow and subtle. Nothing new appears and nothing enters the frame.\n\nNo other character. No music, no narration, no subtitles, no on-screen text.",
+                  "resolution":  "480p",
+                  "duration":  4,
+                  "generate_audio":  true,
+                  "aspect_ratio":  "16:9",
+                  "reference_image_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S02_khung_dau_khuon_up_v1b_16x9.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/vit_lon_sheet_v1a_raw.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/bo_bia_sheet_v1a_raw.jpg",
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S02_sau_khi_nhac_khuon_16x9.jpg"
+                                           ],
+                  "reference_audio_urls":  [
+                                               "https://tempfile.redpandaai.co/kieai/12243565/rau-cau/seedance/S02_giong_Vit_f52-86_4s.wav"
+                                           ],
+                  "omni_reference_task_type":  "reference"
+              }
+}
