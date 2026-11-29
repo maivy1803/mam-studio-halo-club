@@ -89,3 +89,13 @@ Thư mục gốc trên Mac: `/Users/mac/Projects/thomhouse-soraflow/` (đóng va
 1. Đọc file này, rồi `Halo_Cub/Rau_cau/PROJECT_INDEX.md`, rồi `_sessions/docs/`.
 2. Gõ `[STATUS]` hoặc `Vào #N > N.x` như quy trình 6 Session.
 3. Việc nên làm tiếp: chốt các điểm ở mục 5, chọn giọng 4.1, quyết S09, rồi cập nhật PROJECT_INDEX.
+
+---
+
+## 8. Gộp với bản bàn giao Windows (tối 2026-11-29)
+
+- Repo giờ gồm hai phần. **Bản Windows 2026-11-25:** `du_an/`, `claude/`, `HUONG_DAN_MAC.md`, `_file_khong_dua_len.tsv`. **Bản Mac:** các mục 1–7 ở trên.
+- **34 transcript phiên Windows** (phiên mẹ halo-club-mv và các sub-session #1–#5) đã giải nén vào `~/.claude/projects/-Users-mac-Projects-mam-studio-halo-club/`. Mở lại bằng `claude --resume` trong thư mục repo. Bảng ID ở `HUONG_DAN_MAC.md`, mục 5. Sidebar app và liên kết phiên mẹ với sub-session không chuyển được.
+- **Bộ nhớ dự án** của thư mục repo: 9 ghi nhớ của `Mam_Studio_Kit` và 2 ghi nhớ Halo_Cub từ Mac.
+- **Skill:** đã thêm 32 skill vào `~/.claude/skills/`. Không ghi đè 13 skill remotion có sẵn. Skill `ve-storyboard-phim-ngan` dùng bản Mac trong `.claude/skills/`.
+- **Chưa chuyển:** video và âm thanh bên Windows (khoảng 2,1 GB, danh sách ở `_file_khong_dua_len.tsv`), MCP và API key, plugin.
